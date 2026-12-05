@@ -587,3 +587,12 @@ models = ["pplx", "gliner-nvidia", "opf-ru-v2", "ru-legal-ner", "gliner2-vladlin
 
 [cpu]
 benches = ["hivetrace", "redmadrobot", "nym-ru", "synth-ru-tickets", "secrets-issues", "ameau01", "nemotron-pii", "tab-echr", "kiji-multi"]
+
+[models.pii-roundtrip]
+repo = "https://github.com/beskvladimir-create/pii-roundtrip"
+revision = "bc8b53b2d82c34fca0035b48a290a5f727a9b43c"
+family = "pii-roundtrip"
+venv = "pii-roundtrip"
+cpu = true
+train = "Package v1.2.0 bundles redmadrobot-rnd/rubert-base-pii-ner (via pii-guard 24230ab), trained on redmadrobot-rnd data, and hivetrace/gliner-guard-omni 763f8aa, whose training data include Nemotron-PII and Gretel finance (same basis as the gliner2-hivetrace-omni entry). During development the rules were refined while analysing errors on hivetrace/pii-bench, redmadrobot-rnd/pii_benchmark and the UK rows of the Nemotron-PII test split. Gretel finance was never used by the project itself; it is listed only through the bundled GLiNER model. It also runs fastino/gliner2-privacy-filter-PII-multi c153999, trained on synthetic data in seven European languages according to its model card. The benchmark runs the package's broad profile (Engine.broad()): that model on Russian and English with its full label set plus organisation, location, date and time at threshold 0.5, and date and time rules. These labels and thresholds, and the US and technical rules, were chosen on the project's own synthetic development sets, whose genres (chats, tickets, comments, tables, news, forms) and entity groups follow the public descriptions of the PII Arena datasets; no PII Arena text, annotation or error was used to choose them."
+contaminated = ["hivetrace", "redmadrobot", "nemotron-pii", "gretel-multi"]
