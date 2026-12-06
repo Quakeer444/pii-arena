@@ -107,7 +107,7 @@ def check_snapshot():
     assert Counter((d['lang'], d['kind']) for d in ds.values()) == {('ru','pii'):18,('ru','secrets'):1,('en','pii'):8,('en','secrets'):9,('multi','pii'):5}
     assert s['datasets'] == load('datasets/catalog.json')
     cfg = tomllib.loads((ROOT / 'benchmark/models.toml').read_text())['models']
-    assert len(cfg) == 62 and all(c.get('revision') for c in cfg.values())
+    assert len(cfg) == 63 and all(c.get('revision') for c in cfg.values())
     measurements = s['measurements']
     assert len(measurements) == 2228
     assert len({(r['dataset'], r['model']) for r in measurements}) == len(measurements)
