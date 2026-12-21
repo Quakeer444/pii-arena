@@ -427,6 +427,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--device", choices=["cpu", "cuda"], default="cpu")
     source = parser.add_mutually_exclusive_group()
     source.add_argument("--from-workspace", type=Path)
+    source.add_argument("--german-business-jsonl", type=Path, help="prepare the optional German business cut from local cases.jsonl")
     source.add_argument("--download", action="store_true", help="explicitly download the audited Leak Museum recipe")
     parser.add_argument("--python", help="Python 3.12 executable in an inference environment")
     parser.add_argument("--environments", type=Path, help="TOML [python] mapping from family to executable")
@@ -442,6 +443,13 @@ def main(argv: list[str] | None = None) -> int:
             raise ValueError("score threshold must be between the inference floor 0.1 and 1")
         work = workspace(args.workspace)
         data, all_models = catalog()
+        # Keep the optional dataset out of the frozen catalog and all default runs.
+        if args.german_business_jsonl is not None or "german-business-pii-500" in args.datasets.split(","):
+            import german_business
+            item = german_business.DATASET
+            if args.german_business_jsonl is not None and (args.command != "prepare" or args.datasets != item["id"]):
+                raise ValueError("Use --german-business-jsonl with prepare --datasets german-business-pii-500")
+            data[item["id"]] = item
         items = [data[name] for name in select(args.datasets, data)]
         models = {name: all_models[name] for name in select(args.models, all_models)}
         if args.command == "inventory":
@@ -449,6 +457,11 @@ def main(argv: list[str] | None = None) -> int:
                      "source_revision": (item.get("raw") or {}).get("revision", "-"),
                      "raw_paths": (item.get("raw") or {}).get("paths", []),
                      "automatic_download": item["id"] == "leak-museum", **check_dataset(work, item)} for item in items]
+        elif args.german_business_jsonl is not None:
+            initialize(work)
+            with tempfile.TemporaryDirectory(dir=work / "staging") as temp:
+                german_business.stage(args.german_business_jsonl, Path(temp))
+                rows = prepare(work, items, Path(temp))
         elif args.command == "prepare":
             rows = download_public(work, items) if args.download else prepare(work, items, args.from_workspace)
         elif args.command == "verify":
