@@ -20,6 +20,7 @@ Main metric: **missed** - gold spans no predicted character touched. Score thres
 | openmed-nemotron | **28** | 9.7% [6.1%, 13.9%] | 62.2% | 0.273 [0.163, 0.391] | 0.161 | 0.918 | 0.022 | 0.068 | 0.197 | 241/250 | 70229 | 0 | 124 | 1.4B |  |
 | openai-base | **30** | 10.4% [6.3%, 15.4%] | 68.1% | 0.408 [0.258, 0.546] | 0.264 | 0.890 | 0.071 | 0.236 | 0.379 | 138/250 | 26022 | 0 | 225 | 1.4B |  |
 | openmed-multilingual | **30** | 10.4% [6.0%, 15.4%] | 53.8% | 0.291 [0.172, 0.413] | 0.174 | 0.886 | 0.019 | 0.070 | 0.233 | 234/250 | 56678 | 0 | 114 | 1.4B |  |
+| pii-roundtrip | **36** | 12.5% [8.1%, 17.4%] | 60.1% | 0.232 [0.132, 0.344] | 0.137 | 0.776 | 0.016 | 0.052 | 0.000 | 248/250 | 74530 | 0 | - | - |  |
 | kalyan-ettin | **38** | 13.2% [9.1%, 17.4%] | 53.5% | 0.345 [0.208, 0.475] | 0.215 | 0.873 | 0.029 | 0.079 | 0.258 | 229/250 | 38362 | 0 | 56 | 68M |  |
 | gliner-pii-edge | **39** | 13.5% [8.9%, 18.0%] | 52.8% | 0.332 [0.194, 0.464] | 0.206 | 0.854 | 0.032 | 0.072 | 0.332 | 249/250 | 53427 | 0 | 560 | 45M |  |
 | mmbert32k | **48** | 16.7% [12.4%, 21.0%] | 35.1% | 0.305 [0.170, 0.434] | 0.188 | 0.808 | 0.013 | 0.033 | 0.000 | 238/250 | 52212 | 0 | 33 | 308M |  |
@@ -34,6 +35,7 @@ Main metric: **missed** - gold spans no predicted character touched. Score thres
 | gliner-nvidia | **151** | 52.4% [46.3%, 59.2%] | 29.9% | 0.418 [0.194, 0.580] | 0.302 | 0.674 | 0.046 | 0.132 | 0.418 | 199/250 | 19389 | 0 | 53 | 445M |  |
 | gliner-nvidia+homoglyph | **151** | 52.4% [46.3%, 59.2%] | 29.9% | 0.417 [0.194, 0.581] | 0.302 | 0.674 | 0.046 | 0.131 | 0.417 | 198/250 | 19423 | 0 | 31 | 445M |  |
 | stanza-ru | **152** | 52.8% [46.6%, 58.4%] | 20.8% | 0.144 [0.048, 0.249] | 0.081 | 0.643 | 0.001 | 0.017 | 0.000 | 248/250 | 122621 | 0 | 195 | - |  |
+| bardsai-eu-v3 | **164** | 56.9% [51.1%, 62.8%] | 23.6% | 0.138 [0.088, 0.212] | 0.098 | 0.233 | 0.017 | 0.064 | 0.000 | 210/250 | 30163 | 0 | 14 | 308M |  |
 | gliner25-fastino | **166** | 57.6% [51.6%, 64.0%] | 23.3% | 0.129 [0.078, 0.203] | 0.092 | 0.217 | 0.012 | 0.039 | 0.129 | 226/250 | 33315 | 0 | 22 | 287M |  |
 | ner-ru-yqelz | **191** | 66.3% [60.3%, 72.4%] | 19.8% | 0.102 [0.059, 0.171] | 0.070 | 0.190 | 0.013 | 0.023 | 0.000 | 244/250 | 44646 | 0 | 35 | 559M |  |
 | gliner2-hivetrace-omni | **201** | 69.8% [64.0%, 75.6%] | 16.3% | 0.248 [0.092, 0.474] | 0.283 | 0.220 | 0.044 | 0.124 | 0.248 | 153/250 | 7700 | 0 | 31 | 307M |  |
@@ -53,7 +55,7 @@ Main metric: **missed** - gold spans no predicted character touched. Score thres
 | ner-ru-gherman | **288** | 100.0% [100.0%, 100.0%] | 0.0% | 0.000 [0.000, 0.000] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 38/250 | 565 | 0 | 26 | 177M |  |
 | spacy-alrosait | **288** | 100.0% [100.0%, 100.0%] | 0.0% | 0.000 [0.000, 0.000] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 12/250 | 132 | 0 | 27 | - |  |
 
-Neighbours by rank a paired bootstrap cannot tell apart (95%, missed %) - pairs, not a transitive chain, so `a ≈ b` and `b ≈ c` do not make `a ≈ c`: opf-ru ≈ apararti; apararti ≈ nym-base+homoglyph; nym-base+homoglyph ≈ nym-base; nym-base ≈ nym-small; nym-small ≈ pplx; pplx ≈ pplx+homoglyph; pplx+homoglyph ≈ opf-kz-ru; opf-kz-ru ≈ traciora; traciora ≈ bardsai-eu; bardsai-eu ≈ opf-ru-v2; opf-ru-v2 ≈ opf-ru-v2+homoglyph; opf-ru-v2+homoglyph ≈ openmed-nemotron; openmed-nemotron ≈ openai-base; openai-base ≈ openmed-multilingual; openmed-multilingual ≈ kalyan-ettin; kalyan-ettin ≈ gliner-pii-edge; gliner-pii-edge ≈ mmbert32k; mmbert32k ≈ ru-legal-ner; ru-legal-ner ≈ ru-legal-ner+homoglyph; ru-legal-ner+homoglyph ≈ nuner-zero; nuner-zero ≈ gliner2-fastino; gliner2-fastino ≈ rules-ru; rules-ru ≈ gliner-stream-pii; gliner-stream-pii ≈ gliner-urchade; gliner-urchade ≈ fef2-secret-ru; fef2-secret-ru ≈ gliner-nvidia; gliner-nvidia ≈ gliner-nvidia+homoglyph; gliner-nvidia+homoglyph ≈ stanza-ru; stanza-ru ≈ gliner25-fastino; gliner25-fastino ≈ ner-ru-yqelz; ner-ru-yqelz ≈ gliner2-hivetrace-omni; gliner2-hivetrace-omni ≈ gliner2-large; gliner2-large ≈ gravitee-small; gravitee-small ≈ ru-pii-ner; ru-pii-ner ≈ gliner-multi-v21; gliner2-hivetrace-uni ≈ gliner-pii-base; gliner-pii-base ≈ gliner2-vladlinv+homoglyph; gliner2-vladlinv+homoglyph ≈ gliner2-vladlinv; gliner2-vladlinv ≈ spacy-ru-lg; spacy-ru-lg ≈ natasha; natasha ≈ davlan-mbert; davlan-mbert ≈ davlan-xlmr; davlan-xlmr ≈ ner-ru-gherman+homoglyph; ner-ru-gherman+homoglyph ≈ ner-ru-gherman; ner-ru-gherman ≈ spacy-alrosait
+Neighbours by rank a paired bootstrap cannot tell apart (95%, missed %) - pairs, not a transitive chain, so `a ≈ b` and `b ≈ c` do not make `a ≈ c`: opf-ru ≈ apararti; apararti ≈ nym-base+homoglyph; nym-base+homoglyph ≈ nym-base; nym-base ≈ nym-small; nym-small ≈ pplx; pplx ≈ pplx+homoglyph; pplx+homoglyph ≈ opf-kz-ru; opf-kz-ru ≈ traciora; traciora ≈ bardsai-eu; bardsai-eu ≈ opf-ru-v2; opf-ru-v2 ≈ opf-ru-v2+homoglyph; opf-ru-v2+homoglyph ≈ openmed-nemotron; openmed-nemotron ≈ openai-base; openai-base ≈ openmed-multilingual; openmed-multilingual ≈ pii-roundtrip; pii-roundtrip ≈ kalyan-ettin; kalyan-ettin ≈ gliner-pii-edge; gliner-pii-edge ≈ mmbert32k; mmbert32k ≈ ru-legal-ner; ru-legal-ner ≈ ru-legal-ner+homoglyph; ru-legal-ner+homoglyph ≈ nuner-zero; nuner-zero ≈ gliner2-fastino; gliner2-fastino ≈ rules-ru; rules-ru ≈ gliner-stream-pii; gliner-stream-pii ≈ gliner-urchade; gliner-urchade ≈ fef2-secret-ru; fef2-secret-ru ≈ gliner-nvidia; gliner-nvidia ≈ gliner-nvidia+homoglyph; gliner-nvidia+homoglyph ≈ stanza-ru; stanza-ru ≈ bardsai-eu-v3; bardsai-eu-v3 ≈ gliner25-fastino; gliner25-fastino ≈ ner-ru-yqelz; ner-ru-yqelz ≈ gliner2-hivetrace-omni; gliner2-hivetrace-omni ≈ gliner2-large; gliner2-large ≈ gravitee-small; gravitee-small ≈ ru-pii-ner; ru-pii-ner ≈ gliner-multi-v21; gliner2-hivetrace-uni ≈ gliner-pii-base; gliner-pii-base ≈ gliner2-vladlinv+homoglyph; gliner2-vladlinv+homoglyph ≈ gliner2-vladlinv; gliner2-vladlinv ≈ spacy-ru-lg; spacy-ru-lg ≈ natasha; natasha ≈ davlan-mbert; davlan-mbert ≈ davlan-xlmr; davlan-xlmr ≈ ner-ru-gherman+homoglyph; ner-ru-gherman+homoglyph ≈ ner-ru-gherman; ner-ru-gherman ≈ spacy-alrosait
 
 ## Missed by group
 
@@ -76,6 +78,7 @@ Neighbours by rank a paired bootstrap cannot tell apart (95%, missed %) - pairs,
 | openmed-nemotron | 28 (9.7%) |
 | openai-base | 30 (10.4%) |
 | openmed-multilingual | 30 (10.4%) |
+| pii-roundtrip | 36 (12.5%) |
 | kalyan-ettin | 38 (13.2%) |
 | gliner-pii-edge | 39 (13.5%) |
 | mmbert32k | 48 (16.7%) |
@@ -90,6 +93,7 @@ Neighbours by rank a paired bootstrap cannot tell apart (95%, missed %) - pairs,
 | gliner-nvidia | 151 (52.4%) |
 | gliner-nvidia+homoglyph | 151 (52.4%) |
 | stanza-ru | 152 (52.8%) |
+| bardsai-eu-v3 | 164 (56.9%) |
 | gliner25-fastino | 166 (57.6%) |
 | ner-ru-yqelz | 191 (66.3%) |
 | gliner2-hivetrace-omni | 201 (69.8%) |
@@ -111,15 +115,15 @@ Neighbours by rank a paired bootstrap cannot tell apart (95%, missed %) - pairs,
 
 ## Char recall by gold type
 
-| type | group | pii-shield-onnx | opf-ru | apararti | nym-base+homoglyph | nym-base | nym-small | pplx | pplx+homoglyph | opf-kz-ru | traciora | bardsai-eu | opf-ru-v2 | opf-ru-v2+homoglyph | openmed-nemotron | openai-base | openmed-multilingual | kalyan-ettin | gliner-pii-edge | mmbert32k | ru-legal-ner | ru-legal-ner+homoglyph | nuner-zero | gliner2-fastino | rules-ru | gliner-stream-pii | gliner-urchade | fef2-secret-ru | gliner-nvidia | gliner-nvidia+homoglyph | stanza-ru | gliner25-fastino | ner-ru-yqelz | gliner2-hivetrace-omni | gliner2-large | gravitee-small | ru-pii-ner | gliner-multi-v21 | gliner2-hivetrace-uni | gliner-pii-base | gliner2-vladlinv+homoglyph | gliner2-vladlinv | spacy-ru-lg | natasha | davlan-mbert | davlan-xlmr | ner-ru-gherman+homoglyph | ner-ru-gherman | spacy-alrosait |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| SECRET | SECRET | 0.985 | 0.919 | 0.933 | 0.923 | 0.922 | 0.921 | 0.943 | 0.943 | 0.917 | 0.925 | 0.930 | 0.905 | 0.905 | 0.918 | 0.890 | 0.886 | 0.873 | 0.854 | 0.808 | 0.384 | 0.383 | 0.573 | 0.650 | 0.415 | 0.554 | 0.281 | 0.590 | 0.674 | 0.674 | 0.643 | 0.217 | 0.190 | 0.220 | 0.077 | 0.101 | 0.292 | 0.064 | 0.032 | 0.101 | 0.026 | 0.026 | 0.463 | 0.128 | 0.001 | 0.000 | 0.000 | 0.000 | 0.000 |
+| type | group | pii-shield-onnx | opf-ru | apararti | nym-base+homoglyph | nym-base | nym-small | pplx | pplx+homoglyph | opf-kz-ru | traciora | bardsai-eu | opf-ru-v2 | opf-ru-v2+homoglyph | openmed-nemotron | openai-base | openmed-multilingual | pii-roundtrip | kalyan-ettin | gliner-pii-edge | mmbert32k | ru-legal-ner | ru-legal-ner+homoglyph | nuner-zero | gliner2-fastino | rules-ru | gliner-stream-pii | gliner-urchade | fef2-secret-ru | gliner-nvidia | gliner-nvidia+homoglyph | stanza-ru | bardsai-eu-v3 | gliner25-fastino | ner-ru-yqelz | gliner2-hivetrace-omni | gliner2-large | gravitee-small | ru-pii-ner | gliner-multi-v21 | gliner2-hivetrace-uni | gliner-pii-base | gliner2-vladlinv+homoglyph | gliner2-vladlinv | spacy-ru-lg | natasha | davlan-mbert | davlan-xlmr | ner-ru-gherman+homoglyph | ner-ru-gherman | spacy-alrosait |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| SECRET | SECRET | 0.985 | 0.919 | 0.933 | 0.923 | 0.922 | 0.921 | 0.943 | 0.943 | 0.917 | 0.925 | 0.930 | 0.905 | 0.905 | 0.918 | 0.890 | 0.886 | 0.776 | 0.873 | 0.854 | 0.808 | 0.384 | 0.383 | 0.573 | 0.650 | 0.415 | 0.554 | 0.281 | 0.590 | 0.674 | 0.674 | 0.643 | 0.233 | 0.217 | 0.190 | 0.220 | 0.077 | 0.101 | 0.292 | 0.064 | 0.032 | 0.101 | 0.026 | 0.026 | 0.463 | 0.128 | 0.001 | 0.000 | 0.000 | 0.000 | 0.000 |
 
 ## char F1 by domain
 
-| domain | n | pii-shield-onnx | opf-ru | apararti | nym-base+homoglyph | nym-base | nym-small | pplx | pplx+homoglyph | opf-kz-ru | traciora | bardsai-eu | opf-ru-v2 | opf-ru-v2+homoglyph | openmed-nemotron | openai-base | openmed-multilingual | kalyan-ettin | gliner-pii-edge | mmbert32k | ru-legal-ner | ru-legal-ner+homoglyph | nuner-zero | gliner2-fastino | rules-ru | gliner-stream-pii | gliner-urchade | fef2-secret-ru | gliner-nvidia | gliner-nvidia+homoglyph | stanza-ru | gliner25-fastino | ner-ru-yqelz | gliner2-hivetrace-omni | gliner2-large | gravitee-small | ru-pii-ner | gliner-multi-v21 | gliner2-hivetrace-uni | gliner-pii-base | gliner2-vladlinv+homoglyph | gliner2-vladlinv | spacy-ru-lg | natasha | davlan-mbert | davlan-xlmr | ner-ru-gherman+homoglyph | ner-ru-gherman | spacy-alrosait |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| issue | 500 | 0.101 | 0.340 | 0.335 | 0.357 | 0.356 | 0.329 | 0.306 | 0.304 | 0.319 | 0.404 | 0.360 | 0.414 | 0.417 | 0.273 | 0.408 | 0.291 | 0.345 | 0.332 | 0.305 | 0.137 | 0.144 | 0.442 | 0.332 | 0.196 | 0.453 | 0.246 | 0.546 | 0.418 | 0.417 | 0.144 | 0.129 | 0.102 | 0.248 | 0.086 | 0.078 | 0.250 | 0.074 | 0.055 | 0.155 | 0.047 | 0.046 | 0.384 | 0.180 | 0.001 | 0.000 | 0.000 | 0.000 | 0.000 |
+| domain | n | pii-shield-onnx | opf-ru | apararti | nym-base+homoglyph | nym-base | nym-small | pplx | pplx+homoglyph | opf-kz-ru | traciora | bardsai-eu | opf-ru-v2 | opf-ru-v2+homoglyph | openmed-nemotron | openai-base | openmed-multilingual | pii-roundtrip | kalyan-ettin | gliner-pii-edge | mmbert32k | ru-legal-ner | ru-legal-ner+homoglyph | nuner-zero | gliner2-fastino | rules-ru | gliner-stream-pii | gliner-urchade | fef2-secret-ru | gliner-nvidia | gliner-nvidia+homoglyph | stanza-ru | bardsai-eu-v3 | gliner25-fastino | ner-ru-yqelz | gliner2-hivetrace-omni | gliner2-large | gravitee-small | ru-pii-ner | gliner-multi-v21 | gliner2-hivetrace-uni | gliner-pii-base | gliner2-vladlinv+homoglyph | gliner2-vladlinv | spacy-ru-lg | natasha | davlan-mbert | davlan-xlmr | ner-ru-gherman+homoglyph | ner-ru-gherman | spacy-alrosait |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| issue | 500 | 0.101 | 0.340 | 0.335 | 0.357 | 0.356 | 0.329 | 0.306 | 0.304 | 0.319 | 0.404 | 0.360 | 0.414 | 0.417 | 0.273 | 0.408 | 0.291 | 0.232 | 0.345 | 0.332 | 0.305 | 0.137 | 0.144 | 0.442 | 0.332 | 0.196 | 0.453 | 0.246 | 0.546 | 0.418 | 0.417 | 0.144 | 0.138 | 0.129 | 0.102 | 0.248 | 0.086 | 0.078 | 0.250 | 0.074 | 0.055 | 0.155 | 0.047 | 0.046 | 0.384 | 0.180 | 0.001 | 0.000 | 0.000 | 0.000 | 0.000 |
 
 ## Missed at thresholds 0.5 / 0.3 / 0.2 / 0.1
 
@@ -141,6 +145,7 @@ Only models that return a score. A lower threshold keeps more spans: fewer misse
 | openmed-nemotron | 28 (9.7%) | 20 (6.9%) | 20 (6.9%) | 20 (6.9%) |
 | openai-base | 30 (10.4%) | 30 (10.4%) | 30 (10.4%) | 30 (10.4%) |
 | openmed-multilingual | 30 (10.4%) | 29 (10.1%) | 29 (10.1%) | 29 (10.1%) |
+| pii-roundtrip | 36 (12.5%) | 36 (12.5%) | 36 (12.5%) | 36 (12.5%) |
 | kalyan-ettin | 38 (13.2%) | 24 (8.3%) | 24 (8.3%) | 24 (8.3%) |
 | gliner-pii-edge | 39 (13.5%) | 1 (0.3%) | 0 (0.0%) | 0 (0.0%) |
 | mmbert32k | 48 (16.7%) | 5 (1.7%) | 4 (1.4%) | 4 (1.4%) |
@@ -153,6 +158,7 @@ Only models that return a score. A lower threshold keeps more spans: fewer misse
 | fef2-secret-ru | 141 (49.0%) | 135 (46.9%) | 135 (46.9%) | 135 (46.9%) |
 | gliner-nvidia | 151 (52.4%) | 118 (41.0%) | 98 (34.0%) | 78 (27.1%) |
 | gliner-nvidia+homoglyph | 151 (52.4%) | 118 (41.0%) | 98 (34.0%) | 78 (27.1%) |
+| bardsai-eu-v3 | 164 (56.9%) | 120 (41.7%) | 108 (37.5%) | 108 (37.5%) |
 | gliner25-fastino | 166 (57.6%) | 117 (40.6%) | 89 (30.9%) | 71 (24.7%) |
 | ner-ru-yqelz | 191 (66.3%) | 190 (66.0%) | 190 (66.0%) | 190 (66.0%) |
 | gliner2-hivetrace-omni | 201 (69.8%) | 125 (43.4%) | 101 (35.1%) | 83 (28.8%) |

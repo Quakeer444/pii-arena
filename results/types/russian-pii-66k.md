@@ -78,6 +78,14 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:bardsai-eu | eligible | Phone numbers & email | 427/793 | 53.85% | 99.87% | 49.31% |
 | model:bardsai-eu | eligible | Addresses & locations | 592/901 | 65.70% | 93.12% | 62.49% |
 | model:bardsai-eu | eligible | Dates & times | 217/223 | 97.31% | 99.10% | 97.31% |
+| model:bardsai-eu-v3 | eligible | Passwords, keys & tokens | 187/194 | 96.39% | 100.00% | 96.39% |
+| model:bardsai-eu-v3 | eligible | Logins & usernames | 310/311 | 99.68% | 99.68% | 88.42% |
+| model:bardsai-eu-v3 | eligible | Bank accounts & cards | 448/448 | 100.00% | 100.00% | 99.11% |
+| model:bardsai-eu-v3 | eligible | Documents & identifiers | 783/784 | 99.87% | 100.00% | 99.62% |
+| model:bardsai-eu-v3 | eligible | People's names | 1145/1151 | 99.48% | 99.48% | 99.39% |
+| model:bardsai-eu-v3 | eligible | Phone numbers & email | 777/793 | 97.98% | 100.00% | 97.98% |
+| model:bardsai-eu-v3 | eligible | Addresses & locations | 673/901 | 74.69% | 99.45% | 73.81% |
+| model:bardsai-eu-v3 | eligible | Dates & times | 223/223 | 100.00% | 100.00% | 100.00% |
 | model:betterleaks | eligible | Passwords, keys & tokens | 0/194 | 0.00% | 0.00% | 0.00% |
 | model:betterleaks | eligible | Logins & usernames | 0/311 | 0.00% | 0.00% | 0.00% |
 | model:betterleaks | eligible | Bank accounts & cards | 0/448 | 0.00% | 0.00% | 0.00% |
@@ -398,6 +406,14 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:opf-ru-v2 | eligible | Phone numbers & email | 788/793 | 99.37% | 100.00% | 99.50% |
 | model:opf-ru-v2 | eligible | Addresses & locations | 646/901 | 71.70% | 79.36% | 69.26% |
 | model:opf-ru-v2 | eligible | Dates & times | 0/223 | 0.00% | 0.00% | 0.00% |
+| model:pii-roundtrip | eligible | Passwords, keys & tokens | 191/194 | 98.45% | 98.97% | 98.45% |
+| model:pii-roundtrip | eligible | Logins & usernames | 307/311 | 98.71% | 98.71% | 98.71% |
+| model:pii-roundtrip | eligible | Bank accounts & cards | 448/448 | 100.00% | 100.00% | 100.00% |
+| model:pii-roundtrip | eligible | Documents & identifiers | 784/784 | 100.00% | 100.00% | 100.00% |
+| model:pii-roundtrip | eligible | People's names | 1150/1151 | 99.91% | 99.91% | 99.91% |
+| model:pii-roundtrip | eligible | Phone numbers & email | 793/793 | 100.00% | 100.00% | 100.00% |
+| model:pii-roundtrip | eligible | Addresses & locations | 820/901 | 91.01% | 100.00% | 91.01% |
+| model:pii-roundtrip | eligible | Dates & times | 223/223 | 100.00% | 100.00% | 100.00% |
 | model:pii-shield-onnx | eligible | Passwords, keys & tokens | 182/194 | 93.81% | 97.42% | 91.24% |
 | model:pii-shield-onnx | eligible | Logins & usernames | 248/311 | 79.74% | 79.74% | 63.34% |
 | model:pii-shield-onnx | eligible | Bank accounts & cards | 448/448 | 100.00% | 100.00% | 95.76% |

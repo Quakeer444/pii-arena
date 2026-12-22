@@ -33,6 +33,9 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:bardsai-eu | eligible | People's names | 44/305 | 14.43% | 29.18% | 11.15% |
 | model:bardsai-eu | eligible | Addresses & locations | 112/379 | 29.55% | 35.88% | 23.75% |
 | model:bardsai-eu | eligible | Organizations | 110/524 | 20.99% | 26.34% | 19.66% |
+| model:bardsai-eu-v3 | eligible | People's names | 116/305 | 38.03% | 52.46% | 36.72% |
+| model:bardsai-eu-v3 | eligible | Addresses & locations | 88/379 | 23.22% | 28.50% | 20.05% |
+| model:bardsai-eu-v3 | eligible | Organizations | 97/524 | 18.51% | 23.47% | 16.60% |
 | model:davlan-mbert | eligible | People's names | 69/305 | 22.62% | 46.23% | 18.36% |
 | model:davlan-mbert | eligible | Addresses & locations | 110/379 | 29.02% | 38.52% | 25.33% |
 | model:davlan-mbert | eligible | Organizations | 113/524 | 21.56% | 30.53% | 20.23% |
@@ -147,6 +150,9 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:opf-ru-v2 | eligible | People's names | 16/305 | 5.25% | 16.39% | 3.28% |
 | model:opf-ru-v2 | eligible | Addresses & locations | 13/379 | 3.43% | 4.75% | 1.32% |
 | model:opf-ru-v2 | eligible | Organizations | 8/524 | 1.53% | 2.67% | 1.15% |
+| model:pii-roundtrip | eligible | People's names | 238/305 | 78.03% | 96.07% | 78.03% |
+| model:pii-roundtrip | eligible | Addresses & locations | 279/379 | 73.61% | 85.75% | 73.61% |
+| model:pii-roundtrip | eligible | Organizations | 299/524 | 57.06% | 68.51% | 56.87% |
 | model:pii-shield-onnx | eligible | People's names | 38/305 | 12.46% | 31.48% | 9.51% |
 | model:pii-shield-onnx | eligible | Addresses & locations | 63/379 | 16.62% | 24.27% | 11.35% |
 | model:pii-shield-onnx | eligible | Organizations | 34/524 | 6.49% | 16.79% | 4.77% |

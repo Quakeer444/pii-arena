@@ -60,6 +60,12 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:bardsai-eu | eligible | Phone numbers & email | 127/389 | 32.65% | 86.89% | 29.05% |
 | model:bardsai-eu | eligible | Addresses & locations | 709/1242 | 57.09% | 66.02% | 48.79% |
 | model:bardsai-eu | eligible | Network identifiers | 106/361 | 29.36% | 55.40% | 24.65% |
+| model:bardsai-eu-v3 | eligible | Bank accounts & cards | 92/203 | 45.32% | 77.83% | 36.95% |
+| model:bardsai-eu-v3 | eligible | Documents & identifiers | 720/2076 | 34.68% | 41.57% | 29.34% |
+| model:bardsai-eu-v3 | eligible | People's names | 1010/1260 | 80.16% | 83.33% | 74.21% |
+| model:bardsai-eu-v3 | eligible | Phone numbers & email | 292/389 | 75.06% | 90.75% | 71.21% |
+| model:bardsai-eu-v3 | eligible | Addresses & locations | 524/1242 | 42.19% | 61.67% | 38.08% |
+| model:bardsai-eu-v3 | eligible | Network identifiers | 171/361 | 47.37% | 74.79% | 41.55% |
 | model:davlan-mbert | eligible | Bank accounts & cards | 0/203 | 0.00% | 0.49% | 0.00% |
 | model:davlan-mbert | eligible | Documents & identifiers | 0/2076 | 0.00% | 0.10% | 0.00% |
 | model:davlan-mbert | eligible | People's names | 1028/1260 | 81.59% | 83.33% | 70.16% |
@@ -318,6 +324,12 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:opf-ru-v2+homoglyph | eligible | Phone numbers & email | 204/389 | 52.44% | 77.12% | 52.70% |
 | model:opf-ru-v2+homoglyph | eligible | Addresses & locations | 329/1242 | 26.49% | 36.96% | 23.43% |
 | model:opf-ru-v2+homoglyph | eligible | Network identifiers | 94/361 | 26.04% | 44.32% | 23.27% |
+| model:pii-roundtrip | train | Bank accounts & cards | 201/203 | 99.01% | 99.51% | 99.01% |
+| model:pii-roundtrip | train | Documents & identifiers | 1792/2076 | 86.32% | 89.02% | 86.27% |
+| model:pii-roundtrip | train | People's names | 1219/1260 | 96.75% | 98.10% | 96.11% |
+| model:pii-roundtrip | train | Phone numbers & email | 375/389 | 96.40% | 98.97% | 96.14% |
+| model:pii-roundtrip | train | Addresses & locations | 1163/1242 | 93.64% | 97.18% | 93.64% |
+| model:pii-roundtrip | train | Network identifiers | 317/361 | 87.81% | 98.61% | 87.81% |
 | model:pii-shield-onnx | eligible | Bank accounts & cards | 113/203 | 55.67% | 81.28% | 42.86% |
 | model:pii-shield-onnx | eligible | Documents & identifiers | 867/2076 | 41.76% | 54.09% | 33.62% |
 | model:pii-shield-onnx | eligible | People's names | 884/1260 | 70.16% | 74.52% | 56.83% |

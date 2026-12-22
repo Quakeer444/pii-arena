@@ -51,6 +51,11 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:bardsai-eu | eligible | People's names | 556/566 | 98.23% | 100.00% | 90.81% |
 | model:bardsai-eu | eligible | Phone numbers & email | 233/442 | 52.71% | 99.77% | 50.68% |
 | model:bardsai-eu | eligible | Network identifiers | 19/1132 | 1.68% | 13.96% | 0.97% |
+| model:bardsai-eu-v3 | eligible | Passwords, keys & tokens | 268/344 | 77.91% | 86.63% | 73.26% |
+| model:bardsai-eu-v3 | eligible | Logins & usernames | 137/221 | 61.99% | 72.85% | 42.53% |
+| model:bardsai-eu-v3 | eligible | People's names | 563/566 | 99.47% | 99.82% | 99.47% |
+| model:bardsai-eu-v3 | eligible | Phone numbers & email | 384/442 | 86.88% | 94.80% | 86.20% |
+| model:bardsai-eu-v3 | eligible | Network identifiers | 427/1132 | 37.72% | 39.66% | 36.31% |
 | model:davlan-mbert | eligible | Passwords, keys & tokens | 0/344 | 0.00% | 0.00% | 0.00% |
 | model:davlan-mbert | eligible | Logins & usernames | 0/221 | 0.00% | 0.00% | 0.00% |
 | model:davlan-mbert | eligible | People's names | 541/566 | 95.58% | 99.29% | 80.74% |
@@ -241,6 +246,11 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:opf-ru-v2 | eligible | People's names | 512/566 | 90.46% | 95.05% | 85.69% |
 | model:opf-ru-v2 | eligible | Phone numbers & email | 409/442 | 92.53% | 99.77% | 91.86% |
 | model:opf-ru-v2 | eligible | Network identifiers | 485/1132 | 42.84% | 47.88% | 42.40% |
+| model:pii-roundtrip | eligible | Passwords, keys & tokens | 315/344 | 91.57% | 98.55% | 91.57% |
+| model:pii-roundtrip | eligible | Logins & usernames | 107/221 | 48.42% | 67.87% | 48.42% |
+| model:pii-roundtrip | eligible | People's names | 565/566 | 99.82% | 100.00% | 99.82% |
+| model:pii-roundtrip | eligible | Phone numbers & email | 442/442 | 100.00% | 100.00% | 100.00% |
+| model:pii-roundtrip | eligible | Network identifiers | 760/1132 | 67.14% | 67.49% | 67.14% |
 | model:pii-shield-onnx | eligible | Passwords, keys & tokens | 344/344 | 100.00% | 100.00% | 96.22% |
 | model:pii-shield-onnx | eligible | Logins & usernames | 178/221 | 80.54% | 88.69% | 59.73% |
 | model:pii-shield-onnx | eligible | People's names | 291/566 | 51.41% | 62.90% | 45.23% |

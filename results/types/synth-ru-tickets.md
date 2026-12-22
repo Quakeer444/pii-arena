@@ -78,6 +78,14 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:bardsai-eu | eligible | Organizations | 375/1172 | 32.00% | 97.61% | 31.14% |
 | model:bardsai-eu | eligible | Network identifiers | 1050/16675 | 6.30% | 21.00% | 3.96% |
 | model:bardsai-eu | eligible | Customer & employee IDs | 264/796 | 33.17% | 59.67% | 25.38% |
+| model:bardsai-eu-v3 | eligible | Passwords, keys & tokens | 348/364 | 95.60% | 98.08% | 91.76% |
+| model:bardsai-eu-v3 | eligible | Logins & usernames | 7154/7565 | 94.57% | 96.56% | 91.53% |
+| model:bardsai-eu-v3 | eligible | People's names | 1972/1992 | 99.00% | 99.85% | 98.95% |
+| model:bardsai-eu-v3 | eligible | Phone numbers & email | 2317/3149 | 73.58% | 82.72% | 70.88% |
+| model:bardsai-eu-v3 | eligible | Addresses & locations | 210/386 | 54.40% | 97.67% | 47.41% |
+| model:bardsai-eu-v3 | eligible | Organizations | 550/1172 | 46.93% | 85.07% | 46.33% |
+| model:bardsai-eu-v3 | eligible | Network identifiers | 6535/16675 | 39.19% | 45.28% | 38.08% |
+| model:bardsai-eu-v3 | eligible | Customer & employee IDs | 511/796 | 64.20% | 83.92% | 64.07% |
 | model:davlan-mbert | eligible | Passwords, keys & tokens | 0/364 | 0.00% | 0.00% | 0.00% |
 | model:davlan-mbert | eligible | Logins & usernames | 47/7565 | 0.62% | 1.77% | 0.15% |
 | model:davlan-mbert | eligible | People's names | 1966/1992 | 98.69% | 99.50% | 83.79% |
@@ -614,6 +622,14 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:opf-ru-v2+sent300 | eligible | Organizations | 302/1172 | 25.77% | 71.25% | 25.17% |
 | model:opf-ru-v2+sent300 | eligible | Network identifiers | 6911/16675 | 41.45% | 49.83% | 41.35% |
 | model:opf-ru-v2+sent300 | eligible | Customer & employee IDs | 201/796 | 25.25% | 65.20% | 11.81% |
+| model:pii-roundtrip | eligible | Passwords, keys & tokens | 364/364 | 100.00% | 100.00% | 99.18% |
+| model:pii-roundtrip | eligible | Logins & usernames | 7423/7565 | 98.12% | 98.52% | 98.12% |
+| model:pii-roundtrip | eligible | People's names | 1992/1992 | 100.00% | 100.00% | 100.00% |
+| model:pii-roundtrip | eligible | Phone numbers & email | 3149/3149 | 100.00% | 100.00% | 100.00% |
+| model:pii-roundtrip | eligible | Addresses & locations | 164/386 | 42.49% | 100.00% | 42.49% |
+| model:pii-roundtrip | eligible | Organizations | 1145/1172 | 97.70% | 100.00% | 97.70% |
+| model:pii-roundtrip | eligible | Network identifiers | 9065/16675 | 54.36% | 55.46% | 54.36% |
+| model:pii-roundtrip | eligible | Customer & employee IDs | 627/796 | 78.77% | 99.87% | 78.77% |
 | model:pii-shield-onnx | eligible | Passwords, keys & tokens | 364/364 | 100.00% | 100.00% | 99.73% |
 | model:pii-shield-onnx | eligible | Logins & usernames | 7257/7565 | 95.93% | 97.99% | 87.47% |
 | model:pii-shield-onnx | eligible | People's names | 1343/1992 | 67.42% | 84.64% | 59.09% |

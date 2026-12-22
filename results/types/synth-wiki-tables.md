@@ -60,6 +60,12 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:bardsai-eu | eligible | Organizations | 96/300 | 32.00% | 88.33% | 27.33% |
 | model:bardsai-eu | eligible | Network identifiers | 274/3212 | 8.53% | 52.40% | 7.72% |
 | model:bardsai-eu | eligible | Customer & employee IDs | 704/1597 | 44.08% | 56.79% | 37.38% |
+| model:bardsai-eu-v3 | eligible | Logins & usernames | 1066/1597 | 66.75% | 80.03% | 46.27% |
+| model:bardsai-eu-v3 | eligible | People's names | 1596/1597 | 99.94% | 100.00% | 99.94% |
+| model:bardsai-eu-v3 | eligible | Phone numbers & email | 4256/4791 | 88.83% | 96.62% | 82.74% |
+| model:bardsai-eu-v3 | eligible | Organizations | 54/300 | 18.00% | 74.33% | 17.00% |
+| model:bardsai-eu-v3 | eligible | Network identifiers | 1007/3212 | 31.35% | 46.33% | 29.02% |
+| model:bardsai-eu-v3 | eligible | Customer & employee IDs | 951/1597 | 59.55% | 74.14% | 52.54% |
 | model:davlan-mbert | eligible | Logins & usernames | 3/1597 | 0.19% | 0.25% | 0.00% |
 | model:davlan-mbert | eligible | People's names | 1590/1597 | 99.56% | 99.94% | 78.33% |
 | model:davlan-mbert | eligible | Phone numbers & email | 0/4791 | 0.00% | 0.21% | 0.00% |
@@ -288,6 +294,12 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:opf-ru-v2 | eligible | Organizations | 69/300 | 23.00% | 61.00% | 22.00% |
 | model:opf-ru-v2 | eligible | Network identifiers | 706/3212 | 21.98% | 27.46% | 21.61% |
 | model:opf-ru-v2 | eligible | Customer & employee IDs | 647/1597 | 40.51% | 85.28% | 16.28% |
+| model:pii-roundtrip | eligible | Logins & usernames | 1178/1597 | 73.76% | 89.79% | 73.76% |
+| model:pii-roundtrip | eligible | People's names | 1597/1597 | 100.00% | 100.00% | 100.00% |
+| model:pii-roundtrip | eligible | Phone numbers & email | 4791/4791 | 100.00% | 100.00% | 100.00% |
+| model:pii-roundtrip | eligible | Organizations | 266/300 | 88.67% | 99.67% | 88.67% |
+| model:pii-roundtrip | eligible | Network identifiers | 3161/3212 | 98.41% | 98.41% | 98.41% |
+| model:pii-roundtrip | eligible | Customer & employee IDs | 1074/1597 | 67.25% | 99.12% | 67.25% |
 | model:pii-shield-onnx | eligible | Logins & usernames | 913/1597 | 57.17% | 63.37% | 32.87% |
 | model:pii-shield-onnx | eligible | People's names | 666/1597 | 41.70% | 59.24% | 34.13% |
 | model:pii-shield-onnx | eligible | Phone numbers & email | 3680/4791 | 76.81% | 92.63% | 72.89% |

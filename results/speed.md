@@ -236,11 +236,13 @@ Left out: pii-shield-onnx - onnx runs whose meta says `cuda`. The graph always g
 | stanza-ru | 7663 | 13.54 | - | 38 | 276 | NVIDIA GeForce RTX 5090 | - | 4 | - | - | 1893 | 40 |
 | ru-pii-ner | 4133 | 7.30 | - | 65 | 496 | NVIDIA GeForce RTX 5090 | - | 4 | - | - | 2218 | 40 |
 | gravitee-small | 66918 | 163.33 | - | 2 | 28 | NVIDIA GeForce RTX 5090 | - | 8 | - | - | 1218 | 12 |
+| bardsai-eu-v3 | 127247 | 229.56 | - | 2 | 17 | NVIDIA GeForce RTX 5090 | 1 | 1 | - | - | 2483 | 41 |
 | opf-ru-v2+ov100 | 74698 | 42.24 | - | 16 | 74 | NVIDIA H200 NVL | - | 1 | - | ov100 | 3812 | 4 |
 | opf-ru-v2+sent300 | 52422 | 26.83 | - | 25 | 120 | NVIDIA H200 NVL | - | 1 | - | sent300 | 3816 | 8 |
 | opf-ru-v2+homoglyph | 43329 | 79.74 | - | 8 | 36 | NVIDIA H200 NVL | - | 1 | - | homoglyph | 4161 | 2 |
 | opf-ru-v2+ov100 | 662 | 0.67 | - | 574 | 5185 | NVIDIA H200 NVL | - | 24 | - | ov100 | 3810 | 7 |
 | opf-ru-v2+sent300 | 335 | 1.05 | - | 528 | 3150 | NVIDIA H200 NVL | - | 24 | - | sent300 | 3809 | 3 |
+| pii-roundtrip | 2531 | 5.37 | - | - | - | NVIDIA RTX A5000 | 4 | 5 | - | - | 4754 | 36 |
 | gliner2-hivetrace-omni-ru | 71039 | 294.12 | - | 3 | 3 | NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition | - | 1 | - | - | 3238 | 1 |
 | gliner25-fastino+nochunk | 37505 | 19.38 | - | 32 | 154 | NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition | - | 1 | - | nochunk | 2920 | 3 |
 | gliner25-fastino-ru+nochunk | 33041 | 14.89 | - | 45 | 165 | NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition | - | 1 | - | nochunk | 3054 | 4 |

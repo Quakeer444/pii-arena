@@ -107,9 +107,9 @@ def check_snapshot():
     assert Counter((d['lang'], d['kind']) for d in ds.values()) == {('ru','pii'):18,('ru','secrets'):1,('en','pii'):8,('en','secrets'):9,('multi','pii'):5}
     assert s['datasets'] == load('datasets/catalog.json')
     cfg = tomllib.loads((ROOT / 'benchmark/models.toml').read_text())['models']
-    assert len(cfg) == 63 and all(c.get('revision') for c in cfg.values())
+    assert len(cfg) == 64 and all(c.get('revision') for c in cfg.values())
     measurements = s['measurements']
-    assert len(measurements) == 2228
+    assert len(measurements) == 2305
     assert len({(r['dataset'], r['model']) for r in measurements}) == len(measurements)
     for r in measurements:
         assert r['dataset'] in ds and r['model'].split('+')[0] in cfg
@@ -169,7 +169,7 @@ def check_snapshot():
     assert len(excluded) == 9 and len(included) == 32 and not excluded & included
     assert excluded | included == set(ds)
     inventory = load('results/run-inventory.json')
-    assert len(inventory)==len({(r['dataset'],r['file']) for r in inventory})==2591
+    assert len(inventory)==len({(r['dataset'],r['file']) for r in inventory})==2668
     assert all(r['dataset'] in ds and not {'host','hostname','text','spans','token','api_key'} & r.keys() for r in inventory)
     check_provenance(s, inventory)
     assert len(s['costs'])==5 and sum(r['mixed_device_estimate'] for r in s['costs'])==1
@@ -206,7 +206,7 @@ def check_breakdowns(snapshot, datasets):
     expected = {(f"model:{r['model']}", r['dataset']): r for r in snapshot['measurements']}
     expected.update({(f"composition:{r['composition']}", r['dataset']): r for r in snapshot['composition_counts']})
     rows = {(r['system'], r['dataset']): r for r in b['results']}
-    assert len(rows) == len(b['results']) == 2514 and rows.keys() == expected.keys()
+    assert len(rows) == len(b['results']) == 2591 and rows.keys() == expected.keys()
     csv_labels, csv_categories, csv_datasets = {}, {}, {}
     for key, r in rows.items():
         assert r['system'] in systems

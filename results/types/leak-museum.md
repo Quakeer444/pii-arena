@@ -15,6 +15,7 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | composition:vote2(pplx,opf2,nvidia) | eligible | Passwords, keys & tokens | 69/101 | 68.32% | 76.24% | 63.37% |
 | model:apararti | eligible | Passwords, keys & tokens | 75/101 | 74.26% | 75.25% | 70.30% |
 | model:bardsai-eu | eligible | Passwords, keys & tokens | 27/101 | 26.73% | 38.61% | 16.83% |
+| model:bardsai-eu-v3 | eligible | Passwords, keys & tokens | 29/101 | 28.71% | 35.64% | 22.77% |
 | model:davlan-mbert | eligible | Passwords, keys & tokens | 1/101 | 0.99% | 0.99% | 0.00% |
 | model:davlan-xlmr | eligible | Passwords, keys & tokens | 0/101 | 0.00% | 0.00% | 0.00% |
 | model:fef2-secret-ru | eligible | Passwords, keys & tokens | 52/101 | 51.49% | 59.41% | 34.65% |
@@ -55,6 +56,7 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:opf-ru-v2 | eligible | Passwords, keys & tokens | 62/101 | 61.39% | 71.29% | 49.50% |
 | model:opf-ru-v2+ov100 | eligible | Passwords, keys & tokens | 63/101 | 62.38% | 72.28% | 47.52% |
 | model:opf-ru-v2+sent300 | eligible | Passwords, keys & tokens | 64/101 | 63.37% | 73.27% | 51.49% |
+| model:pii-roundtrip | eligible | Passwords, keys & tokens | 87/101 | 86.14% | 93.07% | 86.14% |
 | model:pii-shield-onnx | eligible | Passwords, keys & tokens | 84/101 | 83.17% | 90.10% | 77.23% |
 | model:pplx | eligible | Passwords, keys & tokens | 83/101 | 82.18% | 83.17% | 79.21% |
 | model:pplx+ov100 | eligible | Passwords, keys & tokens | 87/101 | 86.14% | 88.12% | 83.17% |

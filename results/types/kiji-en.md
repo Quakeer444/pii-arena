@@ -96,6 +96,16 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:bardsai-eu | eligible | Dates & times | 103/135 | 76.30% | 78.52% | 76.30% |
 | model:bardsai-eu | eligible | Organizations | 236/241 | 97.93% | 98.76% | 95.85% |
 | model:bardsai-eu | eligible | Network identifiers | 16/161 | 9.94% | 95.65% | 0.62% |
+| model:bardsai-eu-v3 | eligible | Passwords, keys & tokens | 169/211 | 80.09% | 86.73% | 77.25% |
+| model:bardsai-eu-v3 | eligible | Logins & usernames | 44/46 | 95.65% | 97.83% | 95.65% |
+| model:bardsai-eu-v3 | eligible | Bank accounts & cards | 126/153 | 82.35% | 84.31% | 80.39% |
+| model:bardsai-eu-v3 | eligible | Documents & identifiers | 610/725 | 84.14% | 84.55% | 80.00% |
+| model:bardsai-eu-v3 | eligible | People's names | 1875/1926 | 97.35% | 97.66% | 97.35% |
+| model:bardsai-eu-v3 | eligible | Phone numbers & email | 482/484 | 99.59% | 99.79% | 99.59% |
+| model:bardsai-eu-v3 | eligible | Addresses & locations | 3458/3541 | 97.66% | 97.88% | 97.63% |
+| model:bardsai-eu-v3 | eligible | Dates & times | 133/135 | 98.52% | 99.26% | 99.26% |
+| model:bardsai-eu-v3 | eligible | Organizations | 205/241 | 85.06% | 88.38% | 85.06% |
+| model:bardsai-eu-v3 | eligible | Network identifiers | 84/161 | 52.17% | 66.46% | 49.69% |
 | model:davlan-mbert | eligible | Passwords, keys & tokens | 1/211 | 0.47% | 1.42% | 0.47% |
 | model:davlan-mbert | eligible | Logins & usernames | 5/46 | 10.87% | 10.87% | 4.35% |
 | model:davlan-mbert | eligible | Bank accounts & cards | 1/153 | 0.65% | 0.65% | 0.00% |
@@ -396,6 +406,16 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:opf-ru-v2 | eligible | Dates & times | 1/135 | 0.74% | 2.96% | 0.00% |
 | model:opf-ru-v2 | eligible | Organizations | 24/241 | 9.96% | 11.62% | 10.37% |
 | model:opf-ru-v2 | eligible | Network identifiers | 10/161 | 6.21% | 24.84% | 5.59% |
+| model:pii-roundtrip | eligible | Passwords, keys & tokens | 205/211 | 97.16% | 99.53% | 97.16% |
+| model:pii-roundtrip | eligible | Logins & usernames | 46/46 | 100.00% | 100.00% | 100.00% |
+| model:pii-roundtrip | eligible | Bank accounts & cards | 152/153 | 99.35% | 99.35% | 99.35% |
+| model:pii-roundtrip | eligible | Documents & identifiers | 718/725 | 99.03% | 99.03% | 99.03% |
+| model:pii-roundtrip | eligible | People's names | 1918/1926 | 99.58% | 99.74% | 99.58% |
+| model:pii-roundtrip | eligible | Phone numbers & email | 484/484 | 100.00% | 100.00% | 100.00% |
+| model:pii-roundtrip | eligible | Addresses & locations | 3428/3541 | 96.81% | 96.87% | 96.81% |
+| model:pii-roundtrip | eligible | Dates & times | 135/135 | 100.00% | 100.00% | 100.00% |
+| model:pii-roundtrip | eligible | Organizations | 241/241 | 100.00% | 100.00% | 100.00% |
+| model:pii-roundtrip | eligible | Network identifiers | 130/161 | 80.75% | 81.99% | 80.75% |
 | model:pii-shield-onnx | eligible | Passwords, keys & tokens | 170/211 | 80.57% | 89.10% | 73.46% |
 | model:pii-shield-onnx | eligible | Logins & usernames | 17/46 | 36.96% | 36.96% | 21.74% |
 | model:pii-shield-onnx | eligible | Bank accounts & cards | 75/153 | 49.02% | 64.05% | 33.33% |

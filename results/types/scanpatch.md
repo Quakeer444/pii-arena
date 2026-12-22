@@ -69,6 +69,13 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:bardsai-eu | eligible | Dates & times | 17/650 | 2.62% | 3.08% | 2.62% |
 | model:bardsai-eu | eligible | Organizations | 210/277 | 75.81% | 81.95% | 72.56% |
 | model:bardsai-eu | eligible | Network identifiers | 327/1103 | 29.65% | 46.78% | 26.75% |
+| model:bardsai-eu-v3 | eligible | Documents & identifiers | 402/655 | 61.37% | 78.93% | 55.42% |
+| model:bardsai-eu-v3 | eligible | People's names | 3233/3798 | 85.12% | 88.13% | 79.09% |
+| model:bardsai-eu-v3 | eligible | Phone numbers & email | 516/588 | 87.76% | 90.65% | 87.24% |
+| model:bardsai-eu-v3 | eligible | Addresses & locations | 889/1637 | 54.31% | 73.98% | 51.44% |
+| model:bardsai-eu-v3 | eligible | Dates & times | 325/650 | 50.00% | 56.92% | 44.31% |
+| model:bardsai-eu-v3 | eligible | Organizations | 129/277 | 46.57% | 54.15% | 45.13% |
+| model:bardsai-eu-v3 | eligible | Network identifiers | 517/1103 | 46.87% | 68.54% | 42.25% |
 | model:betterleaks | eligible | Documents & identifiers | 0/655 | 0.00% | 0.00% | 0.00% |
 | model:betterleaks | eligible | People's names | 0/3798 | 0.00% | 0.00% | 0.00% |
 | model:betterleaks | eligible | Phone numbers & email | 0/588 | 0.00% | 0.00% | 0.00% |
@@ -349,6 +356,13 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:opf-ru-v2 | eligible | Dates & times | 4/650 | 0.62% | 3.08% | 0.31% |
 | model:opf-ru-v2 | eligible | Organizations | 57/277 | 20.58% | 28.88% | 16.25% |
 | model:opf-ru-v2 | eligible | Network identifiers | 410/1103 | 37.17% | 73.16% | 32.64% |
+| model:pii-roundtrip | eligible | Documents & identifiers | 572/655 | 87.33% | 90.53% | 87.33% |
+| model:pii-roundtrip | eligible | People's names | 3787/3798 | 99.71% | 99.89% | 99.71% |
+| model:pii-roundtrip | eligible | Phone numbers & email | 586/588 | 99.66% | 99.66% | 99.66% |
+| model:pii-roundtrip | eligible | Addresses & locations | 1512/1637 | 92.36% | 98.66% | 92.36% |
+| model:pii-roundtrip | eligible | Dates & times | 623/650 | 95.85% | 97.69% | 95.54% |
+| model:pii-roundtrip | eligible | Organizations | 234/277 | 84.48% | 88.09% | 84.48% |
+| model:pii-roundtrip | eligible | Network identifiers | 927/1103 | 84.04% | 98.73% | 83.95% |
 | model:pii-shield-onnx | eligible | Documents & identifiers | 373/655 | 56.95% | 72.67% | 47.48% |
 | model:pii-shield-onnx | eligible | People's names | 2705/3798 | 71.22% | 78.04% | 63.80% |
 | model:pii-shield-onnx | eligible | Phone numbers & email | 544/588 | 92.52% | 98.47% | 87.93% |

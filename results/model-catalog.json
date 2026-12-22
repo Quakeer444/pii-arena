@@ -196,6 +196,13 @@
     "flags": "-"
   },
   {
+    "id": "bardsai-eu-v3",
+    "family": "hf",
+    "upstream": "https://huggingface.co/bardsai/eu-pii-anonimization-multilang-v3",
+    "revision": "091984b5fbce4c161abc4776ed0f4e3206e1b374",
+    "flags": "source overlap: nemotron-pii, gretel-multi, privy"
+  },
+  {
     "id": "mmbert32k",
     "family": "hf",
     "upstream": "https://huggingface.co/llm-semantic-router/mmbert32k-pii-detector-merged",
@@ -432,5 +439,12 @@
     "upstream": "https://github.com/ntoskernel/deepsecrets",
     "revision": "2.0.1",
     "flags": "-"
+  },
+  {
+    "id": "pii-roundtrip",
+    "family": "package",
+    "upstream": "https://github.com/beskvladimir-create/pii-roundtrip",
+    "revision": "bc8b53b2d82c34fca0035b48a290a5f727a9b43c",
+    "flags": "package of three models and rules; source overlap: hivetrace, redmadrobot, nemotron-pii, gretel-multi"
   }
 ]

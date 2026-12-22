@@ -60,6 +60,12 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:bardsai-eu | eligible | Addresses & locations | 1361/1868 | 72.86% | 78.80% | 68.36% |
 | model:bardsai-eu | eligible | Organizations | 791/1806 | 43.80% | 58.03% | 40.86% |
 | model:bardsai-eu | eligible | Network identifiers | 1/20 | 5.00% | 80.00% | 5.00% |
+| model:bardsai-eu-v3 | eligible | Documents & identifiers | 235/818 | 28.73% | 43.52% | 23.96% |
+| model:bardsai-eu-v3 | eligible | People's names | 4009/5083 | 78.87% | 87.82% | 77.65% |
+| model:bardsai-eu-v3 | eligible | Phone numbers & email | 278/750 | 37.07% | 64.40% | 35.87% |
+| model:bardsai-eu-v3 | eligible | Addresses & locations | 946/1868 | 50.64% | 56.26% | 48.23% |
+| model:bardsai-eu-v3 | eligible | Organizations | 394/1806 | 21.82% | 35.94% | 20.99% |
+| model:bardsai-eu-v3 | eligible | Network identifiers | 0/20 | 0.00% | 35.00% | 0.00% |
 | model:davlan-mbert | eligible | Documents & identifiers | 2/818 | 0.24% | 5.01% | 0.12% |
 | model:davlan-mbert | eligible | People's names | 3751/5083 | 73.80% | 83.30% | 70.82% |
 | model:davlan-mbert | eligible | Phone numbers & email | 10/750 | 1.33% | 12.80% | 0.53% |

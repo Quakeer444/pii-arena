@@ -86,7 +86,7 @@ export function SiteTopbar({ view, fallback = "Benchmark" }: { view?: string; fa
       </div>
       <div className="topbar-right">
         <span className="revision">
-          Results updated <strong>19 Sep 2026</strong>
+          Results updated <strong>22 Dec 2026</strong>
         </span>
         <a
           className="icon-button"

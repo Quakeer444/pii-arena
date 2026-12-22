@@ -96,6 +96,16 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:bardsai-eu | eligible | Dates & times | 121/144 | 84.03% | 84.03% | 84.03% |
 | model:bardsai-eu | eligible | Organizations | 148/149 | 99.33% | 99.33% | 99.33% |
 | model:bardsai-eu | eligible | Network identifiers | 7/133 | 5.26% | 83.46% | 0.75% |
+| model:bardsai-eu-v3 | eligible | Passwords, keys & tokens | 165/255 | 64.71% | 72.94% | 54.51% |
+| model:bardsai-eu-v3 | eligible | Logins & usernames | 52/55 | 94.55% | 98.18% | 81.82% |
+| model:bardsai-eu-v3 | eligible | Bank accounts & cards | 196/215 | 91.16% | 93.02% | 91.16% |
+| model:bardsai-eu-v3 | eligible | Documents & identifiers | 767/877 | 87.46% | 89.05% | 81.98% |
+| model:bardsai-eu-v3 | eligible | People's names | 1830/1866 | 98.07% | 98.23% | 98.07% |
+| model:bardsai-eu-v3 | eligible | Phone numbers & email | 253/259 | 97.68% | 98.84% | 96.91% |
+| model:bardsai-eu-v3 | eligible | Addresses & locations | 3225/3612 | 89.29% | 90.03% | 88.18% |
+| model:bardsai-eu-v3 | eligible | Dates & times | 132/144 | 91.67% | 97.92% | 92.36% |
+| model:bardsai-eu-v3 | eligible | Organizations | 110/149 | 73.83% | 78.52% | 71.81% |
+| model:bardsai-eu-v3 | eligible | Network identifiers | 66/133 | 49.62% | 67.67% | 43.61% |
 | model:davlan-mbert | eligible | Passwords, keys & tokens | 0/255 | 0.00% | 1.18% | 0.00% |
 | model:davlan-mbert | eligible | Logins & usernames | 7/55 | 12.73% | 12.73% | 3.64% |
 | model:davlan-mbert | eligible | Bank accounts & cards | 1/215 | 0.47% | 0.47% | 0.00% |

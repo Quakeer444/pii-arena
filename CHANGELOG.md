@@ -1,9 +1,38 @@
 # Changelog
 
-## Unreleased
+## 1.0.4 - 2026-12-22
 
-Presentation only. No prediction, score, dataset hash, protocol or frozen date
-changed: every number below is read from the same snapshot.
+Two community detectors join the frozen experiment. The corpora, protocol and
+every earlier prediction are unchanged, so `result_revision` moves to 2026-12-22
+and `experiment_date` stays 2026-09-09. All 2,228 earlier quality rows were
+rebuilt and are identical.
+
+- New detector `pii-roundtrip` 1.2.0, contributed in pull request 6: a package of
+  three models and rules for Russian and UK English, measured on 36 datasets. The
+  five multilingual datasets are not supported by the package. Five more are marked
+  as training overlap, so 31 datasets count in pooled results. All 26 results
+  submitted by the author were reproduced exactly.
+- New detector `bardsai-eu-v3`, the successor of `bardsai-eu`, requested in issue 2
+  and measured on all 41 datasets with the default token-classification pipeline.
+  Three datasets are marked as training overlap, so 38 count in pooled results. The
+  decoder shipped by its authors was also tested and gave no better result, so only
+  the default pipeline is published.
+- Both detectors have partial eligible coverage. They appear when partial coverage
+  is included; the complete-coverage table and all fixed compositions are unchanged.
+- The snapshot grows from 2,228 to 2,305 quality rows and from 2,591 to 2,668 run
+  records. The catalog grows from 62 to 64 execution records.
+- In `results/secrets.md` the "all models" row now covers 54 models. It is no longer
+  scored on `hivetrace`, `redmadrobot` and their corrupted copies, because
+  `pii-roundtrip` is marked as overlapping with those sources.
+- The `pii-roundtrip` adapter places all components on the device named by `DEVICE`
+  and records the real device and number of workers. The published run used one RTX
+  A5000; a CPU run gives the same spans.
+- `scripts/onboarding.py` can import the optional German Business PII 500 dataset,
+  contributed in pull request 7. It is not part of the 41 datasets.
+
+### Site, documentation and tooling
+
+No prediction, score, dataset hash, protocol or frozen date changed in this part.
 
 - The public project identity is now **PII Arena**, with `piiarena.com` as the
   canonical home across the website, README, citation metadata and social cards.

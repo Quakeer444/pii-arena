@@ -6,7 +6,7 @@ import { aggregate, type Benchmark, n, percent, REF } from "@/lib/benchmark";
 import { pageMetadata } from "@/lib/seo";
 
 const title = "PII Arena results — September 2026";
-const description = "Frozen September 2026 PII and secret detector results across 41 datasets, 227,466 annotations and 2,591 saved prediction runs.";
+const description = "Frozen September 2026 PII and secret detector results across 41 datasets and 227,466 annotations, with detectors added in December 2026.";
 export const metadata: Metadata = pageMetadata(title, description, "/results/2026-09");
 
 export default function SeptemberResultsPage() {

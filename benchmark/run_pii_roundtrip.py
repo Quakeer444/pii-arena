@@ -15,7 +15,8 @@ Run it in a separate inference environment:
 
 The [ru] and [all] extras depend on pii-guard from GitHub, which PyPI does not
 accept, so the PyPI wheel alone has no Russian ruBERT component; install from
-the tagged release as above. Any inference error stops the run before the
+the tagged release as above. DEVICE=cuda moves all three models to the GPU
+(default: cpu); W records the number of parallel processes. Any inference error stops the run before the
 prediction file is written.
 """
 import csv
@@ -73,7 +74,16 @@ def rss_mb():
     return round(r / (1 << 20) if sys.platform == 'darwin' else r / 1024, 1)
 
 
-def run(engine, config, bench):
+def place(device):
+    """Put every component on one device, so the recorded device is the real one."""
+    from gliner2 import GLiNER2
+    from pii_roundtrip.adapters import pii_guard
+    load = GLiNER2.from_pretrained
+    GLiNER2.from_pretrained = lambda *a, **k: load(*a, **k).to(device).eval()
+    pii_guard.default_device = lambda: device
+
+
+def run(engine, config, bench, device):
     meta_in = json.loads((BENCH / bench / 'meta.json').read_text())
     if meta_in.get('lang') not in LANG:
         sys.exit(f'{bench}: language {meta_in.get("lang")!r} is not supported by pii-roundtrip')
@@ -92,8 +102,9 @@ def run(engine, config, bench):
     elapsed, cpu_s = time.perf_counter() - wall0, time.process_time() - cpu0
     chars = sum(len(r['text']) for r in rows)
     meta = {'name': NAME, 'family': 'package', 'protocol': PROTOCOL, 'bench': bench, 'bench_sha256': sha,
-            **config, 'labels_lang': lang, 'device': 'cpu', 'gpu': None, 'cpu': cpu(),
-            'threads': torch.get_num_threads(), 'workers': 1, 'rows': len(rows), 'chars': chars,
+            **config, 'labels_lang': lang, 'device': device,
+            'gpu': torch.cuda.get_device_name(0) if device == 'cuda' else None, 'cpu': cpu(),
+            'threads': torch.get_num_threads(), 'workers': int(os.environ.get('W') or 1), 'rows': len(rows), 'chars': chars,
             'elapsed_s': round(elapsed, 1), 'cpu_s': round(cpu_s, 1),
             'wall_s_per_10k_chars': round(elapsed / chars * 10000, 3),
             'cpu_s_per_10k_chars': round(cpu_s / chars * 10000, 3),
@@ -118,6 +129,8 @@ def main(names):
     import pii_roundtrip
     from pii_roundtrip import Engine
     from pii_roundtrip.adapters import gliner, pii_guard
+    device = os.environ.get('DEVICE', 'cpu')
+    place(device)
     t0 = time.perf_counter()
     # the benchmark counts organisations, places, dates and times as PII: the package's broad
     # profile (pii-roundtrip 1.2 and later) masks them; older releases run their default engine
@@ -157,7 +170,7 @@ def main(names):
     except ImportError:
         pass
     for name in names:
-        run(engine, config, name)
+        run(engine, config, name, device)
 
 
 if __name__ == '__main__':

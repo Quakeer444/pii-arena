@@ -1,6 +1,6 @@
 # Every detector configuration
 
-Pooled outcomes for 103 measured configurations at threshold 0.5. Every number below comes from the saved predictions of the frozen experiment. Runs on a known training source are excluded from these pools, so the eligible dataset count is part of the result and configurations with different counts are not directly comparable.
+Pooled outcomes for 105 measured configurations at threshold 0.5. Every number below comes from the saved predictions of the frozen experiment. Runs on a known training source are excluded from these pools, so the eligible dataset count is part of the result and configurations with different counts are not directly comparable.
 
 `Untouched` means no predicted character reaches the normalized annotation. `Fully hidden` means every character of the annotation is masked after word-boundary expansion. `Masked outside annotations` is the share of characters masked in rows that carry no annotation; those rows are not verified clean content. Speed columns come from the two reference machine groups below and are blank when a configuration was never run there.
 
@@ -57,7 +57,9 @@ A `-ru` suffix switches zero-shot labels to Russian with the same weights, so th
 | spacy-alrosait | spacy | 39/41 | 180,353 / 216,896 | 83.15% | 14.35% | 0.12% | 0.238 | 0.19 | - |
 | nym-base | hf | 38/41 | 35,754 / 206,216 | 17.34% | 64.53% | 9.15% | 0.672 | 3.21 | 0.14 |
 | nym-small | onnx | 38/41 | 39,158 / 206,216 | 18.99% | 62.82% | 9.82% | 0.673 | - | - |
+| bardsai-eu-v3 | hf | 38/41 | 49,757 / 211,692 | 23.50% | 67.56% | 4.85% | 0.672 | - | - |
 | openmed-multilingual | hf | 38/41 | 58,119 / 211,692 | 27.45% | 51.75% | 11.92% | 0.626 | 3.25 | 0.84 |
+| pii-roundtrip | package | 31/41 | 14,238 / 150,267 | 9.48% | 84.22% | 17.24% | 0.672 | - | - |
 | gliner2-fastino-ru | gliner2 | 19/41 | 18,300 / 136,419 | 13.41% | 77.70% | 2.16% | 0.816 | 8.90 | - |
 | gliner2-hivetrace-omni-ru | gliner2 | 19/41 | 29,721 / 136,419 | 21.79% | 71.70% | 3.07% | 0.808 | 8.60 | - |
 | gliner25-fastino-ru | gliner2 | 19/41 | 36,443 / 136,419 | 26.71% | 64.57% | 3.37% | 0.792 | 7.69 | - |

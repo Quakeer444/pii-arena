@@ -15,6 +15,7 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | composition:vote2(pplx,opf2,nvidia) | eligible | Passwords, keys & tokens | 709/746 | 95.04% | 97.05% | 91.55% |
 | model:apararti | eligible | Passwords, keys & tokens | 737/746 | 98.79% | 99.60% | 97.45% |
 | model:bardsai-eu | eligible | Passwords, keys & tokens | 613/746 | 82.17% | 90.21% | 65.68% |
+| model:bardsai-eu-v3 | eligible | Passwords, keys & tokens | 376/746 | 50.40% | 56.57% | 39.01% |
 | model:betterleaks | train | Passwords, keys & tokens | 719/746 | 96.38% | 96.38% | 96.11% |
 | model:credsweeper | eligible | Passwords, keys & tokens | 570/746 | 76.41% | 77.21% | 76.14% |
 | model:credsweeper-noml | eligible | Passwords, keys & tokens | 613/746 | 82.17% | 83.11% | 81.90% |
@@ -53,6 +54,7 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:opf-kz-ru | eligible | Passwords, keys & tokens | 734/746 | 98.39% | 99.33% | 97.18% |
 | model:opf-ru | eligible | Passwords, keys & tokens | 734/746 | 98.39% | 99.60% | 93.16% |
 | model:opf-ru-v2 | eligible | Passwords, keys & tokens | 725/746 | 97.18% | 98.79% | 95.71% |
+| model:pii-roundtrip | eligible | Passwords, keys & tokens | 691/746 | 92.63% | 98.39% | 89.54% |
 | model:pii-shield-onnx | eligible | Passwords, keys & tokens | 735/746 | 98.53% | 99.87% | 97.99% |
 | model:pplx | eligible | Passwords, keys & tokens | 697/746 | 93.43% | 96.11% | 84.99% |
 | model:ru-legal-ner | eligible | Passwords, keys & tokens | 485/746 | 65.01% | 96.92% | 5.36% |

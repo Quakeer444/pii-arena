@@ -11,7 +11,7 @@
 ![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-334155)
 ![Datasets 41](https://img.shields.io/badge/datasets-41-334155)
 ![Annotations 227K+](https://img.shields.io/badge/annotations-227K%2B-334155)
-![Snapshot Sep 2026](https://img.shields.io/badge/snapshot-Sep%202026-334155)
+![Snapshot Dec 2026](https://img.shields.io/badge/snapshot-Dec%202026-334155)
 
 ![PII and secrets detector leaderboard with language and task filters](assets/leaderboard-preview.png)
 
@@ -22,11 +22,11 @@ Find the right detector for **PII**, **secrets**, **English**, **Russian** or **
 | Datasets | **41** |
 | Input rows | **41,643** |
 | Normalized gold annotations | **227,466** |
-| Saved prediction runs | **2,591** |
+| Saved prediction runs | **2,668** |
 | Frozen experiment | **2026-09-09** |
 
 <!-- BEGIN SNAPSHOT -->
-The frozen experiment contains **41 datasets**, **41,643 rows**, **227,466 normalized gold spans** and **2,591 saved prediction runs**. The catalog has 62 execution records, including label variants, mirrors, scanners and rules.
+The frozen experiment contains **41 datasets**, **41,643 rows**, **227,466 normalized gold spans** and **2,668 saved prediction runs**. The catalog has 64 execution records, including label variants, mirrors, scanners and rules.
 <!-- END SNAPSHOT -->
 
 **Scope:** This is a descriptive comparison under one declared masking protocol, not a production-safety certification.

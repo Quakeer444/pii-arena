@@ -94,6 +94,17 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:bardsai-eu | eligible | Organizations | 751/843 | 89.09% | 91.22% | 87.78% |
 | model:bardsai-eu | eligible | Network identifiers | 197/762 | 25.85% | 72.97% | 25.33% |
 | model:bardsai-eu | eligible | Customer & employee IDs | 350/409 | 85.57% | 87.29% | 69.44% |
+| model:bardsai-eu-v3 | train | Passwords, keys & tokens | 371/375 | 98.93% | 99.47% | 98.93% |
+| model:bardsai-eu-v3 | train | Logins & usernames | 226/229 | 98.69% | 98.69% | 98.25% |
+| model:bardsai-eu-v3 | train | Bank accounts & cards | 698/698 | 100.00% | 100.00% | 100.00% |
+| model:bardsai-eu-v3 | train | Documents & identifiers | 885/886 | 99.89% | 99.89% | 99.89% |
+| model:bardsai-eu-v3 | train | People's names | 2233/2245 | 99.47% | 99.47% | 99.47% |
+| model:bardsai-eu-v3 | train | Phone numbers & email | 1190/1199 | 99.25% | 99.50% | 99.08% |
+| model:bardsai-eu-v3 | train | Addresses & locations | 1453/1468 | 98.98% | 99.18% | 98.98% |
+| model:bardsai-eu-v3 | train | Dates & times | 277/277 | 100.00% | 100.00% | 100.00% |
+| model:bardsai-eu-v3 | train | Organizations | 798/843 | 94.66% | 97.27% | 94.66% |
+| model:bardsai-eu-v3 | train | Network identifiers | 757/762 | 99.34% | 99.87% | 99.34% |
+| model:bardsai-eu-v3 | train | Customer & employee IDs | 409/409 | 100.00% | 100.00% | 99.76% |
 | model:davlan-mbert | eligible | Passwords, keys & tokens | 0/375 | 0.00% | 0.80% | 0.00% |
 | model:davlan-mbert | eligible | Logins & usernames | 66/229 | 28.82% | 31.00% | 18.34% |
 | model:davlan-mbert | eligible | Bank accounts & cards | 0/698 | 0.00% | 0.14% | 0.00% |
@@ -699,6 +710,17 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:opf-ru-v2+sent300 | eligible | Organizations | 29/843 | 3.44% | 4.74% | 3.08% |
 | model:opf-ru-v2+sent300 | eligible | Network identifiers | 141/762 | 18.50% | 30.58% | 14.96% |
 | model:opf-ru-v2+sent300 | eligible | Customer & employee IDs | 314/409 | 76.77% | 81.17% | 55.75% |
+| model:pii-roundtrip | train | Passwords, keys & tokens | 312/375 | 83.20% | 97.87% | 83.20% |
+| model:pii-roundtrip | train | Logins & usernames | 229/229 | 100.00% | 100.00% | 99.56% |
+| model:pii-roundtrip | train | Bank accounts & cards | 694/698 | 99.43% | 99.57% | 99.43% |
+| model:pii-roundtrip | train | Documents & identifiers | 876/886 | 98.87% | 99.32% | 98.87% |
+| model:pii-roundtrip | train | People's names | 2240/2245 | 99.78% | 99.78% | 99.78% |
+| model:pii-roundtrip | train | Phone numbers & email | 1192/1199 | 99.42% | 99.58% | 99.42% |
+| model:pii-roundtrip | train | Addresses & locations | 1352/1468 | 92.10% | 93.26% | 92.03% |
+| model:pii-roundtrip | train | Dates & times | 277/277 | 100.00% | 100.00% | 100.00% |
+| model:pii-roundtrip | train | Organizations | 836/843 | 99.17% | 99.88% | 99.17% |
+| model:pii-roundtrip | train | Network identifiers | 760/762 | 99.74% | 99.87% | 99.74% |
+| model:pii-roundtrip | train | Customer & employee IDs | 409/409 | 100.00% | 100.00% | 100.00% |
 | model:pii-shield-onnx | eligible | Passwords, keys & tokens | 158/375 | 42.13% | 61.33% | 37.60% |
 | model:pii-shield-onnx | eligible | Logins & usernames | 102/229 | 44.54% | 49.34% | 22.27% |
 | model:pii-shield-onnx | eligible | Bank accounts & cards | 275/698 | 39.40% | 49.43% | 24.50% |

@@ -114,6 +114,18 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:bardsai-eu | eligible | Network identifiers | 7/15 | 46.67% | 86.67% | 40.00% |
 | model:bardsai-eu | eligible | Customer & employee IDs | 175/195 | 89.74% | 96.92% | 77.44% |
 | model:bardsai-eu | eligible | Other sensitive attributes | 6/18 | 33.33% | 33.33% | 33.33% |
+| model:bardsai-eu-v3 | eligible | Passwords, keys & tokens | 34/39 | 87.18% | 97.44% | 84.62% |
+| model:bardsai-eu-v3 | eligible | Logins & usernames | 53/57 | 92.98% | 92.98% | 87.72% |
+| model:bardsai-eu-v3 | eligible | Bank accounts & cards | 263/267 | 98.50% | 98.88% | 93.63% |
+| model:bardsai-eu-v3 | eligible | Documents & identifiers | 330/338 | 97.63% | 98.82% | 94.97% |
+| model:bardsai-eu-v3 | eligible | People's names | 810/820 | 98.78% | 99.15% | 98.54% |
+| model:bardsai-eu-v3 | eligible | Phone numbers & email | 401/403 | 99.50% | 99.50% | 99.01% |
+| model:bardsai-eu-v3 | eligible | Addresses & locations | 671/692 | 96.97% | 97.69% | 97.25% |
+| model:bardsai-eu-v3 | eligible | Dates & times | 547/570 | 95.96% | 97.02% | 93.51% |
+| model:bardsai-eu-v3 | eligible | Organizations | 157/170 | 92.35% | 98.82% | 93.53% |
+| model:bardsai-eu-v3 | eligible | Network identifiers | 13/15 | 86.67% | 86.67% | 86.67% |
+| model:bardsai-eu-v3 | eligible | Customer & employee IDs | 190/195 | 97.44% | 98.97% | 96.41% |
+| model:bardsai-eu-v3 | eligible | Other sensitive attributes | 18/18 | 100.00% | 100.00% | 100.00% |
 | model:davlan-mbert | eligible | Passwords, keys & tokens | 0/39 | 0.00% | 0.00% | 0.00% |
 | model:davlan-mbert | eligible | Logins & usernames | 4/57 | 7.02% | 7.02% | 1.75% |
 | model:davlan-mbert | eligible | Bank accounts & cards | 0/267 | 0.00% | 0.00% | 0.00% |
@@ -474,6 +486,18 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:opf-ru-v2 | eligible | Network identifiers | 0/15 | 0.00% | 33.33% | 0.00% |
 | model:opf-ru-v2 | eligible | Customer & employee IDs | 19/195 | 9.74% | 44.62% | 2.56% |
 | model:opf-ru-v2 | eligible | Other sensitive attributes | 0/18 | 0.00% | 0.00% | 0.00% |
+| model:pii-roundtrip | eligible | Passwords, keys & tokens | 35/39 | 89.74% | 94.87% | 89.74% |
+| model:pii-roundtrip | eligible | Logins & usernames | 52/57 | 91.23% | 91.23% | 91.23% |
+| model:pii-roundtrip | eligible | Bank accounts & cards | 266/267 | 99.63% | 99.63% | 99.63% |
+| model:pii-roundtrip | eligible | Documents & identifiers | 336/338 | 99.41% | 99.70% | 99.41% |
+| model:pii-roundtrip | eligible | People's names | 809/820 | 98.66% | 99.02% | 98.54% |
+| model:pii-roundtrip | eligible | Phone numbers & email | 401/403 | 99.50% | 99.50% | 99.50% |
+| model:pii-roundtrip | eligible | Addresses & locations | 680/692 | 98.27% | 99.13% | 98.27% |
+| model:pii-roundtrip | eligible | Dates & times | 559/570 | 98.07% | 99.47% | 97.89% |
+| model:pii-roundtrip | eligible | Organizations | 162/170 | 95.29% | 98.24% | 95.29% |
+| model:pii-roundtrip | eligible | Network identifiers | 15/15 | 100.00% | 100.00% | 100.00% |
+| model:pii-roundtrip | eligible | Customer & employee IDs | 194/195 | 99.49% | 99.49% | 99.49% |
+| model:pii-roundtrip | eligible | Other sensitive attributes | 10/18 | 55.56% | 55.56% | 55.56% |
 | model:pii-shield-onnx | eligible | Passwords, keys & tokens | 27/39 | 69.23% | 89.74% | 61.54% |
 | model:pii-shield-onnx | eligible | Logins & usernames | 9/57 | 15.79% | 15.79% | 8.77% |
 | model:pii-shield-onnx | eligible | Bank accounts & cards | 207/267 | 77.53% | 77.53% | 57.30% |
