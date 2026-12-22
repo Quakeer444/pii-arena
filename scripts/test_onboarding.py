@@ -59,6 +59,43 @@ class WorkspaceTests(unittest.TestCase):
                 writer.writerow(row)
         self.item["bench_sha256"] = O.digest(path)
 
+    def test_german_business_offsets_and_controls(self):
+        import german_business as gb
+
+        row = {"id": "p1", "group": "test", "text": "Für: Änne",
+               "expected": [{"start": 5, "end": 9, "kind": "PERSON", "value": "Änne"}]}
+        rid, group, text, spans = gb.convert(row)
+        self.assertEqual((rid, group, text), ("p1", "test", row["text"]))
+        self.assertEqual(json.loads(spans), [{"start": 5, "end": 9, "type": "PERSON"}])
+        self.assertEqual(gb.convert(row | {"expected": []})[3], "[]")
+        for change in ({"start": True}, {"end": 10}, {"kind": "?"}, {"value": "Anne"}):
+            with self.assertRaises(ValueError):
+                gb.convert(row | {"expected": [row["expected"][0] | change]})
+
+    def test_german_business_is_opt_in_and_pinned(self):
+        import german_business as gb
+
+        self.assertNotIn(gb.DATASET["id"], O.catalog()[0])
+        source = self.root / "cases.jsonl"
+        source.write_text("{}\n")
+        with self.assertRaisesRegex(ValueError, "pinned"):
+            gb.stage(source, self.work)
+        self.assertFalse(self.work.exists())
+
+    def test_german_business_cli(self):
+        import german_business as gb
+
+        source = self.root / "cases.jsonl"
+        source.write_text('{"id":"a","text":"Local","group":"test","expected":[]}\n')
+        self.update_csv("Local", [])
+        item = {"raw": {"sha256": O.digest(source)}, "rows": 1, "characters": 5,
+                "original_annotations": 0, "bench_sha256": self.item["bench_sha256"]}
+        args = ["--workspace", str(self.work), "--datasets", gb.DATASET["id"]]
+        with patch.dict(gb.DATASET, item), contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(O.main(["prepare", *args, "--german-business-jsonl", str(source)]), 0)
+            self.assertEqual(O.main(["verify", *args]), 0)
+            self.assertEqual(O.main(["plan", *args, "--models", "demo"]), 0)
+
     def test_missing_is_not_ready(self):
         self.assertEqual(O.check_dataset(self.work, self.item)["status"], "missing")
 

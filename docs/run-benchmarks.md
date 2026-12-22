@@ -53,6 +53,41 @@ The importer validates the entire requested source selection before copying anyt
 
 An archive is not supplied by this branch. Use [source acquisition](sources.md) and the [license notices](../LICENSES/README.md) to establish what you may obtain. `source_mode=files` in archived metadata is not permission to redistribute a dataset. Gated, unclear-license and missing-exporter cases need maintainer work; they are not bypassed by `--download all`.
 
+### Optional German business correspondence
+
+[German Business PII 500](https://huggingface.co/datasets/Dasta-GmbH/german-business-pii-500)
+by DASTA GmbH (v1.0, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+pairs a labelled form with prose containing the same details. The 500 synthetic
+texts use 50 templates and include 100 controls without target annotations.
+The authors generated the spans programmatically without independent review.
+See the [study design and limitations](https://www.dasta-gmbh.de/en/insights/privacy-study/).
+This optional input is excluded from `--datasets all` and the published snapshot.
+
+Run from the repository root. Download only the test file. The importer checks
+the raw and converted SHA-256 digests and performs no network requests.
+
+```sh
+work=.local/german-business
+dataset=german-business-pii-500
+mkdir -p "$work"
+curl -fLsS -o "$work/cases.jsonl" \
+  https://huggingface.co/datasets/Dasta-GmbH/german-business-pii-500/resolve/dd0c8cdf0d3e83dfcd65e48828d11e3f1a6cfd38/cases.jsonl
+uv run python scripts/onboarding.py prepare --workspace "$work" --datasets "$dataset" \
+  --german-business-jsonl "$work/cases.jsonl"
+uv run python scripts/onboarding.py verify --workspace "$work" --datasets "$dataset" --json
+uv run python scripts/onboarding.py plan --workspace "$work" --datasets "$dataset" --models davlan-mbert
+```
+
+Expect 500 rows, 79,427 characters and 900 annotations. The conversion retains
+the original IDs, domains and Unicode character intervals (end exclusive).
+The ID suffixes `-f` and `-p` distinguish the two layouts. PERSON maps to PERSON,
+and EMAIL and PHONE map to CONTACT. The scorer uses its `multi` compatibility
+bucket for this local run. All 500 texts are German (`languages.de`).
+Treat the pairs as a fixed test set. For subgroup analyses recover pair and
+template IDs from the JSONL by row ID and keep each template together.
+A plan does not run inference. Use the same explicit dataset and workspace
+with the run instructions below. Keep text and predictions under `.local/`.
+
 ## 4. See the complete plan before a costly run
 
 ```sh
