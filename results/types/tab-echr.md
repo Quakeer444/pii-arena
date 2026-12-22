@@ -42,6 +42,10 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:bardsai-eu | eligible | People's names | 522/1030 | 50.68% | 96.70% | 45.83% |
 | model:bardsai-eu | eligible | Addresses & locations | 455/516 | 88.18% | 96.51% | 87.02% |
 | model:bardsai-eu | eligible | Organizations | 1451/1950 | 74.41% | 87.08% | 72.87% |
+| model:bardsai-eu-v3 | eligible | Documents & identifiers | 0/334 | 0.00% | 1.80% | 0.00% |
+| model:bardsai-eu-v3 | eligible | People's names | 494/1030 | 47.96% | 97.18% | 50.97% |
+| model:bardsai-eu-v3 | eligible | Addresses & locations | 374/516 | 72.48% | 84.88% | 72.29% |
+| model:bardsai-eu-v3 | eligible | Organizations | 416/1950 | 21.33% | 48.05% | 21.08% |
 | model:davlan-mbert | eligible | Documents & identifiers | 0/334 | 0.00% | 0.30% | 0.00% |
 | model:davlan-mbert | eligible | People's names | 141/1030 | 13.69% | 97.57% | 13.69% |
 | model:davlan-mbert | eligible | Addresses & locations | 442/516 | 85.66% | 98.45% | 85.27% |
@@ -262,6 +266,10 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:opf-ru-v2+sent300 | eligible | People's names | 701/1030 | 68.06% | 76.80% | 67.18% |
 | model:opf-ru-v2+sent300 | eligible | Addresses & locations | 5/516 | 0.97% | 1.55% | 0.97% |
 | model:opf-ru-v2+sent300 | eligible | Organizations | 21/1950 | 1.08% | 2.56% | 0.82% |
+| model:pii-roundtrip | eligible | Documents & identifiers | 18/334 | 5.39% | 5.39% | 5.39% |
+| model:pii-roundtrip | eligible | People's names | 344/1030 | 33.40% | 99.32% | 33.40% |
+| model:pii-roundtrip | eligible | Addresses & locations | 452/516 | 87.60% | 91.09% | 87.60% |
+| model:pii-roundtrip | eligible | Organizations | 1603/1950 | 82.21% | 95.28% | 82.21% |
 | model:pii-shield-onnx | eligible | Documents & identifiers | 94/334 | 28.14% | 63.77% | 12.57% |
 | model:pii-shield-onnx | eligible | People's names | 53/1030 | 5.15% | 36.50% | 3.30% |
 | model:pii-shield-onnx | eligible | Addresses & locations | 254/516 | 49.22% | 60.08% | 37.98% |

@@ -24,6 +24,8 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:apararti | eligible | Addresses & locations | 519/875 | 59.31% | 91.31% | 57.03% |
 | model:bardsai-eu | eligible | People's names | 942/987 | 95.44% | 97.97% | 88.96% |
 | model:bardsai-eu | eligible | Addresses & locations | 286/875 | 32.69% | 96.11% | 30.63% |
+| model:bardsai-eu-v3 | eligible | People's names | 925/987 | 93.72% | 96.96% | 93.11% |
+| model:bardsai-eu-v3 | eligible | Addresses & locations | 505/875 | 57.71% | 98.74% | 56.57% |
 | model:betterleaks | eligible | People's names | 0/987 | 0.00% | 0.00% | 0.00% |
 | model:betterleaks | eligible | Addresses & locations | 0/875 | 0.00% | 0.00% | 0.00% |
 | model:davlan-mbert | eligible | People's names | 926/987 | 93.82% | 97.57% | 77.30% |
@@ -104,6 +106,8 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:opf-ru | eligible | Addresses & locations | 110/875 | 12.57% | 99.43% | 0.23% |
 | model:opf-ru-v2 | eligible | People's names | 747/987 | 75.68% | 87.84% | 67.38% |
 | model:opf-ru-v2 | eligible | Addresses & locations | 539/875 | 61.60% | 90.51% | 61.14% |
+| model:pii-roundtrip | eligible | People's names | 987/987 | 100.00% | 100.00% | 100.00% |
+| model:pii-roundtrip | eligible | Addresses & locations | 821/875 | 93.83% | 100.00% | 93.83% |
 | model:pii-shield-onnx | eligible | People's names | 766/987 | 77.61% | 92.71% | 71.73% |
 | model:pii-shield-onnx | eligible | Addresses & locations | 216/875 | 24.69% | 81.60% | 22.74% |
 | model:pplx | eligible | People's names | 980/987 | 99.29% | 99.49% | 97.16% |

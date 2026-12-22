@@ -51,6 +51,11 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:bardsai-eu | eligible | People's names | 138/430 | 32.09% | 97.21% | 32.09% |
 | model:bardsai-eu | eligible | Phone numbers & email | 61/205 | 29.76% | 98.05% | 29.76% |
 | model:bardsai-eu | eligible | Addresses & locations | 277/1501 | 18.45% | 98.80% | 18.25% |
+| model:bardsai-eu-v3 | eligible | Bank accounts & cards | 65/1054 | 6.17% | 98.96% | 5.60% |
+| model:bardsai-eu-v3 | eligible | Documents & identifiers | 33/268 | 12.31% | 80.22% | 11.94% |
+| model:bardsai-eu-v3 | eligible | People's names | 141/430 | 32.79% | 97.44% | 32.09% |
+| model:bardsai-eu-v3 | eligible | Phone numbers & email | 8/205 | 3.90% | 99.02% | 4.39% |
+| model:bardsai-eu-v3 | eligible | Addresses & locations | 2/1501 | 0.13% | 92.74% | 0.13% |
 | model:davlan-mbert | eligible | Bank accounts & cards | 0/1054 | 0.00% | 0.00% | 0.00% |
 | model:davlan-mbert | eligible | Documents & identifiers | 0/268 | 0.00% | 0.00% | 0.00% |
 | model:davlan-mbert | eligible | People's names | 139/430 | 32.33% | 98.84% | 29.77% |
@@ -241,6 +246,11 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:opf-ru-v2 | eligible | People's names | 69/430 | 16.05% | 68.14% | 12.56% |
 | model:opf-ru-v2 | eligible | Phone numbers & email | 6/205 | 2.93% | 99.51% | 3.41% |
 | model:opf-ru-v2 | eligible | Addresses & locations | 20/1501 | 1.33% | 98.33% | 1.27% |
+| model:pii-roundtrip | eligible | Bank accounts & cards | 70/1054 | 6.64% | 100.00% | 6.64% |
+| model:pii-roundtrip | eligible | Documents & identifiers | 41/268 | 15.30% | 97.01% | 15.30% |
+| model:pii-roundtrip | eligible | People's names | 147/430 | 34.19% | 99.77% | 34.19% |
+| model:pii-roundtrip | eligible | Phone numbers & email | 9/205 | 4.39% | 99.51% | 4.39% |
+| model:pii-roundtrip | eligible | Addresses & locations | 36/1501 | 2.40% | 100.00% | 2.40% |
 | model:pii-shield-onnx | eligible | Bank accounts & cards | 68/1054 | 6.45% | 96.02% | 6.26% |
 | model:pii-shield-onnx | eligible | Documents & identifiers | 24/268 | 8.96% | 50.00% | 4.48% |
 | model:pii-shield-onnx | eligible | People's names | 81/430 | 18.84% | 82.79% | 14.42% |

@@ -23,6 +23,7 @@ A `-ru` suffix changes zero-shot labels to Russian using the same weights. Such 
 | ru-legal-ner | 18/18 | 35,601 / 135,838 | 26.21% |
 | gliner-urchade | 18/18 | 35,729 / 135,838 | 26.30% |
 | gliner25-fastino-ru | 18/18 | 36,178 / 135,838 | 26.63% |
+| bardsai-eu-v3 | 18/18 | 36,355 / 135,838 | 26.76% |
 | gliner-pii-edge | 18/18 | 38,386 / 135,838 | 28.26% |
 | gliner2-large | 18/18 | 38,450 / 135,838 | 28.31% |
 | pii-shield-onnx | 18/18 | 38,653 / 135,838 | 28.46% |
@@ -61,6 +62,7 @@ A `-ru` suffix changes zero-shot labels to Russian using the same weights. Such 
 | nym-small | 17/18 | 25,347 / 126,341 | 20.06% |
 | opf-ru | 17/18 | 48,162 / 131,033 | 36.76% |
 | spacy-alrosait | 16/18 | 88,917 / 125,268 | 70.98% |
+| pii-roundtrip | 14/18 | 12,533 / 121,457 | 10.32% |
 | betterleaks *(historical pre-fix)* | 7/18 | 33,233 / 33,250 | 99.95% |
 | gitleaks *(corrected rerun)* | 7/18 | 33,233 / 33,250 | 99.95% |
 | openai-base-onnx | 4/18 | 8,408 / 48,779 | 17.24% |
@@ -95,6 +97,7 @@ Datasets: [alexen2](datasets/alexen2.md), [alrosait](datasets/alrosait.md), [cor
 | traciora | 1/1 | 17 / 581 | 2.93% |
 | openmed-multilingual | 1/1 | 20 / 581 | 3.44% |
 | nym-base | 1/1 | 21 / 581 | 3.61% |
+| pii-roundtrip | 1/1 | 28 / 581 | 4.82% |
 | nym-small | 1/1 | 32 / 581 | 5.51% |
 | ru-legal-ner | 1/1 | 52 / 581 | 8.95% |
 | bardsai-eu | 1/1 | 55 / 581 | 9.47% |
@@ -102,6 +105,7 @@ Datasets: [alexen2](datasets/alexen2.md), [alrosait](datasets/alrosait.md), [cor
 | kalyan-ettin | 1/1 | 86 / 581 | 14.80% |
 | openmed-nemotron | 1/1 | 86 / 581 | 14.80% |
 | rules-ru | 1/1 | 105 / 581 | 18.07% |
+| bardsai-eu-v3 | 1/1 | 114 / 581 | 19.62% |
 | mmbert32k | 1/1 | 136 / 581 | 23.41% |
 | fef2-secret-ru | 1/1 | 150 / 581 | 25.82% |
 | nuner-zero | 1/1 | 198 / 581 | 34.08% |
@@ -178,6 +182,7 @@ Datasets: [synth-secrets-ru](datasets/synth-secrets-ru.md).
 | rules-ru | 8/8 | 30,078 / 34,073 | 88.28% |
 | natasha | 8/8 | 30,412 / 34,073 | 89.26% |
 | spacy-alrosait | 8/8 | 34,066 / 34,073 | 99.98% |
+| pii-roundtrip | 7/8 | 1,509 / 24,682 | 6.11% |
 | gliner2-hivetrace-omni | 7/8 | 2,778 / 24,682 | 11.26% |
 | gliner-nvidia | 7/8 | 3,002 / 24,682 | 12.16% |
 | nym-small | 7/8 | 4,589 / 30,489 | 15.05% |
@@ -185,6 +190,7 @@ Datasets: [synth-secrets-ru](datasets/synth-secrets-ru.md).
 | kalyan-ettin | 7/8 | 5,775 / 24,682 | 23.40% |
 | openmed-nemotron | 7/8 | 6,080 / 24,682 | 24.63% |
 | gliner2-hivetrace-uni | 7/8 | 9,625 / 24,682 | 39.00% |
+| bardsai-eu-v3 | 6/8 | 3,852 / 22,783 | 16.91% |
 | openmed-multilingual | 6/8 | 3,940 / 22,783 | 17.29% |
 | openai-base-onnx | 3/8 | 6,737 / 15,463 | 43.57% |
 | ner-ru-gherman-onnx | 3/8 | 8,957 / 15,463 | 57.93% |
@@ -207,6 +213,7 @@ Datasets: [ameau01](datasets/ameau01.md), [dialogpii-en](datasets/dialogpii-en.m
 | traciora | 9/9 | 144 / 3,547 | 4.06% |
 | nym-base | 9/9 | 156 / 3,547 | 4.40% |
 | nym-small | 9/9 | 168 / 3,547 | 4.74% |
+| pii-roundtrip | 9/9 | 168 / 3,547 | 4.74% |
 | opf-ru-v2 | 9/9 | 175 / 3,547 | 4.93% |
 | openmed-multilingual | 9/9 | 264 / 3,547 | 7.44% |
 | openai-base | 9/9 | 272 / 3,547 | 7.67% |
@@ -223,6 +230,7 @@ Datasets: [ameau01](datasets/ameau01.md), [dialogpii-en](datasets/dialogpii-en.m
 | gliner-nvidia | 9/9 | 1,170 / 3,547 | 32.99% |
 | fef2-secret-ru | 9/9 | 1,329 / 3,547 | 37.47% |
 | rules-ru | 9/9 | 1,330 / 3,547 | 37.50% |
+| bardsai-eu-v3 | 9/9 | 1,384 / 3,547 | 39.02% |
 | gravitee-small | 9/9 | 1,485 / 3,547 | 41.87% |
 | gliner-urchade | 9/9 | 1,710 / 3,547 | 48.21% |
 | gliner2-hivetrace-omni | 9/9 | 1,915 / 3,547 | 53.99% |
@@ -299,6 +307,7 @@ Datasets: [arthur-passwords](datasets/arthur-passwords.md), [corrupt-secrets-iss
 | rules-ru | 5/5 | 48,473 / 53,427 | 90.73% |
 | natasha | 5/5 | 49,810 / 53,427 | 93.23% |
 | spacy-alrosait | 5/5 | 53,242 / 53,427 | 99.65% |
+| bardsai-eu-v3 | 4/5 | 8,052 / 48,943 | 16.45% |
 | nym-base | 4/5 | 7,975 / 45,258 | 17.62% |
 | gliner2-hivetrace-omni | 4/5 | 8,964 / 48,943 | 18.32% |
 | nym-small | 4/5 | 9,022 / 45,258 | 19.93% |

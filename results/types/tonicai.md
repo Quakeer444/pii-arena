@@ -42,6 +42,10 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:bardsai-eu | eligible | People's names | 1114/1530 | 72.81% | 72.94% | 67.71% |
 | model:bardsai-eu | eligible | Phone numbers & email | 5/365 | 1.37% | 99.45% | 0.27% |
 | model:bardsai-eu | eligible | Organizations | 164/426 | 38.50% | 40.61% | 35.45% |
+| model:bardsai-eu-v3 | eligible | Logins & usernames | 8/96 | 8.33% | 82.29% | 8.33% |
+| model:bardsai-eu-v3 | eligible | People's names | 1144/1530 | 74.77% | 74.77% | 73.99% |
+| model:bardsai-eu-v3 | eligible | Phone numbers & email | 363/365 | 99.45% | 100.00% | 99.45% |
+| model:bardsai-eu-v3 | eligible | Organizations | 75/426 | 17.61% | 19.72% | 16.90% |
 | model:davlan-mbert | eligible | Logins & usernames | 1/96 | 1.04% | 15.62% | 0.00% |
 | model:davlan-mbert | eligible | People's names | 779/1530 | 50.92% | 50.98% | 49.67% |
 | model:davlan-mbert | eligible | Phone numbers & email | 15/365 | 4.11% | 33.15% | 1.92% |
@@ -162,6 +166,10 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:opf-ru-v2 | eligible | People's names | 544/1530 | 35.56% | 35.62% | 34.51% |
 | model:opf-ru-v2 | eligible | Phone numbers & email | 361/365 | 98.90% | 100.00% | 98.90% |
 | model:opf-ru-v2 | eligible | Organizations | 14/426 | 3.29% | 3.29% | 2.58% |
+| model:pii-roundtrip | eligible | Logins & usernames | 27/96 | 28.12% | 100.00% | 28.12% |
+| model:pii-roundtrip | eligible | People's names | 1518/1530 | 99.22% | 99.22% | 99.15% |
+| model:pii-roundtrip | eligible | Phone numbers & email | 363/365 | 99.45% | 100.00% | 99.45% |
+| model:pii-roundtrip | eligible | Organizations | 328/426 | 77.00% | 80.28% | 76.76% |
 | model:pii-shield-onnx | eligible | Logins & usernames | 10/96 | 10.42% | 54.17% | 8.33% |
 | model:pii-shield-onnx | eligible | People's names | 224/1530 | 14.64% | 14.71% | 10.20% |
 | model:pii-shield-onnx | eligible | Phone numbers & email | 361/365 | 98.90% | 99.73% | 97.81% |

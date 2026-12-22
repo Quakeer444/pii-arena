@@ -4,6 +4,7 @@ Main metric: **missed** - gold spans no predicted character touched. Score thres
 
 | model | missed | missed % [95% CI] | hidden | char F1 [95% CI] | P | R | entity exact | entity overlap | typed F1 | rows touched | chars masked | dropped spans | ms/row | params | train |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| pii-roundtrip | **96** | 4.0% [3.1%, 4.8%] | 92.5% | 0.760 [0.746, 0.775] | 0.627 | 0.965 | 0.595 | 0.733 | 0.680 | 253/440 | 2723 | 0 | - | - |  |
 | gliner2-fastino | **108** | 4.5% [3.5%, 5.4%] | 92.2% | 0.885 [0.874, 0.896] | 0.822 | 0.958 | 0.817 | 0.863 | 0.864 | 154/440 | 1172 | 4 | 2 | 307M |  |
 | gliner2-large | **136** | 5.6% [4.7%, 6.7%] | 91.6% | 0.844 [0.831, 0.857] | 0.762 | 0.946 | 0.729 | 0.827 | 0.817 | 275/440 | 2372 | 2 | 5 | 486M |  |
 | gliner-nvidia | **171** | 7.1% [5.9%, 8.3%] | 88.7% | 0.915 [0.906, 0.924] | 0.911 | 0.920 | 0.856 | 0.917 | 0.875 | 92/440 | 608 | 0 | 4 | 445M |  |
@@ -20,6 +21,7 @@ Main metric: **missed** - gold spans no predicted character touched. Score thres
 | nuner-zero | **689** | 28.5% [25.8%, 31.2%] | 67.5% | 0.794 [0.778, 0.810] | 0.761 | 0.831 | 0.599 | 0.716 | 0.732 | 231/440 | 2208 | 0 | 4 | 449M |  |
 | openmed-nemotron | **701** | 29.0% [27.1%, 31.1%] | 67.3% | 0.818 [0.805, 0.832] | 0.870 | 0.772 | 0.690 | 0.762 | 0.755 | 61/440 | 317 | 0 | 26 | 1.4B |  |
 | bardsai-eu | **738** | 30.5% [28.3%, 32.9%] | 53.6% | 0.732 [0.715, 0.749] | 0.863 | 0.636 | 0.462 | 0.781 | 0.201 | 13/440 | 106 | 0 | 193 | - |  |
+| bardsai-eu-v3 | **745** | 30.8% [28.7%, 33.1%] | 65.8% | 0.840 [0.827, 0.853] | 0.920 | 0.773 | 0.629 | 0.780 | 0.457 | 29/440 | 169 | 0 | 1 | 308M |  |
 | gliner2-hivetrace-uni | **755** | 31.2% [29.1%, 33.3%] | 67.4% | 0.814 [0.799, 0.830] | 0.903 | 0.741 | 0.740 | 0.771 | 0.759 | 76/440 | 517 | 0 | 7 | 147M |  |
 | openai-base | **761** | 31.5% [29.3%, 33.8%] | 65.4% | 0.841 [0.827, 0.854] | 0.949 | 0.755 | 0.642 | 0.795 | 0.763 | 14/440 | 124 | 0 | 70 | 1.4B |  |
 | openmed-multilingual | **762** | 31.5% [29.5%, 33.7%] | 63.4% | 0.815 [0.801, 0.828] | 0.869 | 0.768 | 0.644 | 0.721 | 0.707 | 124/440 | 574 | 0 | 24 | 1.4B |  |
@@ -46,13 +48,14 @@ Main metric: **missed** - gold spans no predicted character touched. Score thres
 | natasha | **2103** | 87.0% [85.2%, 88.8%] | 11.3% | 0.186 [0.158, 0.213] | 0.780 | 0.105 | 0.111 | 0.228 | 0.058 | 1/440 | 2 | 0 | 1 | - |  |
 | spacy-alrosait | **2416** | 100.0% [99.9%, 100.0%] | 0.0% | 0.000 [0.000, 0.001] | 0.556 | 0.000 | 0.000 | 0.001 | 0.000 | 0/440 | 0 | 0 | 2 | - |  |
 
-Neighbours by rank a paired bootstrap cannot tell apart (95%, missed %) - pairs, not a transitive chain, so `a ≈ b` and `b ≈ c` do not make `a ≈ c`: gliner-nvidia ≈ gliner2-hivetrace-omni; gliner2-vladlinv ≈ gliner-stream-pii; gliner-stream-pii ≈ gliner25-fastino; gliner25-fastino ≈ mmbert32k; mmbert32k ≈ kalyan-ettin; kalyan-ettin ≈ nuner-zero; nuner-zero ≈ openmed-nemotron; openmed-nemotron ≈ bardsai-eu; bardsai-eu ≈ gliner2-hivetrace-uni; gliner2-hivetrace-uni ≈ openai-base; openai-base ≈ openmed-multilingual; nym-small ≈ ner-ru-yqelz; ner-ru-yqelz ≈ opf-ru; opf-ru ≈ apararti; apararti ≈ davlan-xlmr; davlan-xlmr ≈ nym-base; nym-base ≈ opf-kz-ru; traciora ≈ ru-pii-ner; ru-pii-ner ≈ ner-ru-gherman; stanza-ru ≈ davlan-mbert; davlan-mbert ≈ gliner-pii-base; gliner-pii-base ≈ gliner-urchade; gliner-urchade ≈ opf-ru-v2; fef2-secret-ru ≈ spacy-ru-lg; spacy-ru-lg ≈ natasha
+Neighbours by rank a paired bootstrap cannot tell apart (95%, missed %) - pairs, not a transitive chain, so `a ≈ b` and `b ≈ c` do not make `a ≈ c`: pii-roundtrip ≈ gliner2-fastino; gliner-nvidia ≈ gliner2-hivetrace-omni; gliner2-vladlinv ≈ gliner-stream-pii; gliner-stream-pii ≈ gliner25-fastino; gliner25-fastino ≈ mmbert32k; mmbert32k ≈ kalyan-ettin; kalyan-ettin ≈ nuner-zero; nuner-zero ≈ openmed-nemotron; openmed-nemotron ≈ bardsai-eu; bardsai-eu ≈ bardsai-eu-v3; bardsai-eu-v3 ≈ gliner2-hivetrace-uni; gliner2-hivetrace-uni ≈ openai-base; openai-base ≈ openmed-multilingual; nym-small ≈ ner-ru-yqelz; ner-ru-yqelz ≈ opf-ru; opf-ru ≈ apararti; apararti ≈ davlan-xlmr; davlan-xlmr ≈ nym-base; nym-base ≈ opf-kz-ru; traciora ≈ ru-pii-ner; ru-pii-ner ≈ ner-ru-gherman; stanza-ru ≈ davlan-mbert; davlan-mbert ≈ gliner-pii-base; gliner-pii-base ≈ gliner-urchade; gliner-urchade ≈ opf-ru-v2; fef2-secret-ru ≈ spacy-ru-lg; spacy-ru-lg ≈ natasha
 
 ## Missed by group
 
 | model | PERSON | CONTACT | ACCOUNT | ORG |
 |---|---|---|---|---|
 | spans in gold | 1530 | 365 | 96 | 426 |
+| pii-roundtrip | 12 (0.8%) | 0 (0.0%) | 0 (0.0%) | 84 (19.7%) |
 | gliner2-fastino | 30 (2.0%) | 0 (0.0%) | 13 (13.5%) | 65 (15.3%) |
 | gliner2-large | 49 (3.2%) | 1 (0.3%) | 20 (20.8%) | 66 (15.5%) |
 | gliner-nvidia | 29 (1.9%) | 0 (0.0%) | 22 (22.9%) | 120 (28.2%) |
@@ -69,6 +72,7 @@ Neighbours by rank a paired bootstrap cannot tell apart (95%, missed %) - pairs,
 | nuner-zero | 628 (41.0%) | 0 (0.0%) | 0 (0.0%) | 61 (14.3%) |
 | openmed-nemotron | 329 (21.5%) | 0 (0.0%) | 27 (28.1%) | 345 (81.0%) |
 | bardsai-eu | 414 (27.1%) | 2 (0.5%) | 69 (71.9%) | 253 (59.4%) |
+| bardsai-eu-v3 | 386 (25.2%) | 0 (0.0%) | 17 (17.7%) | 342 (80.3%) |
 | gliner2-hivetrace-uni | 417 (27.3%) | 0 (0.0%) | 76 (79.2%) | 262 (61.5%) |
 | openai-base | 355 (23.2%) | 0 (0.0%) | 4 (4.2%) | 402 (94.4%) |
 | openmed-multilingual | 414 (27.1%) | 0 (0.0%) | 9 (9.4%) | 339 (79.6%) |
@@ -97,20 +101,20 @@ Neighbours by rank a paired bootstrap cannot tell apart (95%, missed %) - pairs,
 
 ## Char recall by gold type
 
-| type | group | gliner2-fastino | gliner2-large | gliner-nvidia | gliner2-hivetrace-omni | gliner-pii-edge | gravitee-small | gliner-multi-v21 | pplx | gliner2-vladlinv | gliner-stream-pii | gliner25-fastino | mmbert32k | kalyan-ettin | nuner-zero | openmed-nemotron | bardsai-eu | gliner2-hivetrace-uni | openai-base | openmed-multilingual | nym-small | ner-ru-yqelz | opf-ru | apararti | davlan-xlmr | nym-base | opf-kz-ru | traciora | ru-pii-ner | ner-ru-gherman | stanza-ru | davlan-mbert | gliner-pii-base | gliner-urchade | opf-ru-v2 | ru-legal-ner | pii-shield-onnx | rules-ru | fef2-secret-ru | spacy-ru-lg | natasha | spacy-alrosait |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| EMAIL_ADDRESS | CONTACT | 0.999 | 0.992 | 0.972 | 0.997 | 0.892 | 1.000 | 0.639 | 1.000 | 0.984 | 0.564 | 0.999 | 0.907 | 0.999 | 0.997 | 0.994 | 0.677 | 0.995 | 1.000 | 0.990 | 0.994 | 0.153 | 0.996 | 1.000 | 0.111 | 0.976 | 0.999 | 1.000 | 0.967 | 0.220 | 0.254 | 0.176 | 0.436 | 0.898 | 0.998 | 0.949 | 0.996 | 0.997 | 0.736 | 0.016 | 0.000 | 0.000 |
-| NAME_FAMILY | PERSON | 0.974 | 0.959 | 0.995 | 0.987 | 0.740 | 0.990 | 0.907 | 0.907 | 0.903 | 0.710 | 0.365 | 0.919 | 0.897 | 0.199 | 0.839 | 0.825 | 0.083 | 0.786 | 0.775 | 0.743 | 0.876 | 0.751 | 0.755 | 0.812 | 0.823 | 0.708 | 0.692 | 0.643 | 0.530 | 0.516 | 0.523 | 0.548 | 0.163 | 0.622 | 0.337 | 0.456 | 0.000 | 0.038 | 0.200 | 0.163 | 0.000 |
-| NAME_GIVEN | PERSON | 0.983 | 0.969 | 0.979 | 0.961 | 0.928 | 0.959 | 0.829 | 0.902 | 0.915 | 0.804 | 0.747 | 0.787 | 0.800 | 0.634 | 0.802 | 0.746 | 0.805 | 0.774 | 0.761 | 0.671 | 0.688 | 0.693 | 0.679 | 0.776 | 0.566 | 0.587 | 0.508 | 0.553 | 0.634 | 0.542 | 0.526 | 0.316 | 0.173 | 0.343 | 0.176 | 0.125 | 0.000 | 0.018 | 0.203 | 0.159 | 0.001 |
-| ORGANIZATION | ORG | 0.887 | 0.885 | 0.782 | 0.833 | 0.732 | 0.442 | 0.844 | 0.163 | 0.095 | 0.356 | 0.812 | 0.333 | 0.322 | 0.913 | 0.214 | 0.465 | 0.406 | 0.053 | 0.218 | 0.384 | 0.841 | 0.066 | 0.052 | 0.508 | 0.369 | 0.035 | 0.056 | 0.031 | 0.060 | 0.444 | 0.414 | 0.755 | 0.813 | 0.043 | 0.214 | 0.077 | 0.011 | 0.039 | 0.155 | 0.134 | 0.000 |
-| USERNAME | ACCOUNT | 0.765 | 0.706 | 0.639 | 0.679 | 0.826 | 0.719 | 0.517 | 0.881 | 0.526 | 0.717 | 0.217 | 0.583 | 0.549 | 0.869 | 0.602 | 0.204 | 0.174 | 0.868 | 0.774 | 0.784 | 0.013 | 0.718 | 0.897 | 0.023 | 0.654 | 0.781 | 0.800 | 0.527 | 0.313 | 0.237 | 0.149 | 0.270 | 0.925 | 0.732 | 0.432 | 0.488 | 0.872 | 0.021 | 0.000 | 0.415 | 0.000 |
+| type | group | pii-roundtrip | gliner2-fastino | gliner2-large | gliner-nvidia | gliner2-hivetrace-omni | gliner-pii-edge | gravitee-small | gliner-multi-v21 | pplx | gliner2-vladlinv | gliner-stream-pii | gliner25-fastino | mmbert32k | kalyan-ettin | nuner-zero | openmed-nemotron | bardsai-eu | bardsai-eu-v3 | gliner2-hivetrace-uni | openai-base | openmed-multilingual | nym-small | ner-ru-yqelz | opf-ru | apararti | davlan-xlmr | nym-base | opf-kz-ru | traciora | ru-pii-ner | ner-ru-gherman | stanza-ru | davlan-mbert | gliner-pii-base | gliner-urchade | opf-ru-v2 | ru-legal-ner | pii-shield-onnx | rules-ru | fef2-secret-ru | spacy-ru-lg | natasha | spacy-alrosait |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| EMAIL_ADDRESS | CONTACT | 0.999 | 0.999 | 0.992 | 0.972 | 0.997 | 0.892 | 1.000 | 0.639 | 1.000 | 0.984 | 0.564 | 0.999 | 0.907 | 0.999 | 0.997 | 0.994 | 0.677 | 0.997 | 0.995 | 1.000 | 0.990 | 0.994 | 0.153 | 0.996 | 1.000 | 0.111 | 0.976 | 0.999 | 1.000 | 0.967 | 0.220 | 0.254 | 0.176 | 0.436 | 0.898 | 0.998 | 0.949 | 0.996 | 0.997 | 0.736 | 0.016 | 0.000 | 0.000 |
+| NAME_FAMILY | PERSON | 1.000 | 0.974 | 0.959 | 0.995 | 0.987 | 0.740 | 0.990 | 0.907 | 0.907 | 0.903 | 0.710 | 0.365 | 0.919 | 0.897 | 0.199 | 0.839 | 0.825 | 0.931 | 0.083 | 0.786 | 0.775 | 0.743 | 0.876 | 0.751 | 0.755 | 0.812 | 0.823 | 0.708 | 0.692 | 0.643 | 0.530 | 0.516 | 0.523 | 0.548 | 0.163 | 0.622 | 0.337 | 0.456 | 0.000 | 0.038 | 0.200 | 0.163 | 0.000 |
+| NAME_GIVEN | PERSON | 0.993 | 0.983 | 0.969 | 0.979 | 0.961 | 0.928 | 0.959 | 0.829 | 0.902 | 0.915 | 0.804 | 0.747 | 0.787 | 0.800 | 0.634 | 0.802 | 0.746 | 0.760 | 0.805 | 0.774 | 0.761 | 0.671 | 0.688 | 0.693 | 0.679 | 0.776 | 0.566 | 0.587 | 0.508 | 0.553 | 0.634 | 0.542 | 0.526 | 0.316 | 0.173 | 0.343 | 0.176 | 0.125 | 0.000 | 0.018 | 0.203 | 0.159 | 0.001 |
+| ORGANIZATION | ORG | 0.850 | 0.887 | 0.885 | 0.782 | 0.833 | 0.732 | 0.442 | 0.844 | 0.163 | 0.095 | 0.356 | 0.812 | 0.333 | 0.322 | 0.913 | 0.214 | 0.465 | 0.225 | 0.406 | 0.053 | 0.218 | 0.384 | 0.841 | 0.066 | 0.052 | 0.508 | 0.369 | 0.035 | 0.056 | 0.031 | 0.060 | 0.444 | 0.414 | 0.755 | 0.813 | 0.043 | 0.214 | 0.077 | 0.011 | 0.039 | 0.155 | 0.134 | 0.000 |
+| USERNAME | ACCOUNT | 0.901 | 0.765 | 0.706 | 0.639 | 0.679 | 0.826 | 0.719 | 0.517 | 0.881 | 0.526 | 0.717 | 0.217 | 0.583 | 0.549 | 0.869 | 0.602 | 0.204 | 0.690 | 0.174 | 0.868 | 0.774 | 0.784 | 0.013 | 0.718 | 0.897 | 0.023 | 0.654 | 0.781 | 0.800 | 0.527 | 0.313 | 0.237 | 0.149 | 0.270 | 0.925 | 0.732 | 0.432 | 0.488 | 0.872 | 0.021 | 0.000 | 0.415 | 0.000 |
 
 ## char F1 by domain
 
-| domain | n | gliner2-fastino | gliner2-large | gliner-nvidia | gliner2-hivetrace-omni | gliner-pii-edge | gravitee-small | gliner-multi-v21 | pplx | gliner2-vladlinv | gliner-stream-pii | gliner25-fastino | mmbert32k | kalyan-ettin | nuner-zero | openmed-nemotron | bardsai-eu | gliner2-hivetrace-uni | openai-base | openmed-multilingual | nym-small | ner-ru-yqelz | opf-ru | apararti | davlan-xlmr | nym-base | opf-kz-ru | traciora | ru-pii-ner | ner-ru-gherman | stanza-ru | davlan-mbert | gliner-pii-base | gliner-urchade | opf-ru-v2 | ru-legal-ner | pii-shield-onnx | rules-ru | fef2-secret-ru | spacy-ru-lg | natasha | spacy-alrosait |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| email | 194 | 0.887 | 0.874 | 0.931 | 0.895 | 0.844 | 0.753 | 0.787 | 0.785 | 0.787 | 0.739 | 0.782 | 0.806 | 0.805 | 0.711 | 0.788 | 0.829 | 0.779 | 0.781 | 0.814 | 0.869 | 0.680 | 0.742 | 0.735 | 0.841 | 0.830 | 0.706 | 0.662 | 0.723 | 0.737 | 0.271 | 0.786 | 0.700 | 0.495 | 0.608 | 0.334 | 0.408 | 0.280 | 0.245 | 0.333 | 0.383 | 0.000 |
-| slack | 1306 | 0.884 | 0.833 | 0.909 | 0.889 | 0.832 | 0.802 | 0.750 | 0.875 | 0.885 | 0.644 | 0.795 | 0.840 | 0.821 | 0.822 | 0.831 | 0.679 | 0.828 | 0.864 | 0.815 | 0.839 | 0.436 | 0.845 | 0.845 | 0.361 | 0.810 | 0.827 | 0.826 | 0.742 | 0.358 | 0.282 | 0.264 | 0.496 | 0.728 | 0.797 | 0.608 | 0.741 | 0.758 | 0.561 | 0.055 | 0.082 | 0.001 |
+| domain | n | pii-roundtrip | gliner2-fastino | gliner2-large | gliner-nvidia | gliner2-hivetrace-omni | gliner-pii-edge | gravitee-small | gliner-multi-v21 | pplx | gliner2-vladlinv | gliner-stream-pii | gliner25-fastino | mmbert32k | kalyan-ettin | nuner-zero | openmed-nemotron | bardsai-eu | bardsai-eu-v3 | gliner2-hivetrace-uni | openai-base | openmed-multilingual | nym-small | ner-ru-yqelz | opf-ru | apararti | davlan-xlmr | nym-base | opf-kz-ru | traciora | ru-pii-ner | ner-ru-gherman | stanza-ru | davlan-mbert | gliner-pii-base | gliner-urchade | opf-ru-v2 | ru-legal-ner | pii-shield-onnx | rules-ru | fef2-secret-ru | spacy-ru-lg | natasha | spacy-alrosait |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| email | 194 | 0.730 | 0.887 | 0.874 | 0.931 | 0.895 | 0.844 | 0.753 | 0.787 | 0.785 | 0.787 | 0.739 | 0.782 | 0.806 | 0.805 | 0.711 | 0.788 | 0.829 | 0.827 | 0.779 | 0.781 | 0.814 | 0.869 | 0.680 | 0.742 | 0.735 | 0.841 | 0.830 | 0.706 | 0.662 | 0.723 | 0.737 | 0.271 | 0.786 | 0.700 | 0.495 | 0.608 | 0.334 | 0.408 | 0.280 | 0.245 | 0.333 | 0.383 | 0.000 |
+| slack | 1306 | 0.773 | 0.884 | 0.833 | 0.909 | 0.889 | 0.832 | 0.802 | 0.750 | 0.875 | 0.885 | 0.644 | 0.795 | 0.840 | 0.821 | 0.822 | 0.831 | 0.679 | 0.846 | 0.828 | 0.864 | 0.815 | 0.839 | 0.436 | 0.845 | 0.845 | 0.361 | 0.810 | 0.827 | 0.826 | 0.742 | 0.358 | 0.282 | 0.264 | 0.496 | 0.728 | 0.797 | 0.608 | 0.741 | 0.758 | 0.561 | 0.055 | 0.082 | 0.001 |
 
 ## Missed at thresholds 0.5 / 0.3 / 0.2 / 0.1
 
@@ -118,6 +122,7 @@ Only models that return a score. A lower threshold keeps more spans: fewer misse
 
 | model | 0.5 | 0.3 | 0.2 | 0.1 |
 |---|---|---|---|---|
+| pii-roundtrip | 96 (4.0%) | 96 (4.0%) | 96 (4.0%) | 96 (4.0%) |
 | gliner2-fastino | 108 (4.5%) | 70 (2.9%) | 61 (2.5%) | 55 (2.3%) |
 | gliner2-large | 136 (5.6%) | 81 (3.4%) | 68 (2.8%) | 55 (2.3%) |
 | gliner-nvidia | 171 (7.1%) | 118 (4.9%) | 88 (3.6%) | 70 (2.9%) |
@@ -133,6 +138,7 @@ Only models that return a score. A lower threshold keeps more spans: fewer misse
 | nuner-zero | 689 (28.5%) | 439 (18.2%) | 335 (13.9%) | 221 (9.1%) |
 | openmed-nemotron | 701 (29.0%) | 606 (25.1%) | 602 (24.9%) | 602 (24.9%) |
 | bardsai-eu | 738 (30.5%) | 700 (29.0%) | 693 (28.7%) | 693 (28.7%) |
+| bardsai-eu-v3 | 745 (30.8%) | 685 (28.3%) | 680 (28.1%) | 680 (28.1%) |
 | gliner2-hivetrace-uni | 755 (31.2%) | 528 (21.8%) | 367 (15.2%) | 220 (9.1%) |
 | openai-base | 761 (31.5%) | 759 (31.4%) | 759 (31.4%) | 759 (31.4%) |
 | openmed-multilingual | 762 (31.5%) | 715 (29.6%) | 714 (29.5%) | 714 (29.5%) |

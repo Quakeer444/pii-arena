@@ -97,7 +97,7 @@ uv run python scripts/onboarding.py plan --datasets all --models all --device cu
 
 Every requested model/dataset pair appears as `planned` or `blocked`, with reasons and a training-overlap flag. `planned` means the inputs and adapter route are admissible, **not** that the environment or model inference has already passed. `run` probes environments before starting inference and refuses a selection with any blocked cells.
 
-The current catalog has 62 execution definitions; some are variants, mirrors, scanners or rules, not independent architectures. `--models all` refers to those definitions, not every historical `+variant` prediction file. The wrapper does not automatically reconstruct the historical variant settings.
+The current catalog has 64 execution definitions; some are variants, mirrors, scanners, rules or packages, not independent architectures. `--models all` refers to those definitions, not every historical `+variant` prediction file. The wrapper does not automatically reconstruct the historical variant settings.
 
 | Existing loader family | CPU selection | CUDA selection | Additional requirement |
 |---|---|---|---|

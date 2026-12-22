@@ -1,6 +1,6 @@
 # Detector catalog
 
-62 execution records: 50 model configurations (40 distinct weights, eight Russian-label variants, two mirrors), ten secret-scanner configurations, one rules layer and Presidio. A catalog entry does not imply a completed run. The `cpu` catalog flag controls the planned CPU sweep, not a universal capability claim.
+64 execution records: 51 model configurations (41 distinct weights, eight Russian-label variants, two mirrors), ten secret-scanner configurations, one rules layer, one multi-model package and Presidio. A catalog entry does not imply a completed run. The `cpu` catalog flag controls the planned CPU sweep, not a universal capability claim.
 
 | Record | Family | Upstream | Pinned revision/version | Flags |
 |---|---|---|---|---|
@@ -32,6 +32,7 @@
 | kalyan-ettin | hf | [kalyan-ks/ettin-68m-nemotron-pii](https://huggingface.co/kalyan-ks/ettin-68m-nemotron-pii) | `500262a2aaf913825ef750ef255c3fe437cd8e64` | source overlap: nemotron-pii |
 | gravitee-small | hf | [gravitee-io/bert-small-pii-detection](https://huggingface.co/gravitee-io/bert-small-pii-detection) | `f8c27a85c51c0168f07b9dcf00265bf0a4097939` | - |
 | bardsai-eu | onnx | [bardsai/eu-pii-anonimization-multilang](https://huggingface.co/bardsai/eu-pii-anonimization-multilang) | `0e72e19f030ed4e661b1673e549af8e0dd176386` | - |
+| bardsai-eu-v3 | hf | [bardsai/eu-pii-anonimization-multilang-v3](https://huggingface.co/bardsai/eu-pii-anonimization-multilang-v3) | `091984b5fbce4c161abc4776ed0f4e3206e1b374` | source overlap: nemotron-pii, gretel-multi, privy |
 | mmbert32k | hf | [llm-semantic-router/mmbert32k-pii-detector-merged](https://huggingface.co/llm-semantic-router/mmbert32k-pii-detector-merged) | `d22c818cf9f2a8bfbbed8508cb417dc16a1ba3ea` | - |
 | openai-base-onnx | onnx | [RedHatAI/privacy-filter](https://huggingface.co/RedHatAI/privacy-filter) | `9b7e2f5c794da2c156bd9583bf8e2f5f6bdfd18b` | mirror of openai-base |
 | gliner-multi-v21 | gliner | [urchade/gliner_multi-v2.1](https://huggingface.co/urchade/gliner_multi-v2.1) | `443d26d654e0324125a96bebd8e796c14ff2efe6` | - |
@@ -66,6 +67,7 @@
 | credsweeper | leaks | [github.com/Samsung/CredSweeper](https://github.com/Samsung/CredSweeper) | `1.18.2` | source overlap: creddata |
 | credsweeper-noml | leaks | [github.com/Samsung/CredSweeper](https://github.com/Samsung/CredSweeper) | `1.18.2` | source overlap: creddata |
 | deepsecrets | leaks | [github.com/ntoskernel/deepsecrets](https://github.com/ntoskernel/deepsecrets) | `2.0.1` | - |
+| pii-roundtrip | package | [github.com/beskvladimir-create/pii-roundtrip](https://github.com/beskvladimir-create/pii-roundtrip) | `bc8b53b2d82c34fca0035b48a290a5f727a9b43c` | package of three models and rules; source overlap: hivetrace, redmadrobot, nemotron-pii, gretel-multi |
 
 ## Training-source evidence
 
@@ -99,6 +101,7 @@
 - **kalyan-ettin:** Model card: NVIDIA Nemotron-PII; English, 53 snake_case labels.
 - **gravitee-small:** Model card: gravitee-io/pii-detection-dataset; English, 28M parameters.
 - **bardsai-eu:** Sources not disclosed; 24 EU languages, no Russian stated; GDPR-oriented labels.
+- **bardsai-eu-v3:** Model card: train splits of ai4privacy openpii-1m, Nemotron-PII, gretel-pii-masking-en-v1, mapa-eur-lex and piimb/privy, plus synthetic and teacher-labelled FineWeb-2 text. All matching source cuts excluded.
 - **mmbert32k:** Model card: ai4privacy/pii-masking-400k plus Presidio annotation; 32k context.
 - **openai-base-onnx:** ONNX mirror of openai/privacy-filter; CPU-only graph.
 - **gliner-multi-v21:** Model card: urchade/pile-mistral-v0.1; 289M parameters.
@@ -133,5 +136,6 @@
 - **credsweeper:** Rules plus ONNX ML classifier trained on Samsung CredData.
 - **credsweeper-noml:** CredSweeper with ML filtering disabled via ml_threshold=0.
 - **deepsecrets:** Entropy, variable-name semantics and code parsing; training sources not disclosed.
+- **pii-roundtrip:** Package v1.2.0 bundles redmadrobot-rnd/rubert-base-pii-ner (via pii-guard 24230ab), trained on redmadrobot-rnd data, and hivetrace/gliner-guard-omni 763f8aa, whose training data include Nemotron-PII and Gretel finance (same basis as the gliner2-hivetrace-omni entry). During development the rules were refined while analysing errors on hivetrace/pii-bench, redmadrobot-rnd/pii_benchmark and the UK rows of the Nemotron-PII test split. Gretel finance was never used by the project itself; it is listed only through the bundled GLiNER model. It also runs fastino/gliner2-privacy-filter-PII-multi c153999, trained on synthetic data in seven European languages according to its model card. The benchmark runs the package's broad profile (Engine.broad()): that model on Russian and English with its full label set plus organisation, location, date and time at threshold 0.5, and date and time rules. These labels and thresholds, and the US and technical rules, were chosen on the project's own synthetic development sets, whose genres (chats, tickets, comments, tables, news, forms) and entity groups follow the public descriptions of the PII Arena datasets; no PII Arena text, annotation or error was used to choose them.
 
 Exact execution settings are in [models.toml](../benchmark/models.toml), observed runtimes in [run-inventory.json](../results/run-inventory.json), and measured coverage in [by-language.md](../results/by-language.md). Model and scanner software licenses are controlled by their upstream projects; this project's MIT license does not relicense their weights.

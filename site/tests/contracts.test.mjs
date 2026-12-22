@@ -242,7 +242,7 @@ test("generated model catalog is complete and site metadata does not depend on M
   const catalog = JSON.parse(fs.readFileSync(new URL("../../results/model-catalog.json", import.meta.url), "utf8"));
   const benchmark = JSON.parse(fs.readFileSync(new URL("../public/data/benchmark.json", import.meta.url), "utf8"));
   const files = JSON.parse(fs.readFileSync(new URL("../public/data/files.json", import.meta.url), "utf8"));
-  assert.equal(catalog.length, 62);
+  assert.equal(catalog.length, 64);
   assert.ok(catalog.every(entry => entry.id && entry.family && entry.revision));
   assert.ok(benchmark.systems.filter(system => system.kind === "model").every(system => system.family && system.revision));
   const four = benchmark.systems.find((system) => system.id === "composition:pplx+fastino+bardsai+mmbert");
@@ -252,6 +252,9 @@ test("generated model catalog is complete and site metadata does not depend on M
   assert.ok(four.participants.every((item) => item.revision && item.upstream));
   assert.equal(benchmark.systems.find((system) => system.id === "model:pplx").participants, undefined);
   assert.ok(files.some(entry => entry.path === "SECURITY.md"));
+  // The header date is a literal in a client component; it must follow the released snapshot.
+  const released = new Date(`${benchmark.meta.revision}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+  assert.ok(fs.readFileSync(new URL("../components/site-nav.tsx", import.meta.url), "utf8").includes(`Results updated <strong>${released}</strong>`), released);
 });
 
 test("CPU notes separate saved throughput from a same-input comparison", () => {
