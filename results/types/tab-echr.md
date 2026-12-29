@@ -274,6 +274,14 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:pii-shield-onnx | eligible | People's names | 53/1030 | 5.15% | 36.50% | 3.30% |
 | model:pii-shield-onnx | eligible | Addresses & locations | 254/516 | 49.22% | 60.08% | 37.98% |
 | model:pii-shield-onnx | eligible | Organizations | 74/1950 | 3.79% | 14.00% | 2.41% |
+| model:piix-560m | eligible | Documents & identifiers | 11/334 | 3.29% | 13.17% | 3.29% |
+| model:piix-560m | eligible | People's names | 190/1030 | 18.45% | 99.13% | 18.45% |
+| model:piix-560m | eligible | Addresses & locations | 396/516 | 76.74% | 81.78% | 76.74% |
+| model:piix-560m | eligible | Organizations | 1406/1950 | 72.10% | 82.00% | 72.10% |
+| model:piix-560m+r8 | eligible | Documents & identifiers | 287/334 | 85.93% | 87.13% | 85.93% |
+| model:piix-560m+r8 | eligible | People's names | 838/1030 | 81.36% | 99.90% | 81.36% |
+| model:piix-560m+r8 | eligible | Addresses & locations | 497/516 | 96.32% | 97.87% | 96.32% |
+| model:piix-560m+r8 | eligible | Organizations | 1867/1950 | 95.74% | 99.13% | 95.74% |
 | model:pplx | eligible | Documents & identifiers | 288/334 | 86.23% | 86.23% | 85.93% |
 | model:pplx | eligible | People's names | 599/1030 | 58.16% | 94.85% | 58.06% |
 | model:pplx | eligible | Addresses & locations | 164/516 | 31.78% | 33.91% | 31.59% |

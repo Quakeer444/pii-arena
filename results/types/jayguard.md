@@ -132,6 +132,10 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:pii-roundtrip | eligible | Addresses & locations | 366/389 | 94.09% | 98.20% | 94.09% |
 | model:pii-shield-onnx | eligible | People's names | 416/806 | 51.61% | 66.87% | 45.29% |
 | model:pii-shield-onnx | eligible | Addresses & locations | 154/389 | 39.59% | 71.21% | 36.50% |
+| model:piix-560m | eligible | People's names | 685/806 | 84.99% | 89.21% | 84.99% |
+| model:piix-560m | eligible | Addresses & locations | 344/389 | 88.43% | 92.54% | 88.43% |
+| model:piix-560m+r8 | eligible | People's names | 691/806 | 85.73% | 89.58% | 85.73% |
+| model:piix-560m+r8 | eligible | Addresses & locations | 356/389 | 91.52% | 94.09% | 91.52% |
 | model:pplx | eligible | People's names | 559/806 | 69.35% | 83.25% | 67.87% |
 | model:pplx | eligible | Addresses & locations | 301/389 | 77.38% | 84.06% | 74.04% |
 | model:pplx+ov100 | eligible | People's names | 563/806 | 69.85% | 83.87% | 68.49% |

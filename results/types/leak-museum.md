@@ -58,6 +58,8 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:opf-ru-v2+sent300 | eligible | Passwords, keys & tokens | 64/101 | 63.37% | 73.27% | 51.49% |
 | model:pii-roundtrip | eligible | Passwords, keys & tokens | 87/101 | 86.14% | 93.07% | 86.14% |
 | model:pii-shield-onnx | eligible | Passwords, keys & tokens | 84/101 | 83.17% | 90.10% | 77.23% |
+| model:piix-560m | eligible | Passwords, keys & tokens | 77/101 | 76.24% | 76.24% | 76.24% |
+| model:piix-560m+r8 | eligible | Passwords, keys & tokens | 77/101 | 76.24% | 76.24% | 76.24% |
 | model:pplx | eligible | Passwords, keys & tokens | 83/101 | 82.18% | 83.17% | 79.21% |
 | model:pplx+ov100 | eligible | Passwords, keys & tokens | 87/101 | 86.14% | 88.12% | 83.17% |
 | model:pplx+sent300 | eligible | Passwords, keys & tokens | 83/101 | 82.18% | 83.17% | 78.22% |

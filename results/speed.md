@@ -237,6 +237,8 @@ Left out: pii-shield-onnx - onnx runs whose meta says `cuda`. The graph always g
 | ru-pii-ner | 4133 | 7.30 | - | 65 | 496 | NVIDIA GeForce RTX 5090 | - | 4 | - | - | 2218 | 40 |
 | gravitee-small | 66918 | 163.33 | - | 2 | 28 | NVIDIA GeForce RTX 5090 | - | 8 | - | - | 1218 | 12 |
 | bardsai-eu-v3 | 127247 | 229.56 | - | 2 | 17 | NVIDIA GeForce RTX 5090 | 1 | 1 | - | - | 2483 | 41 |
+| piix-560m | 146463 | 264.23 | - | 2 | 14 | NVIDIA GeForce RTX 5090 | 1 | 2 | - | - | 3339 | 41 |
+| piix-560m+r8 | 145907 | 263.23 | - | 2 | 14 | NVIDIA GeForce RTX 5090 | 1 | 2 | - | r8 | 3337 | 41 |
 | opf-ru-v2+ov100 | 74698 | 42.24 | - | 16 | 74 | NVIDIA H200 NVL | - | 1 | - | ov100 | 3812 | 4 |
 | opf-ru-v2+sent300 | 52422 | 26.83 | - | 25 | 120 | NVIDIA H200 NVL | - | 1 | - | sent300 | 3816 | 8 |
 | opf-ru-v2+homoglyph | 43329 | 79.74 | - | 8 | 36 | NVIDIA H200 NVL | - | 1 | - | homoglyph | 4161 | 2 |

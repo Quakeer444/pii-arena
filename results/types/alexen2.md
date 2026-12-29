@@ -106,6 +106,10 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:pii-roundtrip | eligible | Phone numbers & email | 59/690 | 8.55% | 100.00% | 8.55% |
 | model:pii-shield-onnx | eligible | People's names | 230/571 | 40.28% | 88.97% | 37.65% |
 | model:pii-shield-onnx | eligible | Phone numbers & email | 58/690 | 8.41% | 100.00% | 8.12% |
+| model:piix-560m | eligible | People's names | 568/571 | 99.47% | 99.47% | 99.47% |
+| model:piix-560m | eligible | Phone numbers & email | 690/690 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | People's names | 568/571 | 99.47% | 99.47% | 99.47% |
+| model:piix-560m+r8 | eligible | Phone numbers & email | 690/690 | 100.00% | 100.00% | 100.00% |
 | model:pplx | eligible | People's names | 289/571 | 50.61% | 88.44% | 40.98% |
 | model:pplx | eligible | Phone numbers & email | 412/690 | 59.71% | 100.00% | 56.23% |
 | model:ru-legal-ner | eligible | People's names | 253/571 | 44.31% | 90.02% | 40.81% |

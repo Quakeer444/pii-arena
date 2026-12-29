@@ -12,6 +12,7 @@ A `-ru` suffix changes zero-shot labels to Russian using the same weights. Such 
 
 | Model | Eligible sets | Missed / eligible gold | Missed % |
 |---|---:|---:|---:|
+| piix-560m | 18/18 | 8,865 / 135,838 | 6.53% |
 | gliner2-fastino | 18/18 | 17,533 / 135,838 | 12.91% |
 | gliner2-fastino-ru | 18/18 | 18,016 / 135,838 | 13.26% |
 | nuner-zero | 18/18 | 25,998 / 135,838 | 19.14% |
@@ -93,6 +94,7 @@ Datasets: [alexen2](datasets/alexen2.md), [alrosait](datasets/alrosait.md), [cor
 | apararti | 1/1 | 4 / 581 | 0.69% |
 | opf-kz-ru | 1/1 | 4 / 581 | 0.69% |
 | openai-base | 1/1 | 12 / 581 | 2.07% |
+| piix-560m | 1/1 | 13 / 581 | 2.24% |
 | opf-ru-v2 | 1/1 | 15 / 581 | 2.58% |
 | traciora | 1/1 | 17 / 581 | 2.93% |
 | openmed-multilingual | 1/1 | 20 / 581 | 3.44% |
@@ -183,6 +185,7 @@ Datasets: [synth-secrets-ru](datasets/synth-secrets-ru.md).
 | natasha | 8/8 | 30,412 / 34,073 | 89.26% |
 | spacy-alrosait | 8/8 | 34,066 / 34,073 | 99.98% |
 | pii-roundtrip | 7/8 | 1,509 / 24,682 | 6.11% |
+| piix-560m | 7/8 | 2,019 / 31,656 | 6.38% |
 | gliner2-hivetrace-omni | 7/8 | 2,778 / 24,682 | 11.26% |
 | gliner-nvidia | 7/8 | 3,002 / 24,682 | 12.16% |
 | nym-small | 7/8 | 4,589 / 30,489 | 15.05% |
@@ -207,6 +210,7 @@ Datasets: [ameau01](datasets/ameau01.md), [dialogpii-en](datasets/dialogpii-en.m
 |---|---:|---:|---:|
 | pii-shield-onnx | 9/9 | 66 / 3,547 | 1.86% |
 | opf-ru | 9/9 | 76 / 3,547 | 2.14% |
+| piix-560m | 9/9 | 97 / 3,547 | 2.73% |
 | apararti | 9/9 | 100 / 3,547 | 2.82% |
 | opf-kz-ru | 9/9 | 103 / 3,547 | 2.90% |
 | pplx | 9/9 | 123 / 3,547 | 3.47% |
@@ -271,6 +275,7 @@ Datasets: [arthur-passwords](datasets/arthur-passwords.md), [corrupt-secrets-iss
 
 | Model | Eligible sets | Missed / eligible gold | Missed % |
 |---|---:|---:|---:|
+| piix-560m | 5/5 | 3,825 / 53,427 | 7.16% |
 | bardsai-eu | 5/5 | 6,751 / 53,427 | 12.64% |
 | pplx | 5/5 | 6,807 / 53,427 | 12.74% |
 | mmbert32k | 5/5 | 8,290 / 53,427 | 15.52% |

@@ -306,6 +306,18 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:pii-shield-onnx | eligible | Organizations | 9/300 | 3.00% | 22.00% | 2.00% |
 | model:pii-shield-onnx | eligible | Network identifiers | 2754/3212 | 85.74% | 99.56% | 78.61% |
 | model:pii-shield-onnx | eligible | Customer & employee IDs | 286/1597 | 17.91% | 27.05% | 12.27% |
+| model:piix-560m | eligible | Logins & usernames | 1597/1597 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | People's names | 1597/1597 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Phone numbers & email | 4791/4791 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Organizations | 300/300 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Network identifiers | 3212/3212 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Customer & employee IDs | 1597/1597 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Logins & usernames | 1597/1597 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | People's names | 1597/1597 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Phone numbers & email | 4791/4791 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Organizations | 300/300 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Network identifiers | 3212/3212 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Customer & employee IDs | 1597/1597 | 100.00% | 100.00% | 100.00% |
 | model:pplx | eligible | Logins & usernames | 1597/1597 | 100.00% | 100.00% | 99.69% |
 | model:pplx | eligible | People's names | 1597/1597 | 100.00% | 100.00% | 100.00% |
 | model:pplx | eligible | Phone numbers & email | 4791/4791 | 100.00% | 100.00% | 100.00% |

@@ -174,6 +174,14 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:pii-shield-onnx | eligible | People's names | 224/1530 | 14.64% | 14.71% | 10.20% |
 | model:pii-shield-onnx | eligible | Phone numbers & email | 361/365 | 98.90% | 99.73% | 97.81% |
 | model:pii-shield-onnx | eligible | Organizations | 26/426 | 6.10% | 7.51% | 3.99% |
+| model:piix-560m | train | Logins & usernames | 96/96 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | train | People's names | 1529/1530 | 99.93% | 99.93% | 99.93% |
+| model:piix-560m | train | Phone numbers & email | 365/365 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | train | Organizations | 306/426 | 71.83% | 75.59% | 71.83% |
+| model:piix-560m+r8 | train | Logins & usernames | 96/96 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | train | People's names | 1529/1530 | 99.93% | 99.93% | 99.93% |
+| model:piix-560m+r8 | train | Phone numbers & email | 365/365 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | train | Organizations | 336/426 | 78.87% | 80.99% | 78.87% |
 | model:pplx | eligible | Logins & usernames | 12/96 | 12.50% | 100.00% | 12.50% |
 | model:pplx | eligible | People's names | 1375/1530 | 89.87% | 89.87% | 87.19% |
 | model:pplx | eligible | Phone numbers & email | 365/365 | 100.00% | 100.00% | 98.36% |

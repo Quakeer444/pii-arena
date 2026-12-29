@@ -1,5 +1,30 @@
 # Changelog
 
+## 1.0.5 - 2026-12-29
+
+One community detector joins the frozen experiment. The corpora, protocol and
+every earlier prediction are unchanged, so `result_revision` moves to 2026-12-29
+and `experiment_date` stays 2026-09-09. All 2,305 earlier quality rows were
+rebuilt and are identical.
+
+- New detector `piix-560m`, contributed in pull request 3: a token classifier with a
+  rule layer, measured on all 41 datasets at its default setting and at recall 8
+  (`piix-560m+r8`). The author submitted 40 datasets; the maintainer's own run is
+  published and its pooled results are within 0.04 percentage points of the
+  submission.
+- `tonicai` is marked as training overlap, as declared by the author, so 40 datasets
+  count in pooled results. The main leaderboard table lists the detector when partial
+  coverage is included. The cards by data type always include it, and
+  `piix-560m+r8` leads seven of them.
+- The author states that PII Arena results were used during development to select
+  configurations and find coverage gaps, and that training used multilingual NER
+  corpora, which are not named. Read its scores with that in mind; further overlap is
+  possible and would be excluded in a later release.
+- The snapshot grows from 2,305 to 2,387 quality rows and from 2,668 to 2,750 run
+  records. The catalog grows from 64 to 65 execution records.
+- In `results/secrets.md` the "all models" row now covers 55 models. It is no longer
+  scored on `tonicai`, because `piix-560m` is marked as overlapping with that source.
+
 ## 1.0.4 - 2026-12-22
 
 Two community detectors join the frozen experiment. The corpora, protocol and

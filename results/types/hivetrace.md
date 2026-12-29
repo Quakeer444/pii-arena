@@ -462,6 +462,18 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:pii-shield-onnx | eligible | People's names | 195/228 | 85.53% | 94.30% | 82.89% |
 | model:pii-shield-onnx | eligible | Phone numbers & email | 387/390 | 99.23% | 99.23% | 99.23% |
 | model:pii-shield-onnx | eligible | Addresses & locations | 22/176 | 12.50% | 91.48% | 14.77% |
+| model:piix-560m | eligible | Passwords, keys & tokens | 87/95 | 91.58% | 91.58% | 91.58% |
+| model:piix-560m | eligible | Bank accounts & cards | 108/169 | 63.91% | 63.91% | 63.91% |
+| model:piix-560m | eligible | Documents & identifiers | 607/609 | 99.67% | 99.84% | 99.67% |
+| model:piix-560m | eligible | People's names | 228/228 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Phone numbers & email | 390/390 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Addresses & locations | 173/176 | 98.30% | 100.00% | 98.30% |
+| model:piix-560m+r8 | eligible | Passwords, keys & tokens | 87/95 | 91.58% | 91.58% | 91.58% |
+| model:piix-560m+r8 | eligible | Bank accounts & cards | 126/169 | 74.56% | 74.56% | 74.56% |
+| model:piix-560m+r8 | eligible | Documents & identifiers | 607/609 | 99.67% | 99.84% | 99.67% |
+| model:piix-560m+r8 | eligible | People's names | 228/228 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Phone numbers & email | 390/390 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Addresses & locations | 176/176 | 100.00% | 100.00% | 100.00% |
 | model:pplx | eligible | Passwords, keys & tokens | 95/95 | 100.00% | 100.00% | 89.47% |
 | model:pplx | eligible | Bank accounts & cards | 140/169 | 82.84% | 82.84% | 82.25% |
 | model:pplx | eligible | Documents & identifiers | 596/609 | 97.87% | 100.00% | 97.70% |

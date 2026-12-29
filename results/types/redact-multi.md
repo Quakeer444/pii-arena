@@ -457,6 +457,28 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:pii-shield-onnx | eligible | Network identifiers | 94/111 | 84.68% | 97.30% | 79.28% |
 | model:pii-shield-onnx | eligible | Customer & employee IDs | 2463/2669 | 92.28% | 96.89% | 85.95% |
 | model:pii-shield-onnx | eligible | Other sensitive attributes | 1088/1939 | 56.11% | 72.61% | 48.07% |
+| model:piix-560m | eligible | Passwords, keys & tokens | 22/32 | 68.75% | 87.50% | 68.75% |
+| model:piix-560m | eligible | Bank accounts & cards | 89/138 | 64.49% | 92.03% | 64.49% |
+| model:piix-560m | eligible | Documents & identifiers | 811/829 | 97.83% | 99.28% | 97.83% |
+| model:piix-560m | eligible | People's names | 10596/10870 | 97.48% | 99.69% | 97.48% |
+| model:piix-560m | eligible | Phone numbers & email | 2503/2524 | 99.17% | 100.00% | 99.17% |
+| model:piix-560m | eligible | Addresses & locations | 1888/2107 | 89.61% | 92.22% | 89.61% |
+| model:piix-560m | eligible | Dates & times | 621/628 | 98.89% | 99.84% | 98.89% |
+| model:piix-560m | eligible | Organizations | 985/1017 | 96.85% | 98.92% | 96.85% |
+| model:piix-560m | eligible | Network identifiers | 108/111 | 97.30% | 100.00% | 97.30% |
+| model:piix-560m | eligible | Customer & employee IDs | 1464/2669 | 54.85% | 62.50% | 54.85% |
+| model:piix-560m | eligible | Other sensitive attributes | 1417/1939 | 73.08% | 86.75% | 73.08% |
+| model:piix-560m+r8 | eligible | Passwords, keys & tokens | 28/32 | 87.50% | 96.88% | 87.50% |
+| model:piix-560m+r8 | eligible | Bank accounts & cards | 112/138 | 81.16% | 100.00% | 81.16% |
+| model:piix-560m+r8 | eligible | Documents & identifiers | 820/829 | 98.91% | 100.00% | 98.91% |
+| model:piix-560m+r8 | eligible | People's names | 10843/10870 | 99.75% | 99.88% | 99.75% |
+| model:piix-560m+r8 | eligible | Phone numbers & email | 2512/2524 | 99.52% | 100.00% | 99.52% |
+| model:piix-560m+r8 | eligible | Addresses & locations | 2070/2107 | 98.24% | 99.24% | 98.24% |
+| model:piix-560m+r8 | eligible | Dates & times | 625/628 | 99.52% | 100.00% | 99.52% |
+| model:piix-560m+r8 | eligible | Organizations | 1014/1017 | 99.71% | 99.80% | 99.71% |
+| model:piix-560m+r8 | eligible | Network identifiers | 110/111 | 99.10% | 100.00% | 99.10% |
+| model:piix-560m+r8 | eligible | Customer & employee IDs | 2430/2669 | 91.05% | 97.45% | 91.05% |
+| model:piix-560m+r8 | eligible | Other sensitive attributes | 1709/1939 | 88.14% | 96.18% | 88.14% |
 | model:pplx | eligible | Passwords, keys & tokens | 29/32 | 90.62% | 96.88% | 90.62% |
 | model:pplx | eligible | Bank accounts & cards | 69/138 | 50.00% | 98.55% | 47.83% |
 | model:pplx | eligible | Documents & identifiers | 799/829 | 96.38% | 99.03% | 94.81% |

@@ -846,6 +846,30 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:pii-shield-onnx | eligible | Network identifiers | 123/194 | 63.40% | 98.45% | 62.37% |
 | model:pii-shield-onnx | eligible | Customer & employee IDs | 79/483 | 16.36% | 33.33% | 10.35% |
 | model:pii-shield-onnx | eligible | Other sensitive attributes | 45/224 | 20.09% | 20.09% | 20.09% |
+| model:piix-560m | eligible | Passwords, keys & tokens | 306/307 | 99.67% | 100.00% | 99.67% |
+| model:piix-560m | eligible | Logins & usernames | 315/315 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Bank accounts & cards | 581/596 | 97.48% | 97.48% | 97.48% |
+| model:piix-560m | eligible | Documents & identifiers | 1170/1170 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | People's names | 2034/2036 | 99.90% | 99.95% | 99.90% |
+| model:piix-560m | eligible | Phone numbers & email | 962/962 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Addresses & locations | 1315/1316 | 99.92% | 99.92% | 99.92% |
+| model:piix-560m | eligible | Dates & times | 1435/1440 | 99.65% | 99.93% | 99.65% |
+| model:piix-560m | eligible | Organizations | 453/454 | 99.78% | 100.00% | 99.78% |
+| model:piix-560m | eligible | Network identifiers | 194/194 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Customer & employee IDs | 483/483 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Other sensitive attributes | 1/224 | 0.45% | 0.45% | 0.45% |
+| model:piix-560m+r8 | eligible | Passwords, keys & tokens | 307/307 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Logins & usernames | 315/315 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Bank accounts & cards | 596/596 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Documents & identifiers | 1170/1170 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | People's names | 2036/2036 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Phone numbers & email | 962/962 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Addresses & locations | 1316/1316 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Dates & times | 1438/1440 | 99.86% | 100.00% | 99.86% |
+| model:piix-560m+r8 | eligible | Organizations | 453/454 | 99.78% | 100.00% | 99.78% |
+| model:piix-560m+r8 | eligible | Network identifiers | 194/194 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Customer & employee IDs | 483/483 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Other sensitive attributes | 1/224 | 0.45% | 0.45% | 0.45% |
 | model:pplx | eligible | Passwords, keys & tokens | 302/307 | 98.37% | 99.02% | 98.37% |
 | model:pplx | eligible | Logins & usernames | 314/315 | 99.68% | 100.00% | 98.73% |
 | model:pplx | eligible | Bank accounts & cards | 596/596 | 100.00% | 100.00% | 99.83% |

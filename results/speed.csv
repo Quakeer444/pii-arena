@@ -223,6 +223,8 @@ cuda,stanza-ru,7663.0,13.54,,38.0,276.0,NVIDIA GeForce RTX 5090,-,4,-,-,1893.0,4
 cuda,ru-pii-ner,4133.0,7.3,,65.0,496.0,NVIDIA GeForce RTX 5090,-,4,-,-,2218.0,40
 cuda,gravitee-small,66918.0,163.33,,2.0,28.0,NVIDIA GeForce RTX 5090,-,8,-,-,1218.0,12
 cuda,bardsai-eu-v3,127247.0,229.56,,2.0,17.0,NVIDIA GeForce RTX 5090,1,1,-,-,2483.0,41
+cuda,piix-560m,146463.0,264.23,,2.0,14.0,NVIDIA GeForce RTX 5090,1,2,-,-,3339.0,41
+cuda,piix-560m+r8,145907.0,263.23,,2.0,14.0,NVIDIA GeForce RTX 5090,1,2,-,r8,3337.0,41
 cuda,opf-ru-v2+ov100,74698.0,42.24,,16.0,74.0,NVIDIA H200 NVL,-,1,-,ov100,3812.0,4
 cuda,opf-ru-v2+sent300,52422.0,26.83,,25.0,120.0,NVIDIA H200 NVL,-,1,-,sent300,3816.0,8
 cuda,opf-ru-v2+homoglyph,43329.0,79.74,,8.0,36.0,NVIDIA H200 NVL,-,1,-,homoglyph,4161.0,2
