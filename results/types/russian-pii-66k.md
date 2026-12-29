@@ -422,6 +422,22 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:pii-shield-onnx | eligible | Phone numbers & email | 784/793 | 98.87% | 99.50% | 98.99% |
 | model:pii-shield-onnx | eligible | Addresses & locations | 460/901 | 51.05% | 73.58% | 46.61% |
 | model:pii-shield-onnx | eligible | Dates & times | 221/223 | 99.10% | 100.00% | 98.65% |
+| model:piix-560m | eligible | Passwords, keys & tokens | 194/194 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Logins & usernames | 308/311 | 99.04% | 99.04% | 99.04% |
+| model:piix-560m | eligible | Bank accounts & cards | 448/448 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Documents & identifiers | 784/784 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | People's names | 1144/1151 | 99.39% | 99.39% | 99.39% |
+| model:piix-560m | eligible | Phone numbers & email | 793/793 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Addresses & locations | 892/901 | 99.00% | 99.00% | 99.00% |
+| model:piix-560m | eligible | Dates & times | 223/223 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Passwords, keys & tokens | 194/194 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Logins & usernames | 308/311 | 99.04% | 99.04% | 99.04% |
+| model:piix-560m+r8 | eligible | Bank accounts & cards | 448/448 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Documents & identifiers | 784/784 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | People's names | 1144/1151 | 99.39% | 99.39% | 99.39% |
+| model:piix-560m+r8 | eligible | Phone numbers & email | 793/793 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Addresses & locations | 892/901 | 99.00% | 99.00% | 99.00% |
+| model:piix-560m+r8 | eligible | Dates & times | 223/223 | 100.00% | 100.00% | 100.00% |
 | model:pplx | eligible | Passwords, keys & tokens | 194/194 | 100.00% | 100.00% | 100.00% |
 | model:pplx | eligible | Logins & usernames | 310/311 | 99.68% | 99.68% | 99.68% |
 | model:pplx | eligible | Bank accounts & cards | 448/448 | 100.00% | 100.00% | 100.00% |

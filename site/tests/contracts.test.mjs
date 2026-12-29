@@ -242,7 +242,7 @@ test("generated model catalog is complete and site metadata does not depend on M
   const catalog = JSON.parse(fs.readFileSync(new URL("../../results/model-catalog.json", import.meta.url), "utf8"));
   const benchmark = JSON.parse(fs.readFileSync(new URL("../public/data/benchmark.json", import.meta.url), "utf8"));
   const files = JSON.parse(fs.readFileSync(new URL("../public/data/files.json", import.meta.url), "utf8"));
-  assert.equal(catalog.length, 64);
+  assert.equal(catalog.length, 65);
   assert.ok(catalog.every(entry => entry.id && entry.family && entry.revision));
   assert.ok(benchmark.systems.filter(system => system.kind === "model").every(system => system.family && system.revision));
   const four = benchmark.systems.find((system) => system.id === "composition:pplx+fastino+bardsai+mmbert");

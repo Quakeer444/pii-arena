@@ -22,11 +22,11 @@ Find the right detector for **PII**, **secrets**, **English**, **Russian** or **
 | Datasets | **41** |
 | Input rows | **41,643** |
 | Normalized gold annotations | **227,466** |
-| Saved prediction runs | **2,668** |
+| Saved prediction runs | **2,750** |
 | Frozen experiment | **2026-09-09** |
 
 <!-- BEGIN SNAPSHOT -->
-The frozen experiment contains **41 datasets**, **41,643 rows**, **227,466 normalized gold spans** and **2,668 saved prediction runs**. The catalog has 64 execution records, including label variants, mirrors, scanners and rules.
+The frozen experiment contains **41 datasets**, **41,643 rows**, **227,466 normalized gold spans** and **2,750 saved prediction runs**. The catalog has 65 execution records, including label variants, mirrors, scanners and rules.
 <!-- END SNAPSHOT -->
 
 **Scope:** This is a descriptive comparison under one declared masking protocol, not a production-safety certification.
@@ -178,6 +178,7 @@ Seconds per 10,000 characters is `10,000 / chars per second`. The amortized `ms/
 <!-- BEGIN GPU SPEED -->
 | Detector | Seconds / 10k chars | Chars / s | Rows / s | Amortized ms/row p50 | p95 | Peak RSS MB | Datasets |
 |---|---:|---:|---:|---:|---:|---:|---:|
+| piix-560m | 0.07 | 146,463 | 264.23 | 2 | 14 | 3,339 | 41 |
 | ru-legal-ner | 0.13 | 76,562 | 135.32 | 3 | 29 | 1,367 | 40 |
 | davlan-xlmr | 0.14 | 73,674 | 130.22 | 4 | 30 | 2,184 | 40 |
 | nym-base | 0.14 | 72,492 | 128.13 | 4 | 30 | 2,456 | 40 |

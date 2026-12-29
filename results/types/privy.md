@@ -342,6 +342,22 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:pii-shield-onnx | eligible | Addresses & locations | 367/699 | 52.50% | 63.09% | 48.93% |
 | model:pii-shield-onnx | eligible | Organizations | 36/79 | 45.57% | 64.56% | 41.77% |
 | model:pii-shield-onnx | eligible | Network identifiers | 121/178 | 67.98% | 91.57% | 66.29% |
+| model:piix-560m | eligible | Passwords, keys & tokens | 30/30 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Bank accounts & cards | 122/122 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Documents & identifiers | 269/276 | 97.46% | 98.19% | 97.46% |
+| model:piix-560m | eligible | People's names | 394/428 | 92.06% | 92.52% | 92.06% |
+| model:piix-560m | eligible | Phone numbers & email | 87/87 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Addresses & locations | 373/699 | 53.36% | 55.65% | 53.36% |
+| model:piix-560m | eligible | Organizations | 76/79 | 96.20% | 98.73% | 96.20% |
+| model:piix-560m | eligible | Network identifiers | 177/178 | 99.44% | 100.00% | 99.44% |
+| model:piix-560m+r8 | eligible | Passwords, keys & tokens | 30/30 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Bank accounts & cards | 122/122 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Documents & identifiers | 271/276 | 98.19% | 98.91% | 98.19% |
+| model:piix-560m+r8 | eligible | People's names | 410/428 | 95.79% | 95.79% | 95.79% |
+| model:piix-560m+r8 | eligible | Phone numbers & email | 87/87 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Addresses & locations | 446/699 | 63.81% | 65.81% | 63.81% |
+| model:piix-560m+r8 | eligible | Organizations | 78/79 | 98.73% | 100.00% | 98.73% |
+| model:piix-560m+r8 | eligible | Network identifiers | 177/178 | 99.44% | 100.00% | 99.44% |
 | model:pplx | eligible | Passwords, keys & tokens | 30/30 | 100.00% | 100.00% | 100.00% |
 | model:pplx | eligible | Bank accounts & cards | 122/122 | 100.00% | 100.00% | 100.00% |
 | model:pplx | eligible | Documents & identifiers | 273/276 | 98.91% | 99.64% | 98.91% |

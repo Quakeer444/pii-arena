@@ -189,6 +189,12 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:pii-shield-onnx | eligible | People's names | 3832/9496 | 40.35% | 51.53% | 30.90% |
 | model:pii-shield-onnx | eligible | Addresses & locations | 3454/8861 | 38.98% | 42.74% | 31.16% |
 | model:pii-shield-onnx | eligible | Organizations | 280/6012 | 4.66% | 15.64% | 3.09% |
+| model:piix-560m | eligible | People's names | 9105/9496 | 95.88% | 96.79% | 95.88% |
+| model:piix-560m | eligible | Addresses & locations | 5990/8861 | 67.60% | 70.57% | 67.60% |
+| model:piix-560m | eligible | Organizations | 3653/6012 | 60.76% | 70.71% | 60.76% |
+| model:piix-560m+r8 | eligible | People's names | 9462/9496 | 99.64% | 99.68% | 99.64% |
+| model:piix-560m+r8 | eligible | Addresses & locations | 8222/8861 | 92.79% | 93.70% | 92.79% |
+| model:piix-560m+r8 | eligible | Organizations | 5570/6012 | 92.65% | 96.42% | 92.65% |
 | model:pplx | eligible | People's names | 2841/9496 | 29.92% | 30.31% | 29.22% |
 | model:pplx | eligible | Addresses & locations | 169/8861 | 1.91% | 2.10% | 1.85% |
 | model:pplx | eligible | Organizations | 16/6012 | 0.27% | 0.38% | 0.25% |

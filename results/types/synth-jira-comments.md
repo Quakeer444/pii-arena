@@ -256,6 +256,16 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:pii-shield-onnx | eligible | People's names | 291/566 | 51.41% | 62.90% | 45.23% |
 | model:pii-shield-onnx | eligible | Phone numbers & email | 436/442 | 98.64% | 100.00% | 95.70% |
 | model:pii-shield-onnx | eligible | Network identifiers | 1067/1132 | 94.26% | 99.73% | 91.78% |
+| model:piix-560m | eligible | Passwords, keys & tokens | 342/344 | 99.42% | 99.71% | 99.42% |
+| model:piix-560m | eligible | Logins & usernames | 220/221 | 99.55% | 100.00% | 99.55% |
+| model:piix-560m | eligible | People's names | 566/566 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Phone numbers & email | 442/442 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Network identifiers | 1132/1132 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Passwords, keys & tokens | 342/344 | 99.42% | 99.71% | 99.42% |
+| model:piix-560m+r8 | eligible | Logins & usernames | 220/221 | 99.55% | 100.00% | 99.55% |
+| model:piix-560m+r8 | eligible | People's names | 566/566 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Phone numbers & email | 442/442 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Network identifiers | 1132/1132 | 100.00% | 100.00% | 100.00% |
 | model:pplx | eligible | Passwords, keys & tokens | 340/344 | 98.84% | 100.00% | 98.84% |
 | model:pplx | eligible | Logins & usernames | 221/221 | 100.00% | 100.00% | 100.00% |
 | model:pplx | eligible | People's names | 566/566 | 100.00% | 100.00% | 100.00% |

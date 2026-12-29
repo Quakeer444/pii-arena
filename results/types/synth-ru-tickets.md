@@ -638,6 +638,22 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:pii-shield-onnx | eligible | Organizations | 106/1172 | 9.04% | 26.11% | 8.19% |
 | model:pii-shield-onnx | eligible | Network identifiers | 12227/16675 | 73.33% | 99.13% | 59.33% |
 | model:pii-shield-onnx | eligible | Customer & employee IDs | 133/796 | 16.71% | 27.14% | 8.79% |
+| model:piix-560m | eligible | Passwords, keys & tokens | 364/364 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Logins & usernames | 7565/7565 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | People's names | 1992/1992 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Phone numbers & email | 3149/3149 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Addresses & locations | 386/386 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Organizations | 1172/1172 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Network identifiers | 16675/16675 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m | eligible | Customer & employee IDs | 796/796 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Passwords, keys & tokens | 364/364 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Logins & usernames | 7565/7565 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | People's names | 1992/1992 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Phone numbers & email | 3149/3149 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Addresses & locations | 386/386 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Organizations | 1172/1172 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Network identifiers | 16675/16675 | 100.00% | 100.00% | 100.00% |
+| model:piix-560m+r8 | eligible | Customer & employee IDs | 796/796 | 100.00% | 100.00% | 100.00% |
 | model:pplx | eligible | Passwords, keys & tokens | 364/364 | 100.00% | 100.00% | 100.00% |
 | model:pplx | eligible | Logins & usernames | 7564/7565 | 99.99% | 100.00% | 99.99% |
 | model:pplx | eligible | People's names | 1992/1992 | 100.00% | 100.00% | 100.00% |

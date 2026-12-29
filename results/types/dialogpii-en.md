@@ -318,6 +318,18 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:pii-shield-onnx | eligible | Addresses & locations | 140/483 | 28.99% | 35.20% | 21.12% |
 | model:pii-shield-onnx | eligible | Organizations | 85/579 | 14.68% | 22.97% | 11.23% |
 | model:pii-shield-onnx | eligible | Network identifiers | 2/7 | 28.57% | 57.14% | 28.57% |
+| model:piix-560m | eligible | Documents & identifiers | 151/260 | 58.08% | 68.85% | 58.08% |
+| model:piix-560m | eligible | People's names | 1341/1558 | 86.07% | 97.24% | 86.07% |
+| model:piix-560m | eligible | Phone numbers & email | 85/200 | 42.50% | 82.50% | 42.50% |
+| model:piix-560m | eligible | Addresses & locations | 400/483 | 82.82% | 84.47% | 82.82% |
+| model:piix-560m | eligible | Organizations | 442/579 | 76.34% | 83.42% | 76.34% |
+| model:piix-560m | eligible | Network identifiers | 2/7 | 28.57% | 100.00% | 28.57% |
+| model:piix-560m+r8 | eligible | Documents & identifiers | 196/260 | 75.38% | 87.31% | 75.38% |
+| model:piix-560m+r8 | eligible | People's names | 1509/1558 | 96.85% | 98.46% | 96.85% |
+| model:piix-560m+r8 | eligible | Phone numbers & email | 122/200 | 61.00% | 88.00% | 61.00% |
+| model:piix-560m+r8 | eligible | Addresses & locations | 443/483 | 91.72% | 92.34% | 91.72% |
+| model:piix-560m+r8 | eligible | Organizations | 505/579 | 87.22% | 92.40% | 87.22% |
+| model:piix-560m+r8 | eligible | Network identifiers | 5/7 | 71.43% | 100.00% | 71.43% |
 | model:pplx | eligible | Documents & identifiers | 190/260 | 73.08% | 82.31% | 73.08% |
 | model:pplx | eligible | People's names | 1450/1558 | 93.07% | 96.66% | 93.07% |
 | model:pplx | eligible | Phone numbers & email | 120/200 | 60.00% | 77.50% | 60.00% |

@@ -1,6 +1,6 @@
 # Every detector configuration
 
-Pooled outcomes for 105 measured configurations at threshold 0.5. Every number below comes from the saved predictions of the frozen experiment. Runs on a known training source are excluded from these pools, so the eligible dataset count is part of the result and configurations with different counts are not directly comparable.
+Pooled outcomes for 107 measured configurations at threshold 0.5. Every number below comes from the saved predictions of the frozen experiment. Runs on a known training source are excluded from these pools, so the eligible dataset count is part of the result and configurations with different counts are not directly comparable.
 
 `Untouched` means no predicted character reaches the normalized annotation. `Fully hidden` means every character of the annotation is masked after word-boundary expansion. `Masked outside annotations` is the share of characters masked in rows that carry no annotation; those rows are not verified clean content. Speed columns come from the two reference machine groups below and are blank when a configuration was never run there.
 
@@ -48,6 +48,8 @@ A `-ru` suffix switches zero-shot labels to Russian with the same weights, so th
 
 | Detector | Family | Eligible sets | Untouched / gold | Untouched | Fully hidden | Masked outside annotations | Char F1 | CPU s/10k | GPU s/10k |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| piix-560m+r8 | piix | 40/41 | 4,813 / 225,049 | 2.14% | 96.55% | 12.45% | 0.696 | - | - |
+| piix-560m | piix | 40/41 | 14,819 / 225,049 | 6.58% | 90.59% | 8.24% | 0.792 | - | 0.07 |
 | gliner-nvidia | gliner | 40/41 | 55,538 / 218,075 | 25.47% | 63.97% | 4.92% | 0.677 | 22.62 | 0.37 |
 | openmed-nemotron | hf | 40/41 | 64,103 / 218,075 | 29.39% | 48.55% | 12.23% | 0.574 | 3.04 | 0.87 |
 | opf-ru | opf | 40/41 | 74,621 / 222,661 | 33.51% | 49.51% | 9.41% | 0.595 | 3.52 | 1.12 |
@@ -185,6 +187,7 @@ NVIDIA GeForce RTX 5090, 2 concurrent workers. BardsAI has no row: its ONNX grap
 
 | Detector | Seconds / 10k chars | Chars / s | Rows / s | Amortized ms/row p50 | p95 | Peak RSS MB | Datasets |
 |---|---:|---:|---:|---:|---:|---:|---:|
+| piix-560m | 0.07 | 146,463 | 264.23 | 2 | 14 | 3,339 | 41 |
 | ru-legal-ner | 0.13 | 76,562 | 135.32 | 3 | 29 | 1,367 | 40 |
 | davlan-xlmr | 0.14 | 73,674 | 130.22 | 4 | 30 | 2,184 | 40 |
 | nym-base | 0.14 | 72,492 | 128.13 | 4 | 30 | 2,456 | 40 |

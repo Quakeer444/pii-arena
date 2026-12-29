@@ -11,6 +11,8 @@ Sections are the cuts declared in `BENCH/<set>/meta.json`: language, then kind. 
 | model | alexen2 | alrosait | corrupt-hivetrace | corrupt-redmadrobot | factrueval | hivetrace | jayguard | multiconer-ru | nerel | nym-ru | redact-ru | redmadrobot | rubai-ru | russian-pii-66k | scanpatch | synth-jira-comments | synth-ru-tickets | synth-wiki-tables | pooled | macro | coverage |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | pplx+cpu-int8 | - | - | - | - | - | 0.8% (14) | - | - | - | 0.5% (47) | - | 5.7% (314) | - | - | - | - | 0.1% (30) | - | **0.8%** (405/48779) | 1.8% | 4/18 |
+| piix-560m+r8 | 0.2% (3) | 0.1% (1) | 2.2% (36) | 4.0% (223) | 1.4% (115) | 3.1% (52) | 9.0% (107) | 0.8% (10) | 3.3% (803) | 2.3% (223) | 0.2% (23) | 2.8% (155) | 1.3% (45) | 0.4% (19) | 9.0% (786) | 0.0% (1) | 0.0% (0) | 0.0% (0) | **1.9%** (2602/135838) | 2.2% | 18/18 |
+| piix-560m | 0.2% (3) | 0.1% (1) | 4.3% (72) | 7.2% (397) | 18.9% (1508) | 4.2% (70) | 9.7% (116) | 4.7% (57) | 19.2% (4674) | 2.5% (241) | 4.1% (380) | 4.8% (264) | 1.4% (47) | 0.4% (19) | 11.7% (1015) | 0.0% (1) | 0.0% (0) | 0.0% (0) | **6.5%** (8865/135838) | 5.2% | 18/18 |
 | pii-roundtrip | 0.2% (2) | 0.0% (0) | train | train | 5.4% (427) | train | 7.7% (92) | 19.1% (231) | 10.2% (2486) | 1.7% (160) | 8.2% (753) | train | 0.3% (10) | 0.1% (7) | 1.7% (152) | 16.4% (444) | 23.5% (7540) | 1.7% (229) | **10.3%** (12533/121457) | 6.9% | 14/18 |
 | pplx+homoglyph | - | - | 3.5% (58) | 13.5% (745) | - | - | - | - | - | - | - | - | - | - | - | - | - | - | **11.2%** (803/7198) | 8.5% | 2/18 |
 | gliner2-fastino | 0.2% (3) | 12.2% (228) | 30.3% (505) | 30.6% (1692) | 17.1% (1362) | 27.1% (451) | 10.5% (126) | 7.9% (95) | 10.5% (2554) | 18.8% (1790) | 14.4% (1325) | 22.3% (1230) | 30.6% (1059) | 5.1% (243) | 18.8% (1638) | 13.7% (371) | 4.1% (1312) | 11.8% (1549) | **12.9%** (17533/135838) | 15.9% | 18/18 |
@@ -121,6 +123,8 @@ Sections are the cuts declared in `BENCH/<set>/meta.json`: language, then kind. 
 | model | hidden | char R | char P |
 |---|---|---|---|
 | pplx+cpu-int8 | 95.8% | 0.982 | 0.645 |
+| piix-560m+r8 | 97.1% | 0.981 | 0.629 |
+| piix-560m | 91.7% | 0.942 | 0.793 |
 | pii-roundtrip | 83.4% | 0.826 | 0.695 |
 | pplx+homoglyph | 82.2% | 0.851 | 0.808 |
 | gliner2-fastino | 78.6% | 0.796 | 0.877 |
@@ -231,6 +235,8 @@ Sections are the cuts declared in `BENCH/<set>/meta.json`: language, then kind. 
 | model | alexen2 | alrosait | corrupt-hivetrace | corrupt-redmadrobot | factrueval | hivetrace | jayguard | multiconer-ru | nerel | nym-ru | redact-ru | redmadrobot | rubai-ru | russian-pii-66k | scanpatch | synth-jira-comments | synth-ru-tickets | synth-wiki-tables |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | pplx+cpu-int8 | - | - | - | - | - | 0.812 [0.799, 0.825] | - | - | - | 0.853 [0.846, 0.860] | - | 0.756 [0.739, 0.773] | - | - | - | - | 0.767 [0.762, 0.772] | - |
+| piix-560m+r8 | 0.993 [0.991, 0.995] | 0.945 [0.938, 0.952] | 0.713 [0.693, 0.731] | 0.677 [0.650, 0.705] | 0.628 [0.606, 0.651] | 0.791 [0.775, 0.806] | 0.637 [0.616, 0.662] | 0.442 [0.423, 0.461] | 0.704 [0.696, 0.712] | 0.792 [0.786, 0.800] | 0.548 [0.528, 0.569] | 0.746 [0.723, 0.770] | 0.951 [0.947, 0.953] | 0.939 [0.936, 0.942] | 0.704 [0.692, 0.715] | 0.666 [0.653, 0.677] | 0.818 [0.814, 0.822] | 0.965 [0.963, 0.967] |
+| piix-560m | 0.997 [0.996, 0.998] | 0.965 [0.961, 0.970] | 0.928 [0.920, 0.936] | 0.809 [0.790, 0.826] | 0.814 [0.801, 0.826] | 0.954 [0.947, 0.960] | 0.671 [0.651, 0.694] | 0.647 [0.627, 0.666] | 0.815 [0.808, 0.821] | 0.900 [0.896, 0.904] | 0.643 [0.625, 0.664] | 0.840 [0.824, 0.855] | 0.964 [0.962, 0.966] | 0.948 [0.945, 0.951] | 0.843 [0.835, 0.850] | 0.742 [0.730, 0.753] | 0.887 [0.884, 0.889] | 0.993 [0.992, 0.994] |
 | pii-roundtrip | 0.965 [0.961, 0.969] | 0.876 [0.866, 0.886] | train | train | 0.830 [0.818, 0.842] | train | 0.486 [0.462, 0.514] | 0.576 [0.553, 0.597] | 0.803 [0.797, 0.809] | 0.927 [0.923, 0.931] | 0.657 [0.639, 0.676] | train | 0.895 [0.891, 0.899] | 0.964 [0.960, 0.967] | 0.897 [0.890, 0.904] | 0.701 [0.689, 0.712] | 0.585 [0.572, 0.598] | 0.974 [0.973, 0.976] |
 | pplx+homoglyph | - | - | 0.905 [0.896, 0.913] | 0.790 [0.769, 0.808] | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | gliner2-fastino | 0.969 [0.966, 0.972] | 0.757 [0.739, 0.775] | 0.692 [0.666, 0.719] | 0.721 [0.700, 0.741] | 0.758 [0.740, 0.775] | 0.732 [0.707, 0.759] | 0.585 [0.560, 0.613] | 0.646 [0.628, 0.666] | 0.831 [0.825, 0.838] | 0.871 [0.866, 0.877] | 0.685 [0.669, 0.701] | 0.797 [0.775, 0.816] | 0.633 [0.617, 0.648] | 0.965 [0.962, 0.969] | 0.781 [0.769, 0.793] | 0.801 [0.786, 0.814] | 0.917 [0.914, 0.921] | 0.898 [0.886, 0.910] |
@@ -343,6 +349,8 @@ The source left these rows unannotated; that is not evidence that they hold no s
 | model | alexen2 | alrosait | corrupt-hivetrace | corrupt-redmadrobot | factrueval | hivetrace | jayguard | multiconer-ru | nerel | nym-ru | redact-ru | redmadrobot | rubai-ru | russian-pii-66k | scanpatch | synth-jira-comments | synth-ru-tickets | synth-wiki-tables |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | pplx+cpu-int8 | - | - | - | - | - | 113/378 (1745 chars) | - | - | - | no negatives | - | 256/371 (8910 chars) | - | - | - | - | no negatives | - |
+| piix-560m+r8 | 2/40 (18 chars) | 157/340 (3155 chars) | 317/378 (9715 chars) | 272/371 (29826 chars) | no negatives | 206/378 (3746 chars) | 93/170 (1756 chars) | 418/420 (17876 chars) | no negatives | no negatives | 1/1 (923 chars) | 247/371 (18417 chars) | no negatives | no negatives | 170/171 (8405 chars) | no negatives | no negatives | no negatives |
+| piix-560m | 2/40 (18 chars) | 104/340 (1771 chars) | 93/378 (1245 chars) | 193/371 (5357 chars) | no negatives | 47/378 (619 chars) | 84/170 (1295 chars) | 387/420 (8114 chars) | no negatives | no negatives | 1/1 (596 chars) | 169/371 (4107 chars) | no negatives | no negatives | 61/171 (1091 chars) | no negatives | no negatives | no negatives |
 | pii-roundtrip | 23/40 (320 chars) | 273/340 (5822 chars) | 163/378 (1900 chars) | 298/371 (11594 chars) | no negatives | 121/378 (1372 chars) | 139/170 (5077 chars) | 260/420 (4375 chars) | no negatives | no negatives | 1/1 (294 chars) | 285/371 (10819 chars) | no negatives | no negatives | 69/171 (953 chars) | no negatives | no negatives | no negatives |
 | pplx+homoglyph | - | - | 48/378 (493 chars) | 165/371 (3562 chars) | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | gliner2-fastino | 14/40 (130 chars) | 278/340 (6397 chars) | 36/378 (323 chars) | 117/371 (2497 chars) | no negatives | 46/378 (379 chars) | 116/170 (2852 chars) | 293/420 (4127 chars) | no negatives | no negatives | 1/1 (477 chars) | 102/371 (2069 chars) | no negatives | no negatives | 73/171 (936 chars) | no negatives | no negatives | no negatives |
@@ -460,6 +468,8 @@ The source left these rows unannotated; that is not evidence that they hold no s
 | apararti | 0.7% (4) | **0.7%** (4/581) | 0.7% | 1/1 |
 | opf-kz-ru | 0.7% (4) | **0.7%** (4/581) | 0.7% | 1/1 |
 | openai-base | 2.1% (12) | **2.1%** (12/581) | 2.1% | 1/1 |
+| piix-560m | 2.2% (13) | **2.2%** (13/581) | 2.2% | 1/1 |
+| piix-560m+r8 | 2.2% (13) | **2.2%** (13/581) | 2.2% | 1/1 |
 | opf-ru-v2 | 2.6% (15) | **2.6%** (15/581) | 2.6% | 1/1 |
 | traciora | 2.9% (17) | **2.9%** (17/581) | 2.9% | 1/1 |
 | openmed-multilingual | 3.4% (20) | **3.4%** (20/581) | 3.4% | 1/1 |
@@ -516,6 +526,8 @@ The source left these rows unannotated; that is not evidence that they hold no s
 | apararti | 91.7% | 0.974 | 0.178 |
 | opf-kz-ru | 94.1% | 0.981 | 0.187 |
 | openai-base | 91.7% | 0.972 | 0.180 |
+| piix-560m | 96.2% | 0.986 | 0.326 |
+| piix-560m+r8 | 96.2% | 0.986 | 0.325 |
 | opf-ru-v2 | 80.9% | 0.910 | 0.241 |
 | traciora | 77.3% | 0.933 | 0.248 |
 | openmed-multilingual | 72.1% | 0.871 | 0.207 |
@@ -572,6 +584,8 @@ The source left these rows unannotated; that is not evidence that they hold no s
 | apararti | 0.300 [0.267, 0.340] |
 | opf-kz-ru | 0.314 [0.280, 0.354] |
 | openai-base | 0.304 [0.268, 0.345] |
+| piix-560m | 0.490 [0.450, 0.531] |
+| piix-560m+r8 | 0.489 [0.449, 0.530] |
 | opf-ru-v2 | 0.381 [0.344, 0.420] |
 | traciora | 0.392 [0.356, 0.432] |
 | openmed-multilingual | 0.334 [0.299, 0.374] |
@@ -630,6 +644,8 @@ The source left these rows unannotated; that is not evidence that they hold no s
 | apararti | 282/300 (63103 chars) |
 | opf-kz-ru | 278/300 (59343 chars) |
 | openai-base | 252/300 (62394 chars) |
+| piix-560m | 222/300 (30592 chars) |
+| piix-560m+r8 | 225/300 (30688 chars) |
 | opf-ru-v2 | 277/300 (40118 chars) |
 | traciora | 268/300 (39261 chars) |
 | openmed-multilingual | 286/300 (47615 chars) |
@@ -682,7 +698,9 @@ The source left these rows unannotated; that is not evidence that they hold no s
 
 | model | ameau01 | dialogpii-en | kiji-en | nemotron-pii | nym-en | privy | tab-echr | tonicai | pooled | macro | coverage |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| piix-560m+r8 | 2.2% (49) | 5.2% (162) | 0.7% (52) | 0.5% (49) | 0.8% (30) | 13.7% (260) | 1.9% (72) | train | **2.1%** (674/31656) | 3.6% | 7/8 |
 | pii-roundtrip | 14.5% (326) | 8.4% (260) | 2.0% (154) | train | 1.1% (40) | 9.1% (172) | 12.0% (461) | 4.0% (96) | **6.1%** (1509/24682) | 7.3% | 7/8 |
+| piix-560m | 6.7% (151) | 10.7% (330) | 1.3% (96) | 3.1% (291) | 1.6% (59) | 18.3% (348) | 19.4% (744) | train | **6.4%** (2019/31656) | 8.7% | 7/8 |
 | gliner2-fastino | 7.1% (160) | 10.1% (313) | 3.2% (245) | 7.5% (703) | 15.6% (560) | 20.1% (381) | 1.6% (60) | 4.5% (108) | **7.4%** (2530/34073) | 8.7% | 8/8 |
 | gliner2-hivetrace-omni | 5.4% (120) | 16.8% (518) | 4.4% (332) | train | 21.3% (765) | 24.4% (464) | 10.7% (408) | 7.1% (171) | **11.3%** (2778/24682) | 12.9% | 7/8 |
 | gliner-nvidia | 16.3% (365) | 17.4% (538) | 3.6% (277) | train | 11.3% (404) | 17.4% (330) | 23.9% (917) | 7.1% (171) | **12.2%** (3002/24682) | 13.9% | 7/8 |
@@ -761,7 +779,9 @@ The source left these rows unannotated; that is not evidence that they hold no s
 
 | model | hidden | char R | char P |
 |---|---|---|---|
+| piix-560m+r8 | 96.3% | 0.974 | 0.486 |
 | pii-roundtrip | 88.4% | 0.920 | 0.533 |
+| piix-560m | 88.6% | 0.925 | 0.698 |
 | gliner2-fastino | 88.5% | 0.875 | 0.702 |
 | gliner2-hivetrace-omni | 83.9% | 0.858 | 0.698 |
 | gliner-nvidia | 81.7% | 0.829 | 0.709 |
@@ -840,7 +860,9 @@ The source left these rows unannotated; that is not evidence that they hold no s
 
 | model | ameau01 | dialogpii-en | kiji-en | nemotron-pii | nym-en | privy | tab-echr | tonicai |
 |---|---|---|---|---|---|---|---|---|
+| piix-560m+r8 | 0.638 [0.619, 0.657] | 0.649 [0.627, 0.669] | 0.801 [0.792, 0.810] | 0.802 [0.792, 0.812] | 0.780 [0.767, 0.792] | 0.194 [0.180, 0.209] | 0.631 [0.617, 0.647] | train |
 | pii-roundtrip | 0.543 [0.524, 0.561] | 0.637 [0.612, 0.663] | 0.851 [0.844, 0.858] | train | 0.879 [0.870, 0.888] | 0.449 [0.426, 0.470] | 0.593 [0.574, 0.611] | 0.760 [0.746, 0.775] |
+| piix-560m | 0.701 [0.683, 0.720] | 0.861 [0.846, 0.874] | 0.859 [0.852, 0.866] | 0.903 [0.898, 0.909] | 0.906 [0.898, 0.913] | 0.370 [0.349, 0.391] | 0.748 [0.733, 0.763] | train |
 | gliner2-fastino | 0.765 [0.747, 0.783] | 0.602 [0.580, 0.623] | 0.878 [0.870, 0.885] | 0.866 [0.857, 0.876] | 0.876 [0.867, 0.885] | 0.630 [0.607, 0.651] | 0.635 [0.618, 0.653] | 0.885 [0.874, 0.896] |
 | gliner2-hivetrace-omni | 0.757 [0.738, 0.774] | 0.691 [0.670, 0.712] | 0.883 [0.876, 0.891] | train | 0.849 [0.838, 0.860] | 0.548 [0.526, 0.568] | 0.717 [0.702, 0.732] | 0.891 [0.882, 0.901] |
 | gliner-nvidia | 0.686 [0.666, 0.706] | 0.608 [0.588, 0.626] | 0.874 [0.867, 0.882] | train | 0.892 [0.883, 0.901] | 0.545 [0.524, 0.564] | 0.763 [0.743, 0.782] | 0.915 [0.906, 0.924] |
@@ -921,7 +943,9 @@ The source left these rows unannotated; that is not evidence that they hold no s
 
 | model | ameau01 | dialogpii-en | kiji-en | nemotron-pii | nym-en | privy | tab-echr | tonicai |
 |---|---|---|---|---|---|---|---|---|
+| piix-560m+r8 | 332/702 (10257 chars) | 1/1 (391 chars) | no negatives | 3/5 (252 chars) | 140/149 (6134 chars) | 507/530 (46498 chars) | no negatives | 72/440 (478 chars) |
 | pii-roundtrip | 500/702 (11736 chars) | 1/1 (215 chars) | no negatives | 5/5 (119 chars) | 46/149 (591 chars) | 464/530 (19423 chars) | no negatives | 253/440 (2723 chars) |
+| piix-560m | 267/702 (7306 chars) | 1/1 (148 chars) | no negatives | 3/5 (91 chars) | 63/149 (531 chars) | 386/530 (18425 chars) | no negatives | 31/440 (184 chars) |
 | gliner2-fastino | 241/702 (4923 chars) | 1/1 (285 chars) | no negatives | 2/5 (11 chars) | 18/149 (170 chars) | 272/530 (5651 chars) | no negatives | 154/440 (1172 chars) |
 | gliner2-hivetrace-omni | 351/702 (7296 chars) | 1/1 (179 chars) | no negatives | 1/5 (11 chars) | 7/149 (51 chars) | 324/530 (7729 chars) | no negatives | 102/440 (875 chars) |
 | gliner-nvidia | 251/702 (5814 chars) | 1/1 (223 chars) | no negatives | 2/5 (23 chars) | 80/149 (1006 chars) | 437/530 (9914 chars) | no negatives | 92/440 (608 chars) |
@@ -1006,6 +1030,8 @@ The source left these rows unannotated; that is not evidence that they hold no s
 | nym-base+cpu-int8 | - | - | - | - | - | 1.7% (5) | - | - | - | **1.7%** (5/288) | 1.7% | 1/9 |
 | pii-shield-onnx | 2.1% (6) | 0.0% (0) | 3.7% (29) | 9.9% (10) | 17.9% (17) | 0.3% (1) | 0.1% (1) | 0.0% (0) | 0.3% (2) | **1.9%** (66/3547) | 3.8% | 9/9 |
 | opf-ru | 1.1% (3) | 2.4% (7) | 3.0% (23) | 14.9% (15) | 8.4% (8) | 1.7% (5) | 0.4% (3) | 0.5% (2) | 1.7% (10) | **2.1%** (76/3547) | 3.8% | 9/9 |
+| piix-560m+r8 | 0.0% (0) | 1.4% (4) | 3.5% (27) | 23.8% (24) | 12.6% (12) | 0.7% (2) | 1.5% (11) | 0.0% (0) | 2.8% (16) | **2.7%** (96/3547) | 5.1% | 9/9 |
+| piix-560m | 0.0% (0) | 1.4% (4) | 3.6% (28) | 23.8% (24) | 12.6% (12) | 0.7% (2) | 1.5% (11) | 0.0% (0) | 2.8% (16) | **2.7%** (97/3547) | 5.1% | 9/9 |
 | apararti | 1.4% (4) | 2.8% (8) | 2.4% (19) | 24.8% (25) | 15.8% (15) | 2.1% (6) | 0.4% (3) | 0.8% (3) | 2.9% (17) | **2.8%** (100/3547) | 5.9% | 9/9 |
 | opf-kz-ru | 2.5% (7) | 4.5% (13) | 2.1% (16) | 25.7% (26) | 16.8% (16) | 3.1% (9) | 0.7% (5) | 0.3% (1) | 1.7% (10) | **2.9%** (103/3547) | 6.4% | 9/9 |
 | pplx | 0.0% (0) | 4.2% (12) | 5.8% (45) | 16.8% (17) | 7.4% (7) | 4.2% (12) | 3.9% (29) | 0.0% (0) | 0.2% (1) | **3.5%** (123/3547) | 4.7% | 9/9 |
@@ -1102,6 +1128,8 @@ The source left these rows unannotated; that is not evidence that they hold no s
 | nym-base+cpu-int8 | 69.4% | 0.938 | 0.210 |
 | pii-shield-onnx | 93.7% | 0.988 | 0.124 |
 | opf-ru | 84.9% | 0.927 | 0.351 |
+| piix-560m+r8 | 92.5% | 0.973 | 0.380 |
+| piix-560m | 92.4% | 0.973 | 0.389 |
 | apararti | 88.2% | 0.958 | 0.318 |
 | opf-kz-ru | 89.6% | 0.958 | 0.312 |
 | pplx | 90.2% | 0.901 | 0.286 |
@@ -1198,6 +1226,8 @@ The source left these rows unannotated; that is not evidence that they hold no s
 | nym-base+cpu-int8 | - | - | - | - | - | 0.343 [0.218, 0.470] | - | - | - |
 | pii-shield-onnx | 0.350 [0.324, 0.377] | 0.101 [0.058, 0.157] | 0.585 [0.497, 0.668] | 0.381 [0.227, 0.572] | 0.480 [0.285, 0.637] | 0.124 [0.071, 0.191] | 0.602 [0.561, 0.645] | 0.214 [0.193, 0.234] | 0.241 [0.214, 0.272] |
 | opf-ru | 0.370 [0.343, 0.396] | 0.340 [0.210, 0.474] | 0.906 [0.872, 0.932] | 0.668 [0.512, 0.805] | 0.868 [0.758, 0.928] | 0.372 [0.237, 0.501] | 0.716 [0.684, 0.752] | 0.375 [0.338, 0.408] | 0.404 [0.365, 0.446] |
+| piix-560m+r8 | 0.847 [0.798, 0.890] | 0.386 [0.248, 0.517] | 0.864 [0.817, 0.902] | 0.695 [0.500, 0.856] | 0.908 [0.819, 0.961] | 0.386 [0.248, 0.519] | 0.676 [0.631, 0.721] | 0.482 [0.443, 0.519] | 0.489 [0.448, 0.530] |
+| piix-560m | 0.847 [0.798, 0.890] | 0.395 [0.256, 0.528] | 0.890 [0.850, 0.920] | 0.697 [0.502, 0.859] | 0.918 [0.834, 0.970] | 0.394 [0.253, 0.526] | 0.678 [0.634, 0.723] | 0.488 [0.449, 0.525] | 0.490 [0.449, 0.532] |
 | apararti | 0.324 [0.300, 0.347] | 0.335 [0.208, 0.463] | 0.887 [0.842, 0.919] | 0.683 [0.525, 0.819] | 0.850 [0.711, 0.925] | 0.344 [0.216, 0.470] | 0.697 [0.657, 0.738] | 0.472 [0.434, 0.507] | 0.304 [0.269, 0.345] |
 | opf-kz-ru | 0.315 [0.291, 0.339] | 0.319 [0.194, 0.445] | 0.881 [0.836, 0.916] | 0.646 [0.486, 0.779] | 0.841 [0.704, 0.912] | 0.327 [0.203, 0.453] | 0.700 [0.666, 0.736] | 0.463 [0.427, 0.497] | 0.319 [0.284, 0.361] |
 | pplx | 0.295 [0.273, 0.318] | 0.306 [0.187, 0.427] | 0.782 [0.743, 0.816] | 0.604 [0.450, 0.762] | 0.713 [0.605, 0.793] | 0.288 [0.183, 0.409] | 0.753 [0.720, 0.786] | 0.418 [0.384, 0.449] | 0.330 [0.297, 0.367] |
@@ -1296,6 +1326,8 @@ The source left these rows unannotated; that is not evidence that they hold no s
 | nym-base+cpu-int8 | - | - | - | - | - | 209/250 (41883 chars) | - | - | - |
 | pii-shield-onnx | 212/236 (5899 chars) | 248/250 (313358 chars) | 420/727 (60572 chars) | 33/45 (3251 chars) | 13/16 (9031 chars) | 245/250 (222713 chars) | 714/750 (46268 chars) | 200/200 (66629 chars) | 289/300 (85054 chars) |
 | opf-ru | 214/236 (5878 chars) | 230/250 (50933 chars) | 283/727 (7379 chars) | 30/45 (1572 chars) | 14/16 (997 chars) | 223/250 (34083 chars) | 555/750 (28309 chars) | 196/200 (20060 chars) | 273/300 (35382 chars) |
+| piix-560m+r8 | 23/236 (727 chars) | 190/250 (32499 chars) | 292/727 (12012 chars) | 9/45 (1365 chars) | 4/16 (451 chars) | 181/250 (31140 chars) | 536/750 (32913 chars) | 162/200 (20179 chars) | 222/300 (30757 chars) |
+| piix-560m | 23/236 (727 chars) | 168/250 (29336 chars) | 254/727 (9334 chars) | 8/45 (1362 chars) | 3/16 (445 chars) | 173/250 (28341 chars) | 535/750 (32746 chars) | 156/200 (19662 chars) | 222/300 (30587 chars) |
 | apararti | 213/236 (6803 chars) | 205/250 (46142 chars) | 209/727 (9971 chars) | 11/45 (1179 chars) | 12/16 (1200 chars) | 185/250 (38838 chars) | 527/750 (31472 chars) | 182/200 (18490 chars) | 274/300 (61360 chars) |
 | opf-kz-ru | 211/236 (6813 chars) | 211/250 (48591 chars) | 175/727 (9945 chars) | 10/45 (1227 chars) | 12/16 (1150 chars) | 185/250 (42126 chars) | 508/750 (29471 chars) | 184/200 (19843 chars) | 274/300 (57799 chars) |
 | pplx | 227/236 (7898 chars) | 202/250 (59676 chars) | 169/727 (10878 chars) | 10/45 (1552 chars) | 11/16 (998 chars) | 191/250 (57544 chars) | 385/750 (21139 chars) | 193/200 (25405 chars) | 275/300 (53318 chars) |
@@ -1391,7 +1423,9 @@ The source left these rows unannotated; that is not evidence that they hold no s
 | model | dialogpii-multi | gretel-multi | kiji-multi | nym-multi | redact-multi | pooled | macro | coverage |
 |---|---|---|---|---|---|---|---|---|
 | pplx+cpu-int8 | - | - | 1.0% (76) | - | - | **1.0%** (76/7565) | 1.0% | 1/5 |
+| piix-560m+r8 | 5.7% (589) | 9.6% (432) | 1.2% (93) | 1.7% (140) | 0.8% (174) | **2.7%** (1428/53427) | 3.8% | 5/5 |
 | nym-base+cpu-int8 | - | - | 3.4% (258) | - | - | **3.4%** (258/7565) | 3.4% | 1/5 |
+| piix-560m | 14.4% (1493) | 11.9% (532) | 1.8% (138) | 2.1% (173) | 6.5% (1489) | **7.2%** (3825/53427) | 7.4% | 5/5 |
 | bardsai-eu | 22.9% (2373) | 18.5% (829) | 4.9% (368) | 15.6% (1272) | 8.3% (1909) | **12.6%** (6751/53427) | 14.0% | 5/5 |
 | pplx | 29.2% (3017) | 18.2% (818) | 4.2% (318) | 2.8% (227) | 10.6% (2427) | **12.7%** (6807/53427) | 13.0% | 5/5 |
 | mmbert32k | 31.6% (3267) | 22.7% (1018) | 12.9% (976) | 7.0% (571) | 10.8% (2458) | **15.5%** (8290/53427) | 17.0% | 5/5 |
@@ -1455,7 +1489,9 @@ The source left these rows unannotated; that is not evidence that they hold no s
 | model | hidden | char R | char P |
 |---|---|---|---|
 | pplx+cpu-int8 | 98.8% | 0.986 | 0.610 |
+| piix-560m+r8 | 95.5% | 0.954 | 0.454 |
 | nym-base+cpu-int8 | 94.4% | 0.950 | 0.860 |
+| piix-560m | 88.8% | 0.880 | 0.638 |
 | bardsai-eu | 77.0% | 0.797 | 0.751 |
 | pplx | 84.8% | 0.814 | 0.699 |
 | mmbert32k | 63.8% | 0.732 | 0.565 |
@@ -1519,7 +1555,9 @@ The source left these rows unannotated; that is not evidence that they hold no s
 | model | dialogpii-multi | gretel-multi | kiji-multi | nym-multi | redact-multi |
 |---|---|---|---|---|---|
 | pplx+cpu-int8 | - | - | 0.754 [0.744, 0.764] | - | - |
+| piix-560m+r8 | 0.614 [0.603, 0.625] | 0.598 [0.575, 0.620] | 0.765 [0.757, 0.773] | 0.822 [0.814, 0.830] | 0.548 [0.535, 0.562] |
 | nym-base+cpu-int8 | - | - | 0.903 [0.897, 0.908] | - | - |
+| piix-560m | 0.797 [0.786, 0.807] | 0.737 [0.721, 0.752] | 0.831 [0.825, 0.838] | 0.912 [0.907, 0.917] | 0.660 [0.648, 0.671] |
 | bardsai-eu | 0.718 [0.703, 0.733] | 0.752 [0.736, 0.768] | 0.842 [0.836, 0.848] | 0.864 [0.857, 0.870] | 0.755 [0.745, 0.765] |
 | pplx | 0.679 [0.662, 0.695] | 0.720 [0.702, 0.737] | 0.865 [0.858, 0.871] | 0.933 [0.928, 0.937] | 0.705 [0.694, 0.716] |
 | mmbert32k | 0.485 [0.470, 0.499] | 0.645 [0.629, 0.662] | 0.804 [0.797, 0.811] | 0.857 [0.850, 0.863] | 0.595 [0.584, 0.607] |
@@ -1585,7 +1623,9 @@ The source left these rows unannotated; that is not evidence that they hold no s
 | model | dialogpii-multi | gretel-multi | kiji-multi | nym-multi | redact-multi |
 |---|---|---|---|---|---|
 | pplx+cpu-int8 | - | - | no negatives | - | - |
+| piix-560m+r8 | no negatives | 18/18 (4952 chars) | no negatives | 7/7 (291 chars) | no negatives |
 | nym-base+cpu-int8 | - | - | no negatives | - | - |
+| piix-560m | no negatives | 16/18 (1157 chars) | no negatives | 2/7 (19 chars) | no negatives |
 | bardsai-eu | no negatives | 15/18 (773 chars) | no negatives | 1/7 (5 chars) | no negatives |
 | pplx | no negatives | 12/18 (538 chars) | no negatives | 5/7 (29 chars) | no negatives |
 | mmbert32k | no negatives | 17/18 (1083 chars) | no negatives | 5/7 (31 chars) | no negatives |

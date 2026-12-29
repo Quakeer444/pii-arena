@@ -115,16 +115,18 @@
 <text x="665.1" y="486.9" fill="var(--muted)" font-size="9.5" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">apararti</text>
 <line x1="661.1" y1="453.9" x2="664.1" y2="486.9" stroke="var(--grid)" stroke-width="1"/>
 <text x="40.0" y="641.0" fill="var(--ink)" font-size="12" text-anchor="start" font-weight="600">GPU: NVIDIA GeForce RTX 5090, 2 concurrent workers</text>
-<line x1="234.6" y1="697.0" x2="234.6" y2="1077.0" stroke="var(--grid)" stroke-width="1"/>
-<text x="234.6" y="1095.0" fill="var(--soft)" font-size="9" text-anchor="middle" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">0.20</text>
-<line x1="407.6" y1="697.0" x2="407.6" y2="1077.0" stroke="var(--grid)" stroke-width="1"/>
-<text x="407.6" y="1095.0" fill="var(--soft)" font-size="9" text-anchor="middle" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">0.50</text>
-<line x1="538.4" y1="697.0" x2="538.4" y2="1077.0" stroke="var(--grid)" stroke-width="1"/>
-<text x="538.4" y="1095.0" fill="var(--soft)" font-size="9" text-anchor="middle" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">1.0</text>
-<line x1="669.3" y1="697.0" x2="669.3" y2="1077.0" stroke="var(--grid)" stroke-width="1"/>
-<text x="669.3" y="1095.0" fill="var(--soft)" font-size="9" text-anchor="middle" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">2.0</text>
-<line x1="842.3" y1="697.0" x2="842.3" y2="1077.0" stroke="var(--grid)" stroke-width="1"/>
-<text x="842.3" y="1095.0" fill="var(--soft)" font-size="9" text-anchor="middle" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">5.0</text>
+<line x1="211.2" y1="697.0" x2="211.2" y2="1077.0" stroke="var(--grid)" stroke-width="1"/>
+<text x="211.2" y="1095.0" fill="var(--soft)" font-size="9" text-anchor="middle" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">0.10</text>
+<line x1="324.8" y1="697.0" x2="324.8" y2="1077.0" stroke="var(--grid)" stroke-width="1"/>
+<text x="324.8" y="1095.0" fill="var(--soft)" font-size="9" text-anchor="middle" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">0.20</text>
+<line x1="475.0" y1="697.0" x2="475.0" y2="1077.0" stroke="var(--grid)" stroke-width="1"/>
+<text x="475.0" y="1095.0" fill="var(--soft)" font-size="9" text-anchor="middle" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">0.50</text>
+<line x1="588.7" y1="697.0" x2="588.7" y2="1077.0" stroke="var(--grid)" stroke-width="1"/>
+<text x="588.7" y="1095.0" fill="var(--soft)" font-size="9" text-anchor="middle" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">1.0</text>
+<line x1="702.3" y1="697.0" x2="702.3" y2="1077.0" stroke="var(--grid)" stroke-width="1"/>
+<text x="702.3" y="1095.0" fill="var(--soft)" font-size="9" text-anchor="middle" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">2.0</text>
+<line x1="852.5" y1="697.0" x2="852.5" y2="1077.0" stroke="var(--grid)" stroke-width="1"/>
+<text x="852.5" y="1095.0" fill="var(--soft)" font-size="9" text-anchor="middle" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">5.0</text>
 <line x1="112.0" y1="1077.0" x2="920.0" y2="1077.0" stroke="var(--grid)" stroke-width="1"/>
 <text x="100.0" y="1077.0" fill="var(--soft)" font-size="9" text-anchor="end" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">0%</text>
 <line x1="112.0" y1="1001.0" x2="920.0" y2="1001.0" stroke="var(--grid)" stroke-width="1"/>
@@ -142,51 +144,53 @@
 <text x="112.0" y="677.0" fill="var(--muted)" font-size="10" text-anchor="start" font-weight="400">Annotations untouched, %</text>
 <text x="112.0" y="1117.0" fill="var(--muted)" font-size="10" text-anchor="start" font-weight="400">GPU seconds per 10,000 characters, log scale</text>
 <text x="920.0" y="677.0" fill="var(--soft)" font-size="9.5" text-anchor="end" font-weight="400">cheaper and more thorough is down and left</text>
-<circle cx="287.9" cy="1026.9" r="6" fill="var(--accent-bar)" stroke="var(--accent)" stroke-width="1.5"/>
-<circle cx="687.1" cy="997.4" r="6" fill="var(--accent-bar)" stroke="var(--accent)" stroke-width="1.5"/>
-<circle cx="217.4" cy="995.4" r="6" fill="var(--accent-bar)" stroke="var(--accent)" stroke-width="1.5"/>
-<circle cx="164.4" cy="1011.1" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="303.1" cy="1003.7" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="356.8" cy="996.4" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="351.7" cy="980.2" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="504.8" cy="972.7" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="237.8" cy="972.6" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="444.2" cy="970.5" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="512.9" cy="965.3" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="637.0" cy="963.9" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="183.7" cy="959.7" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="870.5" cy="956.5" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="559.5" cy="949.6" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="154.1" cy="945.7" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="649.9" cy="945.5" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="626.4" cy="944.6" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="241.8" cy="939.5" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="220.5" cy="925.4" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="596.3" cy="923.3" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="161.4" cy="892.0" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="188.9" cy="889.0" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="212.0" cy="886.1" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="207.2" cy="885.5" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="176.5" cy="882.8" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="180.2" cy="882.4" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<circle cx="179.4" cy="861.7" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
-<text x="298.9" y="1026.9" fill="var(--accent)" font-size="9.5" text-anchor="start" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">gliner2-fastino</text>
-<text x="698.1" y="997.4" fill="var(--accent)" font-size="9.5" text-anchor="start" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">pplx</text>
-<text x="228.4" y="995.4" fill="var(--accent)" font-size="9.5" text-anchor="start" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">mmbert32k</text>
-<text x="175.4" y="1011.1" fill="var(--muted)" font-size="9.5" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">nym-base</text>
-<text x="314.1" y="1003.7" fill="var(--muted)" font-size="9.5" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">gliner2-hivetrace-omni</text>
-<text x="367.8" y="985.4" fill="var(--muted)" font-size="9.5" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">nuner-zero</text>
-<line x1="363.8" y1="996.4" x2="366.8" y2="985.4" stroke="var(--grid)" stroke-width="1"/>
-<text x="362.7" y="969.2" fill="var(--muted)" font-size="9.5" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">gliner-nvidia</text>
-<line x1="358.7" y1="980.2" x2="361.7" y2="969.2" stroke="var(--grid)" stroke-width="1"/>
-<text x="515.8" y="972.7" fill="var(--muted)" font-size="9.5" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">openmed-multilingual</text>
-<text x="248.8" y="972.6" fill="var(--muted)" font-size="9.5" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">gliner-urchade</text>
-<text x="455.2" y="959.5" fill="var(--muted)" font-size="9.5" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">gliner2-large</text>
-<line x1="451.2" y1="970.5" x2="454.2" y2="959.5" stroke="var(--grid)" stroke-width="1"/>
-<text x="523.9" y="943.3" fill="var(--muted)" font-size="9.5" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">openmed-nemotron</text>
-<line x1="519.9" y1="965.3" x2="522.9" y2="943.3" stroke="var(--grid)" stroke-width="1"/>
-<text x="648.0" y="952.9" fill="var(--muted)" font-size="9.5" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">apararti</text>
-<line x1="644.0" y1="963.9" x2="647.0" y2="952.9" stroke="var(--grid)" stroke-width="1"/>
+<circle cx="371.1" cy="1026.9" r="6" fill="var(--accent-bar)" stroke="var(--accent)" stroke-width="1.5"/>
+<circle cx="717.7" cy="997.4" r="6" fill="var(--accent-bar)" stroke="var(--accent)" stroke-width="1.5"/>
+<circle cx="309.9" cy="995.4" r="6" fill="var(--accent-bar)" stroke="var(--accent)" stroke-width="1.5"/>
+<circle cx="148.6" cy="1052.0" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="263.9" cy="1011.1" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="384.3" cy="1003.7" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="430.9" cy="996.4" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="426.5" cy="980.2" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="559.4" cy="972.7" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="327.6" cy="972.6" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="506.8" cy="970.5" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="566.5" cy="965.3" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="674.3" cy="963.9" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="280.6" cy="959.7" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="877.0" cy="956.5" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="606.9" cy="949.6" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="254.9" cy="945.7" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="685.4" cy="945.5" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="665.1" cy="944.6" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="331.1" cy="939.5" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="312.6" cy="925.4" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="638.9" cy="923.3" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="261.2" cy="892.0" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="285.1" cy="889.0" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="305.2" cy="886.1" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="301.0" cy="885.5" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="274.4" cy="882.8" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="277.6" cy="882.4" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<circle cx="276.9" cy="861.7" r="4.3" fill="var(--bar)" stroke="var(--barline)" stroke-width="0.9"/>
+<text x="382.1" y="1026.9" fill="var(--accent)" font-size="9.5" text-anchor="start" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">gliner2-fastino</text>
+<text x="728.7" y="997.4" fill="var(--accent)" font-size="9.5" text-anchor="start" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">pplx</text>
+<text x="320.9" y="995.4" fill="var(--accent)" font-size="9.5" text-anchor="start" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">mmbert32k</text>
+<text x="159.6" y="1052.0" fill="var(--muted)" font-size="9.5" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">piix-560m</text>
+<text x="274.9" y="1011.1" fill="var(--muted)" font-size="9.5" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">nym-base</text>
+<text x="395.3" y="1003.7" fill="var(--muted)" font-size="9.5" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">gliner2-hivetrace-omni</text>
+<text x="441.9" y="985.4" fill="var(--muted)" font-size="9.5" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">nuner-zero</text>
+<line x1="437.9" y1="996.4" x2="440.9" y2="985.4" stroke="var(--grid)" stroke-width="1"/>
+<text x="437.5" y="969.2" fill="var(--muted)" font-size="9.5" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">gliner-nvidia</text>
+<line x1="433.5" y1="980.2" x2="436.5" y2="969.2" stroke="var(--grid)" stroke-width="1"/>
+<text x="570.4" y="972.7" fill="var(--muted)" font-size="9.5" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">openmed-multilingual</text>
+<text x="338.6" y="972.6" fill="var(--muted)" font-size="9.5" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">gliner-urchade</text>
+<text x="517.8" y="948.5" fill="var(--muted)" font-size="9.5" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">gliner2-large</text>
+<line x1="513.8" y1="970.5" x2="516.8" y2="948.5" stroke="var(--grid)" stroke-width="1"/>
+<text x="577.5" y="987.3" fill="var(--muted)" font-size="9.5" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">openmed-nemotron</text>
+<line x1="573.5" y1="965.3" x2="576.5" y2="987.3" stroke="var(--grid)" stroke-width="1"/>
+<text x="685.3" y="952.9" fill="var(--muted)" font-size="9.5" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">apararti</text>
+<line x1="681.3" y1="963.9" x2="684.3" y2="952.9" stroke="var(--grid)" stroke-width="1"/>
 <line x1="40.0" y1="1151.0" x2="920.0" y2="1151.0" stroke="var(--grid)" stroke-width="1"/>
 <text x="40.0" y="1171.0" fill="var(--soft)" font-size="9.5" text-anchor="start" font-weight="400">Quality pools every eligible dataset of a configuration; speed comes from one machine group, so the two axes are different runs.</text>
 <text x="40.0" y="1184.0" fill="var(--soft)" font-size="9.5" text-anchor="start" font-weight="400">Configurations without a run in the machine group are absent; dataset coverage differs between points.</text>

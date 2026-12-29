@@ -3,6 +3,8 @@ alexen2,ru,pii,gliner2-vladlinv-ru,gliner2,base,0,1261,0.0,0.0,0.0,26.3,0.975,1.
 alexen2,ru,pii,gliner2-vladlinv,gliner2,base,0,1261,0.0,0.0,0.0,26.3,0.975,0.999,0.952,False,0,0/40,0
 alexen2,ru,pii,ru-pii-ner,rupii,base,0,1261,0.0,0.0,0.0,26.3,0.972,0.992,0.952,False,0,9/40,107
 alexen2,ru,pii,pii-roundtrip,package,base,2,1261,0.1586042823156225,0.0,0.4,28.0,0.965,0.978,0.953,False,0,23/40,320
+alexen2,ru,pii,piix-560m,piix,base,3,1261,0.23790642347343377,0.0,0.6,99.8,0.997,0.996,0.999,False,0,2/40,18
+alexen2,ru,pii,piix-560m+r8,piix,r8,3,1261,0.23790642347343377,0.0,0.6,99.8,0.993,0.988,0.999,False,0,2/40,18
 alexen2,ru,pii,gliner2-fastino,gliner2,base,3,1261,0.23790642347343377,0.0,0.6,27.8,0.969,0.989,0.949,False,0,14/40,130
 alexen2,ru,pii,gliner2-fastino-ru,gliner2,base,4,1261,0.317208564631245,0.0,0.6,27.4,0.972,0.996,0.948,False,0,7/40,67
 alexen2,ru,pii,gliner2-hivetrace-omni,gliner2,base,5,1261,0.3965107057890563,0.1,0.8,27.7,0.969,0.99,0.95,False,0,14/40,140
@@ -52,6 +54,8 @@ alexen2,ru,pii,spacy-alrosait,spacy,base,779,1261,61.77636796193497,60.0,63.7,18
 alexen2,ru,pii,gliner2-hivetrace-uni-ru,gliner2,base,1056,1261,83.74306106264869,81.8,85.8,5.2,0.239,0.979,0.136,False,0,0/40,0
 alrosait,ru,pii,pii-roundtrip,package,base,0,1862,0.0,0.0,0.0,97.1,0.876,0.781,0.997,False,0,273/340,5822
 alrosait,ru,pii,spacy-alrosait,spacy,base,1,1862,0.05370569280343716,0.0,0.2,99.8,0.999,0.998,0.999,True,0,3/340,51
+alrosait,ru,pii,piix-560m,piix,base,1,1862,0.05370569280343716,0.0,0.2,99.6,0.965,0.934,0.999,False,0,104/340,1771
+alrosait,ru,pii,piix-560m+r8,piix,r8,1,1862,0.05370569280343716,0.0,0.2,99.7,0.945,0.896,0.999,False,0,157/340,3155
 alrosait,ru,pii,gliner25-fastino,gliner2,base,8,1862,0.4296455424274973,0.2,0.7,87.1,0.889,0.841,0.942,False,0,282/340,6070
 alrosait,ru,pii,gliner-multi-v21,gliner,base,9,1862,0.4833512352309345,0.2,0.8,71.6,0.831,0.797,0.869,False,0,275/340,6096
 alrosait,ru,pii,pplx,pplx,base,10,1862,0.5370569280343717,0.3,0.9,96.7,0.938,0.889,0.992,False,0,122/340,2286
@@ -103,8 +107,10 @@ alrosait,ru,pii,gliner2-hivetrace-uni-ru,gliner2,base,1258,1862,67.5617615467239
 alrosait,ru,pii,betterleaks,leaks,base,1862,1862,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/340,0
 alrosait,ru,pii,gitleaks,leaks,base,1862,1862,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/340,0
 alrosait,ru,pii,rules-ru,rules,base,1862,1862,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,55/340,1387
+ameau01,en,pii,piix-560m+r8,piix,r8,49,2242,2.185548617305977,1.5,2.9,97.8,0.638,0.472,0.986,False,0,332/702,10257
 ameau01,en,pii,pplx+cpu-int8,pplx,cpu-int8,105,2242,4.683318465655665,3.8,5.7,94.5,0.65,0.497,0.937,False,0,284/702,7854
 ameau01,en,pii,gliner2-hivetrace-omni,gliner2,base,120,2242,5.352363960749331,4.3,6.5,94.6,0.757,0.625,0.959,False,0,351/702,7296
+ameau01,en,pii,piix-560m,piix,base,151,2242,6.735057983942908,5.6,7.9,92.5,0.701,0.557,0.947,False,0,267/702,7306
 ameau01,en,pii,gliner2-fastino,gliner2,base,160,2242,7.136485280999108,5.9,8.4,92.8,0.765,0.661,0.909,False,0,241/702,4923
 ameau01,en,pii,pii-roundtrip,package,base,326,2242,14.540588760035682,13.1,16.0,85.3,0.543,0.409,0.804,False,0,500/702,11736
 ameau01,en,pii,nuner-zero,gliner,base,347,2242,15.477252453166816,13.9,17.0,84.3,0.669,0.568,0.811,False,0,332/702,7518
@@ -163,6 +169,8 @@ ameau01,en,pii,gliner-multi-v21+cpu-int8,gliner,cpu-int8,2242,2242,100.0,100.0,1
 ameau01,en,pii,gliner-nvidia+cpu-int8,gliner,cpu-int8,2242,2242,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/702,0
 ameau01,en,pii,gliner-urchade+cpu-int8,gliner,cpu-int8,2242,2242,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/702,0
 ameau01,en,pii,spacy-alrosait,spacy,base,2242,2242,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/702,0
+arthur-passwords,en,secrets,piix-560m+r8,piix,r8,0,280,0.0,0.0,0.0,100.0,0.847,0.734,1.0,False,0,23/236,727
+arthur-passwords,en,secrets,piix-560m,piix,base,0,280,0.0,0.0,0.0,100.0,0.847,0.734,1.0,False,0,23/236,727
 arthur-passwords,en,secrets,gliner-pii-base,gliner,base,0,280,0.0,0.0,0.0,100.0,0.73,0.574,1.0,False,0,110/236,2063
 arthur-passwords,en,secrets,pplx,pplx,base,0,280,0.0,0.0,0.0,100.0,0.295,0.173,1.0,False,0,227/236,7898
 arthur-passwords,en,secrets,openmed-multilingual,hf,base,0,280,0.0,0.0,0.0,100.0,0.235,0.133,1.0,False,0,236/236,11042
@@ -207,10 +215,12 @@ arthur-passwords,en,secrets,davlan-xlmr,hf,base,280,280,100.0,100.0,100.0,0.0,0.
 arthur-passwords,en,secrets,natasha,natasha,base,280,280,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,43/236,461
 arthur-passwords,en,secrets,spacy-alrosait,spacy,base,280,280,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,1/236,20
 corrupt-hivetrace,ru,pii,pii-roundtrip,package,base,29,1667,1.7396520695860829,1.1,2.4,94.9,0.901,0.844,0.966,True,0,163/378,1900
+corrupt-hivetrace,ru,pii,piix-560m+r8,piix,r8,36,1667,2.1595680863827234,1.5,2.9,89.4,0.713,0.559,0.984,False,0,317/378,9715
 corrupt-hivetrace,ru,pii,nym-base+homoglyph,hf,homoglyph,44,1667,2.6394721055788843,1.9,3.4,71.3,0.934,0.974,0.896,False,0,18/378,134
 corrupt-hivetrace,ru,pii,nym-base,hf,base,47,1667,2.8194361127774443,2.0,3.6,71.5,0.931,0.973,0.893,False,0,22/378,166
 corrupt-hivetrace,ru,pii,pplx+homoglyph,pplx,homoglyph,58,1667,3.4793041391721657,2.6,4.3,93.8,0.905,0.844,0.975,False,0,48/378,493
 corrupt-hivetrace,ru,pii,pplx,pplx,base,58,1667,3.4793041391721657,2.6,4.3,93.7,0.904,0.842,0.975,False,0,51/378,513
+corrupt-hivetrace,ru,pii,piix-560m,piix,base,72,1667,4.319136172765447,3.3,5.3,85.7,0.928,0.889,0.972,False,0,93/378,1245
 corrupt-hivetrace,ru,pii,nym-small,onnx,base,82,1667,4.919016196760648,3.9,6.0,62.9,0.901,0.952,0.855,False,0,40/378,569
 corrupt-hivetrace,ru,pii,mmbert32k,hf,base,83,1667,4.979004199160168,4.0,6.1,61.8,0.853,0.843,0.864,False,0,70/378,1383
 corrupt-hivetrace,ru,pii,opf-ru,opf,base,146,1667,8.758248350329934,7.4,10.3,63.5,0.829,0.844,0.815,False,0,172/378,3214
@@ -264,7 +274,9 @@ corrupt-hivetrace,ru,pii,davlan-mbert,hf,base,1293,1667,77.56448710257948,75.4,7
 corrupt-hivetrace,ru,pii,spacy-ru-lg,spacy,base,1315,1667,78.88422315536893,77.0,80.9,12.4,0.235,0.429,0.162,False,0,146/378,2767
 corrupt-hivetrace,ru,pii,natasha,natasha,base,1387,1667,83.20335932813437,81.4,85.1,9.1,0.185,0.562,0.111,False,0,33/378,715
 corrupt-hivetrace,ru,pii,spacy-alrosait,spacy,base,1460,1667,87.58248350329934,86.0,89.4,6.8,0.219,0.919,0.125,False,0,8/378,73
+corrupt-redmadrobot,ru,pii,piix-560m+r8,piix,r8,223,5531,4.0318206472608935,3.5,4.7,88.3,0.677,0.536,0.92,False,0,272/371,29826
 corrupt-redmadrobot,ru,pii,pii-roundtrip,package,base,297,5531,5.369734225275718,4.7,6.1,91.6,0.772,0.671,0.908,True,0,298/371,11594
+corrupt-redmadrobot,ru,pii,piix-560m,piix,base,397,5531,7.177725546917375,6.0,8.6,84.1,0.809,0.761,0.863,False,0,193/371,5357
 corrupt-redmadrobot,ru,pii,pplx+homoglyph,pplx,homoglyph,745,5531,13.469535346230337,11.8,15.2,78.7,0.79,0.788,0.792,False,0,165/371,3562
 corrupt-redmadrobot,ru,pii,pplx,pplx,base,748,5531,13.523775085879588,11.7,15.3,78.6,0.787,0.787,0.787,False,0,170/371,3538
 corrupt-redmadrobot,ru,pii,nym-base+homoglyph,hf,homoglyph,902,5531,16.30808172120774,14.7,18.0,72.0,0.773,0.794,0.754,False,0,161/371,4401
@@ -323,6 +335,8 @@ corrupt-redmadrobot,ru,pii,natasha,natasha,base,4322,5531,78.14138492135238,76.1
 corrupt-redmadrobot,ru,pii,rules-ru,rules,base,4870,5531,88.04917736394866,86.6,89.4,9.7,0.259,0.862,0.152,False,0,21/371,402
 corrupt-redmadrobot,ru,pii,spacy-alrosait,spacy,base,4912,5531,88.80853371903815,87.1,90.3,10.1,0.14,0.689,0.078,False,0,26/371,396
 corrupt-secrets-issues,en,secrets,pii-shield-onnx,onnx,base,0,288,0.0,0.0,0.0,84.7,0.101,0.053,0.985,False,0,248/250,313358
+corrupt-secrets-issues,en,secrets,piix-560m,piix,base,4,288,1.3888888888888888,0.3,2.9,75.3,0.395,0.249,0.947,False,0,168/250,29336
+corrupt-secrets-issues,en,secrets,piix-560m+r8,piix,r8,4,288,1.3888888888888888,0.3,2.9,75.7,0.386,0.242,0.947,False,0,190/250,32499
 corrupt-secrets-issues,en,secrets,opf-ru,opf,base,7,288,2.4305555555555554,0.7,4.6,70.8,0.34,0.208,0.919,False,0,230/250,50933
 corrupt-secrets-issues,en,secrets,apararti,opf,base,8,288,2.7777777777777777,0.7,5.4,72.9,0.335,0.204,0.933,False,0,205/250,46142
 corrupt-secrets-issues,en,secrets,nym-base+homoglyph,hf,homoglyph,11,288,3.8194444444444446,1.5,6.9,63.2,0.357,0.221,0.923,False,0,203/250,37216
@@ -380,6 +394,8 @@ creddata,en,secrets,opf-kz-ru,opf,base,16,776,2.0618556701030926,1.1,3.2,95.4,0.
 creddata,en,secrets,traciora,opf,base,19,776,2.448453608247423,1.4,3.7,91.4,0.916,0.869,0.969,False,0,165/727,6147
 creddata,en,secrets,apararti,opf,base,19,776,2.448453608247423,1.4,3.6,94.2,0.887,0.809,0.98,False,0,209/727,9971
 creddata,en,secrets,opf-ru,opf,base,23,776,2.963917525773196,1.7,4.6,92.7,0.906,0.85,0.971,False,0,283/727,7379
+creddata,en,secrets,piix-560m+r8,piix,r8,27,776,3.479381443298969,2.4,4.8,93.6,0.864,0.77,0.983,False,0,292/727,12012
+creddata,en,secrets,piix-560m,piix,base,28,776,3.6082474226804124,2.5,5.0,93.4,0.89,0.814,0.982,False,0,254/727,9334
 creddata,en,secrets,pii-shield-onnx,onnx,base,29,776,3.7371134020618557,2.5,5.1,92.1,0.585,0.416,0.986,False,0,420/727,60572
 creddata,en,secrets,pii-roundtrip,package,base,32,776,4.123711340206185,2.8,5.6,91.2,0.718,0.588,0.92,False,0,556/727,33403
 creddata,en,secrets,opf-ru-v2,opf,base,34,776,4.381443298969073,3.0,5.8,90.9,0.932,0.898,0.97,False,0,76/727,3853
@@ -429,8 +445,10 @@ creddata,en,secrets,davlan-mbert,hf,base,775,776,99.87113402061856,99.6,100.0,0.
 creddata,en,secrets,davlan-xlmr,hf,base,776,776,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,49/727,1243
 creddata,en,secrets,ner-ru-gherman,hf,base,776,776,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,6/727,86
 creddata,en,secrets,spacy-alrosait,spacy,base,776,776,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/727,0
+dialogpii-en,en,pii,piix-560m+r8,piix,r8,162,3087,5.247813411078718,4.1,6.4,90.1,0.649,0.5,0.924,False,0,1/1,391
 dialogpii-en,en,pii,pii-roundtrip,package,base,260,3087,8.422416585681892,7.0,9.8,83.6,0.637,0.5,0.878,False,0,1/1,215
 dialogpii-en,en,pii,gliner2-fastino,gliner2,base,313,3087,10.139293812763201,8.2,12.1,81.9,0.602,0.462,0.866,False,0,1/1,285
+dialogpii-en,en,pii,piix-560m,piix,base,330,3087,10.689990281827017,9.0,12.3,78.4,0.861,0.883,0.841,False,0,1/1,148
 dialogpii-en,en,pii,gliner-nvidia+sent300,gliner,sent300,410,3087,13.281503077421444,11.2,15.3,77.5,0.587,0.458,0.817,False,0,1/1,298
 dialogpii-en,en,pii,gliner2-large,gliner2,base,437,3087,14.156138645934565,11.7,16.6,78.0,0.571,0.441,0.809,False,0,1/1,264
 dialogpii-en,en,pii,nuner-zero,gliner,base,452,3087,14.642047295108519,13.0,16.3,80.2,0.535,0.393,0.837,False,0,1/1,327
@@ -486,6 +504,8 @@ dialogpii-en,en,pii,natasha,natasha,base,2778,3087,89.99028182701652,88.4,91.5,9
 dialogpii-en,en,pii,rules-ru,rules,base,2977,3087,96.43666990605766,95.5,97.5,0.3,0.096,0.996,0.05,False,0,0/1,0
 dialogpii-en,en,pii,fef2-secret-ru,hf,base,3032,3087,98.21833495302883,97.4,98.9,1.2,0.038,0.908,0.019,False,0,0/1,0
 dialogpii-en,en,pii,spacy-alrosait,spacy,base,3083,3087,99.87042436022028,99.6,100.0,0.1,0.002,0.081,0.001,False,0,0/1,0
+dialogpii-multi,multi,pii,piix-560m+r8,piix,r8,589,10345,5.69357177380377,5.0,6.4,90.1,0.614,0.468,0.891,False,0,0/0,0
+dialogpii-multi,multi,pii,piix-560m,piix,base,1493,10345,14.43209279845336,13.3,15.5,75.6,0.797,0.867,0.738,False,0,0/0,0
 dialogpii-multi,multi,pii,pii-shield-onnx,onnx,base,1837,10345,17.757370710488157,16.0,19.8,74.3,0.119,0.064,0.827,False,0,0/0,0
 dialogpii-multi,multi,pii,gliner2-fastino,gliner2,base,2286,10345,22.09763170613823,19.8,24.6,71.7,0.538,0.431,0.714,False,0,0/0,0
 dialogpii-multi,multi,pii,bardsai-eu,onnx,base,2373,10345,22.938617689705172,21.3,24.6,64.7,0.718,0.794,0.656,False,0,0/0,0
@@ -528,6 +548,7 @@ dialogpii-multi,multi,pii,natasha,natasha,base,9416,10345,91.0198163363944,90.1,
 dialogpii-multi,multi,pii,rules-ru,rules,base,10054,10345,97.18704688255195,96.7,97.7,2.1,0.1,0.98,0.053,False,0,0/0,0
 dialogpii-multi,multi,pii,fef2-secret-ru,hf,base,10243,10345,99.01401643305945,98.8,99.2,0.8,0.018,0.613,0.009,False,0,0/0,0
 dialogpii-multi,multi,pii,spacy-alrosait,spacy,base,10331,10345,99.86466892218463,99.8,99.9,0.1,0.002,0.188,0.001,False,0,0/0,0
+factrueval,ru,pii,piix-560m+r8,piix,r8,115,7966,1.4436354506653277,1.0,1.9,98.4,0.628,0.461,0.983,False,0,0/0,0
 factrueval,ru,pii,stanza-ru,stanza,base,261,7966,3.276424805423048,2.8,3.8,95.6,0.877,0.84,0.916,False,0,0/0,0
 factrueval,ru,pii,fef2-secret-ru,hf,base,272,7966,3.4145116746171227,2.8,4.1,95.3,0.928,0.93,0.927,False,0,0/0,0
 factrueval,ru,pii,davlan-xlmr,hf,base,317,7966,3.979412503138338,3.4,4.7,94.7,0.927,0.936,0.918,False,0,0/0,0
@@ -544,6 +565,7 @@ factrueval,ru,pii,nym-small,onnx,base,1090,7966,13.683153401958323,11.9,15.4,84.
 factrueval,ru,pii,gliner-pii-edge,gliner,base,1227,7966,15.4029625910118,14.1,16.7,81.5,0.733,0.712,0.756,False,0,0/0,0
 factrueval,ru,pii,gliner2-fastino,gliner2,base,1362,7966,17.097665076575446,15.5,18.6,81.9,0.758,0.699,0.828,False,0,0/0,0
 factrueval,ru,pii,gliner-nvidia+sent300,gliner,sent300,1435,7966,18.014059753954307,16.7,19.5,80.9,0.811,0.825,0.799,False,0,0/0,0
+factrueval,ru,pii,piix-560m,piix,base,1508,7966,18.930454431333168,16.9,20.8,79.6,0.814,0.828,0.8,False,0,0/0,0
 factrueval,ru,pii,ner-ru-yqelz,hf,base,1598,7966,20.060256088375596,18.4,21.7,78.8,0.773,0.744,0.804,False,0,0/0,0
 factrueval,ru,pii,gliner25-fastino-ru,gliner2,base,1735,7966,21.780065277429074,20.2,23.5,77.5,0.798,0.815,0.783,False,0,0/0,0
 factrueval,ru,pii,gliner-multi-v21,gliner,base,1891,7966,23.738388149635952,21.7,25.9,75.4,0.76,0.767,0.753,False,0,0/0,0
@@ -594,6 +616,8 @@ factrueval,ru,pii,openai-base,opf,base,6838,7966,85.83981923173488,83.6,88.2,14.
 factrueval,ru,pii,pplx,pplx,base,6964,7966,87.42154155159427,85.1,89.8,12.6,0.188,0.879,0.105,False,0,0/0,0
 factrueval,ru,pii,gravitee-small,hf,base,7642,7966,95.93271403464725,95.0,96.8,3.7,0.073,0.367,0.04,False,0,0/0,0
 factrueval,ru,pii,rules-ru,rules,base,7922,7966,99.4476525232237,99.2,99.7,0.6,0.014,0.586,0.007,False,0,0/0,0
+gretel-multi,multi,pii,piix-560m+r8,piix,r8,432,4484,9.634255129348796,7.9,11.7,88.0,0.598,0.439,0.94,False,0,18/18,4952
+gretel-multi,multi,pii,piix-560m,piix,base,532,4484,11.864406779661017,10.0,14.0,84.2,0.737,0.616,0.918,False,0,16/18,1157
 gretel-multi,multi,pii,gravitee-small,hf,base,728,4484,16.23550401427297,14.5,17.9,79.7,0.716,0.613,0.86,False,0,15/18,1011
 gretel-multi,multi,pii,gliner-nvidia,gliner,base,759,4484,16.92685102586976,15.0,18.9,50.9,0.707,0.655,0.767,False,0,17/18,933
 gretel-multi,multi,pii,gliner2-fastino,gliner2,base,777,4484,17.32827832292596,15.4,19.4,74.5,0.765,0.753,0.778,False,1,13/18,277
@@ -642,7 +666,9 @@ hivetrace,ru,pii,nym-small,onnx,base,15,1667,0.8998200359928015,0.5,1.4,75.9,0.9
 hivetrace,ru,pii,nym-base,hf,base,17,1667,1.0197960407918416,0.6,1.5,74.5,0.947,0.978,0.918,False,0,13/378,103
 hivetrace,ru,pii,nym-base+cpu-int8,hf,cpu-int8,22,1667,1.3197360527894422,0.8,1.8,74.7,0.948,0.982,0.917,False,0,16/378,119
 hivetrace,ru,pii,pplx,pplx,base,45,1667,2.699460107978404,2.0,3.5,95.1,0.915,0.86,0.979,False,0,33/378,321
+hivetrace,ru,pii,piix-560m+r8,piix,r8,52,1667,3.119376124775045,2.3,3.9,96.8,0.791,0.658,0.994,False,0,206/378,3746
 hivetrace,ru,pii,mmbert32k,hf,base,55,1667,3.2993401319736053,2.5,4.2,74.7,0.938,0.975,0.903,False,0,21/378,124
+hivetrace,ru,pii,piix-560m,piix,base,70,1667,4.199160167966407,3.3,5.2,95.6,0.954,0.92,0.991,False,0,47/378,619
 hivetrace,ru,pii,opf-ru,opf,base,83,1667,4.979004199160168,4.0,6.1,82.0,0.917,0.96,0.877,False,0,46/378,471
 hivetrace,ru,pii,apararti,opf,base,108,1667,6.47870425914817,5.3,7.7,89.7,0.922,0.896,0.951,False,0,29/378,507
 hivetrace,ru,pii,gliner-nvidia-ru,gliner,base,108,1667,6.47870425914817,5.3,7.7,90.6,0.917,0.946,0.889,False,0,34/378,248
@@ -719,6 +745,8 @@ hivetrace,ru,pii,gliner-nvidia-ru+cpu-int8,gliner,cpu-int8,1667,1667,100.0,100.0
 hivetrace,ru,pii,gliner-urchade+cpu-int8,gliner,cpu-int8,1667,1667,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/378,0
 hivetrace,ru,pii,gliner-urchade-ru+cpu-int8,gliner,cpu-int8,1667,1667,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/378,0
 jayguard,ru,pii,pii-roundtrip,package,base,92,1195,7.698744769874477,5.7,9.7,80.9,0.486,0.327,0.942,False,0,139/170,5077
+jayguard,ru,pii,piix-560m+r8,piix,r8,107,1195,8.95397489539749,6.8,11.1,87.6,0.637,0.485,0.931,False,0,93/170,1756
+jayguard,ru,pii,piix-560m,piix,base,116,1195,9.707112970711297,7.4,11.9,86.1,0.671,0.528,0.922,False,0,84/170,1295
 jayguard,ru,pii,gliner2-fastino,gliner2,base,126,1195,10.543933054393305,8.2,12.8,77.6,0.585,0.433,0.902,False,0,116/170,2852
 jayguard,ru,pii,gliner2-fastino-ru,gliner2,base,139,1195,11.631799163179917,9.2,14.0,76.9,0.666,0.53,0.893,False,0,92/170,1439
 jayguard,ru,pii,gliner25-fastino+sent300,gliner2,sent300,154,1195,12.887029288702928,10.5,15.2,75.0,0.56,0.409,0.887,False,0,117/170,2795
@@ -786,6 +814,8 @@ jayguard,ru,pii,gliner2-hivetrace-uni-ru,gliner2,base,899,1195,75.23012552301255
 jayguard,ru,pii,rules-ru,rules,base,1194,1195,99.9163179916318,99.7,100.0,0.1,0.0,0.001,0.0,False,0,16/170,957
 jayguard,ru,pii,betterleaks,leaks,base,1195,1195,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/170,0
 jayguard,ru,pii,gitleaks,leaks,base,1195,1195,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/170,0
+kiji-en,en,pii,piix-560m+r8,piix,r8,52,7623,0.6821461366915912,0.5,0.9,99.2,0.801,0.671,0.993,False,0,0/0,0
+kiji-en,en,pii,piix-560m,piix,base,96,7623,1.2593467138921683,1.0,1.5,98.5,0.859,0.76,0.988,False,0,0/0,0
 kiji-en,en,pii,pii-roundtrip,package,base,154,7623,2.0202020202020203,1.7,2.3,97.8,0.851,0.751,0.983,False,0,0/0,0
 kiji-en,en,pii,nym-small,onnx,base,172,7623,2.256329529056802,1.9,2.6,96.1,0.907,0.86,0.96,False,0,0/0,0
 kiji-en,en,pii,nym-base,hf,base,209,7623,2.7417027417027415,2.4,3.2,95.4,0.901,0.859,0.947,False,0,0/0,0
@@ -830,6 +860,8 @@ kiji-en,en,pii,natasha,natasha,base,6541,7623,85.80611307884035,84.9,86.7,14.0,0
 kiji-en,en,pii,rules-ru,rules,base,7003,7623,91.86671913944642,91.2,92.5,7.8,0.317,0.969,0.19,False,0,0/0,0
 kiji-en,en,pii,spacy-alrosait,spacy,base,7623,7623,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/0,0
 kiji-multi,multi,pii,pplx+cpu-int8,pplx,cpu-int8,76,7565,1.004626569729015,0.8,1.3,98.8,0.754,0.61,0.986,False,0,0/0,0
+kiji-multi,multi,pii,piix-560m+r8,piix,r8,93,7565,1.2293456708526107,1.0,1.5,98.5,0.765,0.624,0.988,False,0,0/0,0
+kiji-multi,multi,pii,piix-560m,piix,base,138,7565,1.8241903502974224,1.5,2.2,97.8,0.831,0.72,0.982,False,0,0/0,0
 kiji-multi,multi,pii,nym-base,hf,base,188,7565,2.48512888301388,2.2,2.9,95.9,0.904,0.856,0.958,False,0,0/0,0
 kiji-multi,multi,pii,nym-small,onnx,base,204,7565,2.696629213483146,2.3,3.1,95.6,0.907,0.861,0.958,False,0,0/0,0
 kiji-multi,multi,pii,nym-base+cpu-int8,hf,cpu-int8,258,7565,3.41044282881692,3.0,3.9,94.4,0.903,0.86,0.95,False,0,0/0,0
@@ -895,6 +927,8 @@ leak-museum,en,secrets,opf-ru,opf,base,15,101,14.851485148514852,6.5,24.0,77.2,0
 leak-museum,en,secrets,pplx+sent300,pplx,sent300,17,101,16.831683168316832,7.7,26.5,82.2,0.623,0.536,0.744,False,0,11/45,1131
 leak-museum,en,secrets,pplx,pplx,base,17,101,16.831683168316832,6.9,28.4,82.2,0.604,0.501,0.76,False,0,10/45,1552
 leak-museum,en,secrets,gliner2-fastino,gliner2,base,20,101,19.801980198019802,11.4,28.3,72.3,0.414,0.284,0.766,False,0,39/45,3589
+leak-museum,en,secrets,piix-560m,piix,base,24,101,23.762376237623762,13.6,34.4,76.2,0.697,0.596,0.84,False,0,8/45,1362
+leak-museum,en,secrets,piix-560m+r8,piix,r8,24,101,23.762376237623762,13.6,34.4,76.2,0.695,0.593,0.84,False,0,9/45,1365
 leak-museum,en,secrets,apararti,opf,base,25,101,24.752475247524753,14.3,35.4,74.3,0.683,0.582,0.825,False,0,11/45,1179
 leak-museum,en,secrets,gliner-pii-edge,gliner,base,25,101,24.752475247524753,13.3,36.0,59.4,0.446,0.327,0.699,False,0,43/45,2371
 leak-museum,en,secrets,opf-kz-ru,opf,base,26,101,25.742574257425744,15.6,36.5,70.3,0.646,0.55,0.783,False,0,10/45,1227
@@ -949,6 +983,8 @@ leaky-repo,en,secrets,pplx,pplx,base,7,95,7.368421052631579,2.2,15.5,85.3,0.713,
 leaky-repo,en,secrets,opf-ru,opf,base,8,95,8.421052631578947,3.5,15.3,80.0,0.868,0.786,0.969,False,0,14/16,997
 leaky-repo,en,secrets,openmed-multilingual,hf,base,9,95,9.473684210526315,4.2,18.6,58.9,0.739,0.645,0.867,False,0,15/16,2049
 leaky-repo,en,secrets,nym-small,onnx,base,11,95,11.578947368421053,4.4,20.4,60.0,0.746,0.636,0.902,False,0,14/16,2086
+leaky-repo,en,secrets,piix-560m,piix,base,12,95,12.631578947368421,4.7,24.7,85.3,0.918,0.86,0.983,False,0,3/16,445
+leaky-repo,en,secrets,piix-560m+r8,piix,r8,12,95,12.631578947368421,4.7,24.7,86.3,0.908,0.843,0.984,False,0,4/16,451
 leaky-repo,en,secrets,openmed-nemotron,hf,base,14,95,14.736842105263158,7.4,24.1,54.7,0.735,0.641,0.863,False,0,14/16,1935
 leaky-repo,en,secrets,apararti,opf,base,15,95,15.789473684210526,8.0,25.3,70.5,0.85,0.769,0.951,False,0,12/16,1200
 leaky-repo,en,secrets,opf-kz-ru,opf,base,16,95,16.842105263157894,9.1,26.8,75.8,0.841,0.753,0.952,False,0,12/16,1150
@@ -992,7 +1028,9 @@ leaky-repo,en,secrets,davlan-mbert,hf,base,95,95,100.0,100.0,100.0,0.0,0.0,0.0,0
 leaky-repo,en,secrets,davlan-xlmr,hf,base,95,95,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,2/16,127
 leaky-repo,en,secrets,ner-ru-gherman,hf,base,95,95,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,1/16,9
 leaky-repo,en,secrets,spacy-alrosait,spacy,base,95,95,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/16,0
+multiconer-ru,ru,pii,piix-560m+r8,piix,r8,10,1208,0.8278145695364238,0.4,1.4,98.8,0.442,0.284,0.992,False,0,418/420,17876
 multiconer-ru,ru,pii,ner-ru-yqelz,hf,base,42,1208,3.4768211920529803,2.4,4.6,93.5,0.637,0.475,0.966,False,0,397/420,8519
+multiconer-ru,ru,pii,piix-560m,piix,base,57,1208,4.718543046357616,3.5,6.0,91.8,0.647,0.491,0.949,False,0,387/420,8114
 multiconer-ru,ru,pii,gliner2-fastino,gliner2,base,95,1208,7.864238410596027,6.4,9.5,73.8,0.646,0.526,0.838,False,3,293/420,4127
 multiconer-ru,ru,pii,gliner2-fastino-ru,gliner2,base,97,1208,8.02980132450331,6.5,9.8,72.8,0.662,0.556,0.818,False,2,286/420,3792
 multiconer-ru,ru,pii,gliner2-hivetrace-omni,gliner2,base,120,1208,9.933774834437086,8.4,11.7,73.9,0.656,0.552,0.809,False,0,305/420,4323
@@ -1043,11 +1081,13 @@ multiconer-ru,ru,pii,opf-kz-ru,opf,base,1159,1208,95.94370860927152,94.7,97.1,2.
 multiconer-ru,ru,pii,natasha,natasha,base,1198,1208,99.17218543046357,98.6,99.7,0.7,0.013,0.911,0.006,False,0,1/420,4
 multiconer-ru,ru,pii,spacy-alrosait,spacy,base,1200,1208,99.33774834437087,98.9,99.8,0.2,0.01,0.474,0.005,False,0,5/420,22
 multiconer-ru,ru,pii,rules-ru,rules,base,1202,1208,99.50331125827815,99.1,99.8,0.2,0.005,1.0,0.003,False,0,0/420,0
+nemotron-pii,en,pii,piix-560m+r8,piix,r8,49,9391,0.521776168672133,0.3,0.8,99.0,0.802,0.673,0.993,False,0,3/5,252
 nemotron-pii,en,pii,bardsai-eu-v3,hf,base,60,9391,0.6389095942924077,0.4,0.9,99.0,0.863,0.764,0.992,True,0,5/5,188
 nemotron-pii,en,pii,pii-roundtrip,package,base,128,9391,1.3630071344904695,1.1,1.7,97.7,0.84,0.74,0.971,True,0,5/5,119
 nemotron-pii,en,pii,openmed-nemotron,hf,base,134,9391,1.4268980939197105,1.1,1.8,97.3,0.871,0.782,0.983,True,0,5/5,188
 nemotron-pii,en,pii,openmed-multilingual,hf,base,208,9391,2.2148865935470132,1.8,2.7,95.5,0.878,0.801,0.97,True,0,5/5,171
 nemotron-pii,en,pii,kalyan-ettin,hf,base,209,9391,2.2255350867852197,1.8,2.7,92.4,0.87,0.799,0.956,True,0,5/5,180
+nemotron-pii,en,pii,piix-560m,piix,base,291,9391,3.098711532318177,2.5,3.8,95.9,0.903,0.844,0.971,False,0,3/5,91
 nemotron-pii,en,pii,gliner-nvidia+ov100,gliner,ov100,357,9391,3.8015120860398253,3.4,4.3,93.9,0.838,0.865,0.812,True,0,2/5,23
 nemotron-pii,en,pii,gliner-nvidia,gliner,base,391,9391,4.163560856138856,3.7,4.6,93.7,0.836,0.874,0.801,True,0,2/5,23
 nemotron-pii,en,pii,gliner-nvidia+sent300,gliner,sent300,398,9391,4.238100308806304,3.8,4.7,94.0,0.83,0.856,0.804,True,0,2/5,53
@@ -1117,6 +1157,7 @@ nemotron-pii,en,pii,spacy-alrosait,spacy,base,9390,9391,99.98935150676179,100.0,
 nemotron-pii,en,pii,gliner-multi-v21+cpu-int8,gliner,cpu-int8,9391,9391,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/5,0
 nemotron-pii,en,pii,gliner-nvidia+cpu-int8,gliner,cpu-int8,9391,9391,100.0,100.0,100.0,0.0,0.0,0.0,0.0,True,0,0/5,0
 nemotron-pii,en,pii,gliner-urchade+cpu-int8,gliner,cpu-int8,9391,9391,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/5,0
+nerel,ru,pii,piix-560m+r8,piix,r8,803,24369,3.2951700931511345,3.0,3.7,95.4,0.704,0.557,0.956,False,0,0/0,0
 nerel,ru,pii,nym-base+ov100,hf,ov100,1959,24369,8.038901883540564,7.4,8.8,81.5,0.728,0.627,0.867,False,0,0/0,0
 nerel,ru,pii,nym-base,hf,base,2284,24369,9.372563502810948,8.6,10.2,79.0,0.73,0.639,0.851,False,0,0/0,0
 nerel,ru,pii,bardsai-eu,onnx,base,2393,24369,9.81985309204317,9.3,10.3,85.5,0.825,0.797,0.855,False,0,0/0,0
@@ -1132,6 +1173,7 @@ nerel,ru,pii,spacy-ru-lg,spacy,base,2858,24369,11.728015101153105,11.0,12.4,82.1
 nerel,ru,pii,natasha,natasha,base,3099,24369,12.716976486519759,12.0,13.5,81.4,0.88,0.965,0.808,False,0,0/0,0
 nerel,ru,pii,nym-base+sent300,hf,sent300,3109,24369,12.758012228651156,11.9,13.6,74.5,0.734,0.667,0.816,False,0,0/0,0
 nerel,ru,pii,gliner25-fastino+sent300,gliner2,sent300,3979,24369,16.328121794082644,15.7,17.0,79.8,0.82,0.84,0.802,False,0,0/0,0
+nerel,ru,pii,piix-560m,piix,base,4674,24369,19.1801058722147,18.3,20.1,76.9,0.815,0.854,0.779,False,0,0/0,0
 nerel,ru,pii,nuner-zero,gliner,base,5145,24369,21.112889326603472,20.3,21.8,73.6,0.826,0.902,0.762,False,0,0/0,0
 nerel,ru,pii,gliner-urchade,gliner,base,5152,24369,21.141614346095448,20.5,21.8,75.4,0.797,0.84,0.758,False,0,0/0,0
 nerel,ru,pii,gliner25-fastino,gliner2,base,5436,24369,22.307029422627107,21.6,23.0,74.1,0.817,0.895,0.752,False,0,0/0,0
@@ -1185,7 +1227,9 @@ nerel,ru,pii,gravitee-small,hf,base,23450,24369,96.22881529812467,95.8,96.6,2.8,
 nerel,ru,pii,rules-ru,rules,base,24333,24369,99.85227132832698,99.8,99.9,0.1,0.004,0.162,0.002,False,0,0/0,0
 nym-en,en,pii,nym-base,hf,base,0,3584,0.0,0.0,0.0,100.0,1.0,0.999,1.0,True,0,0/149,0
 nym-en,en,pii,nym-small,onnx,base,0,3584,0.0,0.0,0.0,99.9,0.999,0.999,1.0,True,0,0/149,0
+nym-en,en,pii,piix-560m+r8,piix,r8,30,3584,0.8370535714285714,0.5,1.2,99.1,0.78,0.641,0.996,False,0,140/149,6134
 nym-en,en,pii,pii-roundtrip,package,base,40,3584,1.1160714285714286,0.7,1.6,98.2,0.879,0.793,0.987,False,0,46/149,591
+nym-en,en,pii,piix-560m,piix,base,59,3584,1.6462053571428572,1.2,2.1,97.6,0.906,0.836,0.989,False,0,63/149,531
 nym-en,en,pii,bardsai-eu-v3,hf,base,60,3584,1.6741071428571428,1.2,2.2,97.3,0.959,0.938,0.981,False,0,26/149,171
 nym-en,en,pii,pplx,pplx,base,138,3584,3.8504464285714284,3.2,4.5,94.9,0.927,0.903,0.952,False,0,37/149,218
 nym-en,en,pii,openmed-multilingual,hf,base,147,3584,4.1015625,3.5,4.8,91.3,0.925,0.905,0.946,False,0,70/149,532
@@ -1228,6 +1272,8 @@ nym-en,en,pii,natasha,natasha,base,3215,3584,89.70424107142857,88.4,91.0,9.3,0.1
 nym-en,en,pii,spacy-alrosait,spacy,base,3584,3584,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/149,0
 nym-multi,multi,pii,nym-small,onnx,base,2,8169,0.02448280083241523,0.0,0.1,99.9,0.999,0.999,1.0,True,0,0/7,0
 nym-multi,multi,pii,nym-base,hf,base,2,8169,0.02448280083241523,0.0,0.1,100.0,0.999,0.999,1.0,True,0,0/7,0
+nym-multi,multi,pii,piix-560m+r8,piix,r8,140,8169,1.713796058269066,1.4,2.0,98.3,0.822,0.7,0.995,False,0,7/7,291
+nym-multi,multi,pii,piix-560m,piix,base,173,8169,2.117762272003917,1.8,2.5,97.6,0.912,0.845,0.991,False,0,2/7,19
 nym-multi,multi,pii,pplx,pplx,base,227,8169,2.7787978944791285,2.4,3.2,96.2,0.933,0.904,0.964,False,0,5/7,29
 nym-multi,multi,pii,bardsai-eu-v3,hf,base,326,8169,3.990696535683682,3.5,4.5,93.5,0.954,0.957,0.951,False,0,2/7,6
 nym-multi,multi,pii,mmbert32k,hf,base,571,8169,6.989839637654548,6.4,7.6,79.1,0.857,0.82,0.896,False,0,5/7,31
@@ -1273,6 +1319,8 @@ nym-ru,ru,pii,nym-small,onnx,base,0,9497,0.0,0.0,0.0,100.0,0.998,0.997,1.0,True,
 nym-ru,ru,pii,nym-base+cpu-int8,hf,cpu-int8,7,9497,0.0737074865747078,0.0,0.1,99.8,0.998,0.997,0.999,True,0,0/0,0
 nym-ru,ru,pii,pplx+cpu-int8,pplx,cpu-int8,47,9497,0.4948931241444667,0.4,0.6,95.6,0.853,0.757,0.977,False,0,0/0,0
 nym-ru,ru,pii,pii-roundtrip,package,base,160,9497,1.6847425502790354,1.4,2.0,97.1,0.927,0.873,0.988,False,0,0/0,0
+nym-ru,ru,pii,piix-560m+r8,piix,r8,223,9497,2.3481099294514056,2.0,2.7,97.6,0.792,0.659,0.993,False,0,0/0,0
+nym-ru,ru,pii,piix-560m,piix,base,241,9497,2.5376434663577974,2.2,2.9,97.4,0.9,0.823,0.992,False,0,0/0,0
 nym-ru,ru,pii,bardsai-eu-v3,hf,base,337,9497,3.5484889965252187,3.2,4.0,88.4,0.945,0.963,0.927,False,0,0/0,0
 nym-ru,ru,pii,pplx,pplx,base,374,9497,3.9380857112772456,3.6,4.3,94.0,0.911,0.899,0.925,False,0,0/0,0
 nym-ru,ru,pii,mmbert32k,hf,base,806,9497,8.48689059703064,7.9,9.1,63.4,0.884,0.95,0.826,False,0,0/0,0
@@ -1348,8 +1396,10 @@ privy,en,pii,nym-base,hf,base,69,1899,3.6334913112164298,2.8,4.6,83.4,0.47,0.312
 privy,en,pii,pplx,pplx,base,96,1899,5.055292259083728,4.0,6.2,91.8,0.419,0.27,0.93,False,0,402/530,18955
 privy,en,pii,nym-small,onnx,base,128,1899,6.740389678778304,5.6,8.0,79.1,0.46,0.307,0.923,False,0,401/530,15032
 privy,en,pii,pii-roundtrip,package,base,172,1899,9.057398630858346,7.6,10.5,88.8,0.449,0.293,0.954,False,0,464/530,19423
+privy,en,pii,piix-560m+r8,piix,r8,260,1899,13.691416535018432,11.9,15.4,85.4,0.194,0.11,0.811,False,0,507/530,46498
 privy,en,pii,openmed-multilingual,hf,base,321,1899,16.903633491311215,15.0,19.1,82.3,0.698,0.648,0.756,True,0,313/530,3962
 privy,en,pii,gliner-nvidia,gliner,base,330,1899,17.377567140600316,15.6,19.2,78.8,0.545,0.409,0.817,False,0,437/530,9914
+privy,en,pii,piix-560m,piix,base,348,1899,18.325434439178515,16.3,20.4,80.5,0.37,0.241,0.793,False,0,386/530,18425
 privy,en,pii,nuner-zero,gliner,base,380,1899,20.01053185887309,17.9,22.0,76.7,0.786,0.731,0.851,False,0,191/530,2926
 privy,en,pii,gliner2-fastino,gliner2,base,381,1899,20.063191153238545,18.2,21.9,77.5,0.63,0.535,0.766,False,0,272/530,5651
 privy,en,pii,mmbert32k,hf,base,425,1899,22.38020010531859,20.5,24.5,60.4,0.558,0.43,0.796,False,0,368/530,8206
@@ -1385,6 +1435,8 @@ privy,en,pii,natasha,natasha,base,1721,1899,90.62664560294893,89.3,91.9,8.8,0.09
 privy,en,pii,fef2-secret-ru,hf,base,1756,1899,92.46972090573986,91.2,93.7,6.4,0.155,0.515,0.091,False,0,65/530,1017
 privy,en,pii,spacy-ru-lg,spacy,base,1818,1899,95.73459715639811,94.7,96.7,3.2,0.052,0.08,0.038,False,0,135/530,4557
 privy,en,pii,spacy-alrosait,spacy,base,1899,1899,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/530,0
+redact-multi,multi,pii,piix-560m+r8,piix,r8,174,22864,0.7610216934919524,0.5,1.0,97.4,0.548,0.383,0.961,False,0,0/0,0
+redact-multi,multi,pii,piix-560m,piix,base,1489,22864,6.512421273617915,5.9,7.1,89.7,0.66,0.533,0.865,False,0,0/0,0
 redact-multi,multi,pii,bardsai-eu,onnx,base,1909,22864,8.349370188943317,7.6,9.1,80.0,0.755,0.709,0.808,False,0,0/0,0
 redact-multi,multi,pii,pplx,pplx,base,2427,22864,10.614940517844646,9.9,11.3,87.0,0.705,0.626,0.806,False,0,0/0,0
 redact-multi,multi,pii,mmbert32k,hf,base,2458,22864,10.750524842547236,10.0,11.6,62.4,0.595,0.503,0.73,False,0,0/0,0
@@ -1427,6 +1479,8 @@ redact-multi,multi,pii,rules-ru,rules,base,20223,22864,88.44909027291813,87.7,89
 redact-multi,multi,pii,spacy-ru-lg,spacy,base,20894,22864,91.38383484954514,90.7,92.1,6.8,0.096,0.195,0.064,False,0,0/0,0
 redact-multi,multi,pii,natasha,natasha,base,21652,22864,94.69909027291813,94.2,95.2,4.1,0.076,0.515,0.041,False,0,0/0,0
 redact-multi,multi,pii,spacy-alrosait,spacy,base,22842,22864,99.9037788663401,99.9,99.9,0.0,0.002,0.339,0.001,False,0,0/0,0
+redact-ru,ru,pii,piix-560m+r8,piix,r8,23,9230,0.24918743228602383,0.1,0.4,98.1,0.548,0.382,0.968,False,0,1/1,923
+redact-ru,ru,pii,piix-560m,piix,base,380,9230,4.117009750812568,3.2,5.6,93.0,0.643,0.497,0.911,False,0,1/1,596
 redact-ru,ru,pii,bardsai-eu,onnx,base,726,9230,7.865655471289274,6.7,9.5,77.8,0.753,0.699,0.817,False,0,1/1,277
 redact-ru,ru,pii,pii-roundtrip,package,base,753,9230,8.158179848320694,7.3,9.1,87.0,0.657,0.544,0.828,False,0,1/1,294
 redact-ru,ru,pii,pplx+ov100,pplx,ov100,846,9230,9.165763813651138,8.2,10.3,87.2,0.713,0.629,0.824,False,0,1/1,248
@@ -1493,7 +1547,9 @@ redact-ru,ru,pii,gliner-pii-base,gliner,base,5932,9230,64.26868905742145,62.3,66
 redact-ru,ru,pii,gliner-multi-v21-ru,gliner,base,6269,9230,67.91982665222102,66.0,69.7,24.0,0.391,0.554,0.302,False,0,1/1,73
 redact-ru,ru,pii,gliner2-hivetrace-uni-ru,gliner2,base,7407,9230,80.24918743228602,78.9,81.6,16.7,0.237,0.785,0.139,False,0,1/1,23
 redact-ru,ru,pii,rules-ru,rules,base,7501,9230,81.26760563380282,80.0,82.6,18.0,0.363,0.84,0.232,False,0,1/1,70
+redmadrobot,ru,pii,piix-560m+r8,piix,r8,155,5516,2.810007251631617,2.3,3.4,96.0,0.746,0.611,0.957,False,0,247/371,18417
 redmadrobot,ru,pii,pii-roundtrip,package,base,210,5516,3.8071065989847717,3.3,4.4,94.8,0.807,0.691,0.97,True,0,285/371,10819
+redmadrobot,ru,pii,piix-560m,piix,base,264,5516,4.786076867295141,3.6,6.5,93.5,0.84,0.777,0.914,False,0,169/371,4107
 redmadrobot,ru,pii,pplx+cpu-int8,pplx,cpu-int8,314,5516,5.6925308194343724,4.7,6.9,87.7,0.756,0.647,0.908,False,0,256/371,8910
 redmadrobot,ru,pii,nym-base,hf,base,600,5516,10.877447425670775,9.8,11.9,80.5,0.796,0.783,0.81,False,0,161/371,4587
 redmadrobot,ru,pii,pplx,pplx,base,775,5516,14.050036258158086,12.4,16.1,78.9,0.8,0.799,0.802,False,0,152/371,3475
@@ -1569,6 +1625,8 @@ redmadrobot,ru,pii,gliner-urchade+cpu-int8,gliner,cpu-int8,5516,5516,100.0,100.0
 redmadrobot,ru,pii,gliner-urchade-ru+cpu-int8,gliner,cpu-int8,5516,5516,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/371,0
 rubai-ru,ru,pii,pii-roundtrip,package,base,10,3458,0.2891844997108155,0.1,0.5,8.8,0.895,0.85,0.945,False,0,0/0,0
 rubai-ru,ru,pii,pplx,pplx,base,16,3458,0.4626951995373048,0.2,0.7,10.7,0.941,0.924,0.96,False,0,0/0,0
+rubai-ru,ru,pii,piix-560m+r8,piix,r8,45,3458,1.3013302486986698,0.9,1.7,97.1,0.951,0.912,0.993,False,0,0/0,0
+rubai-ru,ru,pii,piix-560m,piix,base,47,3458,1.3591671486408328,1.0,1.8,96.3,0.964,0.939,0.99,False,0,0/0,0
 rubai-ru,ru,pii,nym-base,hf,base,56,3458,1.6194331983805668,1.2,2.1,5.3,0.73,0.936,0.598,False,0,0/0,0
 rubai-ru,ru,pii,mmbert32k,hf,base,56,3458,1.6194331983805668,1.2,2.1,5.7,0.651,0.911,0.506,False,0,0/0,0
 rubai-ru,ru,pii,nym-small,onnx,base,60,3458,1.735106998264893,1.3,2.2,5.0,0.716,0.953,0.574,False,0,0/0,0
@@ -1624,6 +1682,8 @@ russian-pii-66k,ru,pii,pii-roundtrip,package,base,7,4805,0.14568158168574402,0.0
 russian-pii-66k,ru,pii,pplx,pplx,base,11,4805,0.22892819979188345,0.1,0.4,97.9,0.955,0.92,0.993,False,0,0/0,0
 russian-pii-66k,ru,pii,bardsai-eu-v3,hf,base,12,4805,0.2497398543184183,0.1,0.4,94.6,0.984,0.985,0.983,False,0,0/0,0
 russian-pii-66k,ru,pii,nym-small,onnx,base,14,4805,0.29136316337148804,0.1,0.5,99.4,0.991,0.985,0.997,False,0,0/0,0
+russian-pii-66k,ru,pii,piix-560m,piix,base,19,4805,0.39542143600416235,0.2,0.6,99.6,0.948,0.903,0.998,False,0,0/0,0
+russian-pii-66k,ru,pii,piix-560m+r8,piix,r8,19,4805,0.39542143600416235,0.2,0.6,99.6,0.939,0.887,0.998,False,0,0/0,0
 russian-pii-66k,ru,pii,mmbert32k,hf,base,127,4805,2.643080124869927,2.2,3.1,76.0,0.942,0.958,0.926,False,0,0/0,0
 russian-pii-66k,ru,pii,bardsai-eu,onnx,base,165,4805,3.433922996878252,2.9,4.0,81.6,0.93,0.946,0.915,False,0,0/0,0
 russian-pii-66k,ru,pii,gliner-nvidia-ru,gliner,base,168,4805,3.4963579604578565,2.9,4.0,91.9,0.961,0.967,0.955,False,0,0/0,0
@@ -1673,7 +1733,9 @@ russian-pii-66k,ru,pii,betterleaks,leaks,base,4805,4805,100.0,100.0,100.0,0.0,0.
 russian-pii-66k,ru,pii,gitleaks,leaks,base,4805,4805,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/0,0
 scanpatch,ru,pii,pii-roundtrip,package,base,152,8708,1.7455213596692696,1.4,2.1,94.6,0.897,0.841,0.96,False,0,69/171,953
 scanpatch,ru,pii,nym-base,hf,base,776,8708,8.91134588883785,8.0,9.8,70.7,0.856,0.885,0.828,False,0,35/171,380
+scanpatch,ru,pii,piix-560m+r8,piix,r8,786,8708,9.02618282039504,8.1,10.0,90.1,0.704,0.576,0.905,False,0,170/171,8405
 scanpatch,ru,pii,nym-small,onnx,base,904,8708,10.381258612769868,9.4,11.3,71.3,0.846,0.884,0.811,False,0,30/171,348
+scanpatch,ru,pii,piix-560m,piix,base,1015,8708,11.655948553054662,10.5,12.9,86.4,0.843,0.817,0.87,False,0,61/171,1091
 scanpatch,ru,pii,pplx,pplx,base,1084,8708,12.448323380799264,11.2,13.7,85.5,0.862,0.875,0.85,False,0,28/171,337
 scanpatch,ru,pii,mmbert32k,hf,base,1413,8708,16.226458429030778,15.2,17.3,50.4,0.758,0.903,0.653,False,0,41/171,351
 scanpatch,ru,pii,nuner-zero,gliner,base,1529,8708,17.558566835094165,16.3,19.0,76.2,0.803,0.812,0.794,False,0,125/171,2031
@@ -1727,6 +1789,8 @@ scanpatch,ru,pii,betterleaks,leaks,base,8708,8708,100.0,100.0,100.0,0.0,0.0,0.0,
 scanpatch,ru,pii,gitleaks,leaks,base,8708,8708,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/171,0
 secrets-issues,en,secrets,pplx+cpu-int8,pplx,cpu-int8,0,288,0.0,0.0,0.0,81.2,0.208,0.117,0.969,False,0,233/250,109560
 secrets-issues,en,secrets,pii-shield-onnx,onnx,base,1,288,0.3472222222222222,0.0,1.1,83.7,0.124,0.066,0.98,False,0,245/250,222713
+secrets-issues,en,secrets,piix-560m,piix,base,2,288,0.6944444444444444,0.0,1.8,77.4,0.394,0.248,0.952,False,0,173/250,28341
+secrets-issues,en,secrets,piix-560m+r8,piix,r8,2,288,0.6944444444444444,0.0,1.8,77.8,0.386,0.242,0.953,False,0,181/250,31140
 secrets-issues,en,secrets,nym-base+ov100,hf,ov100,2,288,0.6944444444444444,0.0,1.8,70.5,0.35,0.215,0.941,False,0,206/250,38709
 secrets-issues,en,secrets,nym-base+sent300,hf,sent300,3,288,1.0416666666666667,0.0,2.4,71.5,0.327,0.198,0.943,False,0,216/250,46867
 secrets-issues,en,secrets,nym-base,hf,base,4,288,1.3888888888888888,0.3,2.9,69.4,0.35,0.215,0.938,False,0,208/250,39137
@@ -1817,6 +1881,8 @@ secrets-rules,en,secrets,opf-kz-ru,opf,base,5,746,0.6702412868632708,0.1,1.3,98.
 secrets-rules,en,secrets,openai-base,opf,base,7,746,0.938337801608579,0.3,1.7,98.0,0.718,0.565,0.986,False,0,435/750,26308
 secrets-rules,en,secrets,nym-base,hf,base,8,746,1.0723860589812333,0.4,1.9,83.2,0.743,0.603,0.97,False,0,463/750,24424
 secrets-rules,en,secrets,opf-ru-v2,opf,base,9,746,1.2064343163538873,0.5,2.1,97.2,0.754,0.61,0.987,False,0,415/750,23171
+secrets-rules,en,secrets,piix-560m,piix,base,11,746,1.4745308310991958,0.7,2.4,97.3,0.678,0.516,0.988,False,0,535/750,32746
+secrets-rules,en,secrets,piix-560m+r8,piix,r8,11,746,1.4745308310991958,0.7,2.4,97.3,0.676,0.514,0.988,False,0,536/750,32913
 secrets-rules,en,secrets,pii-roundtrip,package,base,12,746,1.6085790884718498,0.8,2.6,92.6,0.687,0.545,0.929,False,0,659/750,28771
 secrets-rules,en,secrets,gliner-pii-edge,gliner,base,13,746,1.742627345844504,0.9,2.8,88.6,0.666,0.511,0.957,False,0,667/750,30751
 secrets-rules,en,secrets,gitleaks,leaks,base,18,746,2.4128686327077746,1.4,3.5,97.6,0.913,0.862,0.971,True,0,110/750,5977
@@ -1862,6 +1928,8 @@ secrets-rules,en,secrets,ner-ru-gherman,hf,base,745,746,99.86595174262735,99.6,1
 secrets-rules,en,secrets,davlan-xlmr,hf,base,746,746,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,6/750,49
 secrets-rules,en,secrets,natasha,natasha,base,746,746,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,43/750,1077
 secrets-rules,en,secrets,spacy-alrosait,spacy,base,746,746,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/750,0
+synth-env-configs,en,secrets,piix-560m,piix,base,0,392,0.0,0.0,0.0,100.0,0.488,0.323,1.0,False,0,156/200,19662
+synth-env-configs,en,secrets,piix-560m+r8,piix,r8,0,392,0.0,0.0,0.0,100.0,0.482,0.318,1.0,False,0,162/200,20179
 synth-env-configs,en,secrets,pii-roundtrip,package,base,0,392,0.0,0.0,0.0,80.9,0.432,0.285,0.887,False,0,200/200,24011
 synth-env-configs,en,secrets,pplx,pplx,base,0,392,0.0,0.0,0.0,98.2,0.418,0.265,0.996,False,0,193/200,25405
 synth-env-configs,en,secrets,pii-shield-onnx,onnx,base,0,392,0.0,0.0,0.0,99.2,0.214,0.12,0.999,False,0,200/200,66629
@@ -1905,6 +1973,8 @@ synth-env-configs,en,secrets,ner-ru-gherman,hf,base,391,392,99.74489795918367,99
 synth-env-configs,en,secrets,davlan-mbert,hf,base,392,392,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,7/200,65
 synth-env-configs,en,secrets,davlan-xlmr,hf,base,392,392,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/200,0
 synth-env-configs,en,secrets,spacy-alrosait,spacy,base,392,392,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/200,0
+synth-jira-comments,ru,pii,piix-560m,piix,base,1,2705,0.036968576709796676,0.0,0.1,99.9,0.742,0.59,1.0,False,0,0/0,0
+synth-jira-comments,ru,pii,piix-560m+r8,piix,r8,1,2705,0.036968576709796676,0.0,0.1,99.9,0.666,0.499,1.0,False,0,0/0,0
 synth-jira-comments,ru,pii,pplx,pplx,base,2,2705,0.07393715341959335,0.0,0.2,99.6,0.818,0.693,0.998,False,0,0/0,0
 synth-jira-comments,ru,pii,pii-shield-onnx,onnx,base,238,2705,8.798521256931608,7.6,9.9,85.6,0.667,0.52,0.931,False,0,0/0,0
 synth-jira-comments,ru,pii,gliner2-hivetrace-omni,gliner2,base,287,2705,10.609981515711645,9.7,11.6,88.7,0.898,0.951,0.85,False,0,0/0,0
@@ -1956,6 +2026,8 @@ synth-jira-comments,ru,pii,davlan-mbert,hf,base,2143,2705,79.22365988909426,78.6
 synth-jira-comments,ru,pii,spacy-alrosait,spacy,base,2322,2705,85.84103512014788,84.6,87.0,14.1,0.225,1.0,0.127,False,0,0/0,0
 synth-jira-comments,ru,pii,natasha,natasha,base,2348,2705,86.80221811460258,85.7,88.0,12.1,0.191,0.707,0.111,False,0,0/0,0
 synth-jira-comments,ru,pii,spacy-ru-lg,spacy,base,2434,2705,89.9815157116451,88.9,91.0,5.8,0.129,0.469,0.074,False,0,0/0,0
+synth-ru-tickets,ru,pii,piix-560m,piix,base,0,32099,0.0,0.0,0.0,100.0,0.887,0.796,1.0,False,0,0/0,0
+synth-ru-tickets,ru,pii,piix-560m+r8,piix,r8,0,32099,0.0,0.0,0.0,100.0,0.818,0.692,1.0,False,0,0/0,0
 synth-ru-tickets,ru,pii,pplx+cpu-int8,pplx,cpu-int8,30,32099,0.09346085547836382,0.1,0.1,97.2,0.767,0.626,0.991,False,0,0/0,0
 synth-ru-tickets,ru,pii,pplx+sent300,pplx,sent300,758,32099,2.3614442817533257,2.1,2.6,95.1,0.837,0.738,0.967,False,0,0/0,0
 synth-ru-tickets,ru,pii,pplx,pplx,base,849,32099,2.644942210037696,2.4,2.9,95.6,0.833,0.732,0.967,False,0,0/0,0
@@ -2047,6 +2119,8 @@ synth-secrets-en,en,secrets,pii-shield-onnx,onnx,base,2,581,0.3442340791738382,0
 synth-secrets-en,en,secrets,openmed-multilingual,hf,base,5,581,0.8605851979345955,0.2,1.7,82.4,0.335,0.205,0.917,False,0,300/300,50927
 synth-secrets-en,en,secrets,opf-ru,opf,base,10,581,1.721170395869191,0.7,3.1,77.5,0.404,0.264,0.859,False,0,273/300,35382
 synth-secrets-en,en,secrets,opf-kz-ru,opf,base,10,581,1.721170395869191,0.6,3.1,91.4,0.319,0.191,0.974,False,0,274/300,57799
+synth-secrets-en,en,secrets,piix-560m,piix,base,16,581,2.7538726333907055,1.4,4.2,95.5,0.49,0.326,0.985,False,0,222/300,30587
+synth-secrets-en,en,secrets,piix-560m+r8,piix,r8,16,581,2.7538726333907055,1.4,4.2,95.5,0.489,0.325,0.985,False,0,222/300,30757
 synth-secrets-en,en,secrets,apararti,opf,base,17,581,2.9259896729776247,1.6,4.6,88.0,0.304,0.181,0.958,False,0,274/300,61360
 synth-secrets-en,en,secrets,opf-ru-v2,opf,base,23,581,3.9586919104991396,2.3,5.6,78.7,0.378,0.241,0.881,False,0,274/300,39111
 synth-secrets-en,en,secrets,traciora,opf,base,32,581,5.507745266781411,3.4,7.8,70.6,0.396,0.254,0.896,False,0,265/300,37195
@@ -2091,6 +2165,8 @@ synth-secrets-ru,ru,secrets,pii-shield-onnx,onnx,base,2,581,0.3442340791738382,0
 synth-secrets-ru,ru,secrets,opf-kz-ru,opf,base,4,581,0.6884681583476764,0.2,1.4,94.1,0.314,0.187,0.981,False,0,278/300,59343
 synth-secrets-ru,ru,secrets,apararti,opf,base,4,581,0.6884681583476764,0.0,1.7,91.7,0.3,0.178,0.974,False,0,282/300,63103
 synth-secrets-ru,ru,secrets,openai-base,opf,base,12,581,2.0654044750430294,0.9,3.6,91.7,0.304,0.18,0.972,False,0,252/300,62394
+synth-secrets-ru,ru,secrets,piix-560m,piix,base,13,581,2.2375215146299485,1.1,3.5,96.2,0.49,0.326,0.986,False,0,222/300,30592
+synth-secrets-ru,ru,secrets,piix-560m+r8,piix,r8,13,581,2.2375215146299485,1.1,3.5,96.2,0.489,0.325,0.986,False,0,225/300,30688
 synth-secrets-ru,ru,secrets,opf-ru-v2,opf,base,15,581,2.5817555938037864,1.4,3.9,80.9,0.381,0.241,0.91,False,0,277/300,40118
 synth-secrets-ru,ru,secrets,traciora,opf,base,17,581,2.9259896729776247,1.6,4.3,77.3,0.392,0.248,0.933,False,0,268/300,39261
 synth-secrets-ru,ru,secrets,openmed-multilingual,hf,base,20,581,3.442340791738382,2.1,5.1,72.1,0.334,0.207,0.871,False,0,286/300,47615
@@ -2136,6 +2212,8 @@ synth-secrets-ru,ru,secrets,davlan-mbert,hf,base,581,581,100.0,100.0,100.0,0.0,0
 synth-secrets-ru,ru,secrets,davlan-xlmr,hf,base,581,581,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/300,0
 synth-secrets-ru,ru,secrets,ner-ru-gherman,hf,base,581,581,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/300,0
 synth-secrets-ru,ru,secrets,spacy-alrosait,spacy,base,581,581,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/300,0
+synth-wiki-tables,ru,pii,piix-560m,piix,base,0,13094,0.0,0.0,0.0,100.0,0.993,0.986,1.0,False,0,0/0,0
+synth-wiki-tables,ru,pii,piix-560m+r8,piix,r8,0,13094,0.0,0.0,0.0,100.0,0.965,0.932,1.0,False,0,0/0,0
 synth-wiki-tables,ru,pii,pii-roundtrip,package,base,229,13094,1.7488926225752253,1.5,2.0,92.2,0.974,0.98,0.969,False,0,0/0,0
 synth-wiki-tables,ru,pii,nym-small,onnx,base,489,13094,3.7345349014815947,3.4,4.1,74.5,0.932,0.976,0.892,False,0,0/0,0
 synth-wiki-tables,ru,pii,pplx,pplx,base,734,13094,5.605620895066442,4.8,6.5,88.9,0.944,0.993,0.9,False,0,0/0,0
@@ -2188,6 +2266,7 @@ synth-wiki-tables,ru,pii,natasha,natasha,base,11506,13094,87.87230792729494,87.3
 synth-wiki-tables,ru,pii,spacy-ru-lg,spacy,base,12011,13094,91.72903619978617,91.3,92.2,3.4,0.138,0.723,0.077,False,0,0/0,0
 synth-wiki-tables,ru,pii,gliner2-hivetrace-uni-ru,gliner2,base,12306,13094,93.98197647777609,93.4,94.5,5.7,0.081,0.823,0.043,False,0,0/0,0
 tab-echr,en,pii,gliner2-fastino,gliner2,base,60,3830,1.566579634464752,0.8,2.7,81.3,0.635,0.479,0.942,False,0,0/0,0
+tab-echr,en,pii,piix-560m+r8,piix,r8,72,3830,1.8798955613577024,0.5,4.2,91.1,0.631,0.467,0.975,False,0,0/0,0
 tab-echr,en,pii,gliner25-fastino+sent300,gliner2,sent300,118,3830,3.0809399477806787,2.2,4.3,85.1,0.671,0.529,0.918,False,0,0/0,0
 tab-echr,en,pii,nuner-zero,gliner,base,148,3830,3.864229765013055,2.4,6.0,84.6,0.729,0.597,0.937,False,0,0/0,0
 tab-echr,en,pii,gliner25-fastino,gliner2,base,153,3830,3.9947780678851177,3.0,5.3,86.8,0.695,0.557,0.925,False,0,0/0,0
@@ -2205,6 +2284,7 @@ tab-echr,en,pii,stanza-ru,stanza,base,613,3830,16.005221932114882,12.6,20.0,77.3
 tab-echr,en,pii,gliner-nvidia+sent300,gliner,sent300,637,3830,16.631853785900784,13.6,20.2,65.6,0.786,0.764,0.81,False,0,0/0,0
 tab-echr,en,pii,gliner-pii-base,gliner,base,640,3830,16.710182767624023,14.0,19.9,77.7,0.744,0.67,0.837,False,0,0/0,0
 tab-echr,en,pii,gliner-stream-pii,gliner,base,742,3830,19.373368146214098,16.8,22.3,68.1,0.721,0.675,0.774,False,0,0/0,0
+tab-echr,en,pii,piix-560m,piix,base,744,3830,19.425587467362924,16.4,22.8,52.3,0.748,0.712,0.788,False,0,0/0,0
 tab-echr,en,pii,gliner-urchade,gliner,base,778,3830,20.31331592689295,17.0,24.4,76.9,0.679,0.571,0.836,False,0,0/0,0
 tab-echr,en,pii,davlan-xlmr+cpu-int8,hf,cpu-int8,818,3830,21.357702349869452,18.0,25.4,36.2,0.757,0.865,0.673,False,0,0/0,0
 tab-echr,en,pii,nym-small,onnx,base,876,3830,22.87206266318538,19.6,26.0,44.3,0.534,0.448,0.663,False,0,0/0,0
@@ -2261,7 +2341,9 @@ tab-echr,en,pii,gliner-multi-v21+cpu-int8,gliner,cpu-int8,3830,3830,100.0,100.0,
 tab-echr,en,pii,gliner-nvidia+cpu-int8,gliner,cpu-int8,3830,3830,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/0,0
 tab-echr,en,pii,gliner-urchade+cpu-int8,gliner,cpu-int8,3830,3830,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/0,0
 tab-echr,en,pii,rules-ru,rules,base,3830,3830,100.0,100.0,100.0,0.0,0.0,0.0,0.0,False,0,0/0,0
+tonicai,en,pii,piix-560m+r8,piix,r8,82,2417,3.392635498551924,2.5,4.3,96.2,0.926,0.883,0.974,True,0,72/440,478
 tonicai,en,pii,pii-roundtrip,package,base,96,2417,3.9718659495242035,3.1,4.8,92.5,0.76,0.627,0.965,False,0,253/440,2723
+tonicai,en,pii,piix-560m,piix,base,105,2417,4.344228382292098,3.4,5.3,95.0,0.945,0.93,0.961,True,0,31/440,184
 tonicai,en,pii,gliner2-fastino,gliner2,base,108,2417,4.468349193214729,3.5,5.4,92.2,0.885,0.822,0.958,False,4,154/440,1172
 tonicai,en,pii,gliner2-large,gliner2,base,136,2417,5.626810095159288,4.7,6.7,91.6,0.844,0.762,0.946,False,2,275/440,2372
 tonicai,en,pii,gliner-nvidia,gliner,base,171,2417,7.074886222589988,5.9,8.3,88.7,0.915,0.911,0.92,False,0,92/440,608
