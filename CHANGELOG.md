@@ -1,5 +1,34 @@
 # Changelog
 
+## 1.0.6 - 2026-12-29
+
+One hosted detector joins the frozen experiment. The corpora, protocol and every
+earlier prediction are unchanged. `experiment_date` stays 2026-09-09, and
+`result_revision` stays 2026-12-29 because 1.0.5 was released on the same day. All
+2,387 earlier quality rows were rebuilt and are identical.
+
+- New detector `opami-protect` (Opami Protect, `protect-v1`), contributed in pull
+  request 4 and measured through its public API on 40 datasets. All 39 results
+  submitted by the author were reproduced exactly; `secrets-rules` was measured only
+  by the maintainer.
+- `leak-museum` is not covered: one row is longer than the API accepts. `tab-echr` is
+  marked as training overlap, as declared by the author, so 39 datasets count in
+  pooled results. The main leaderboard table lists the detector when partial coverage
+  is included. The cards by data type always include it, and it leads the cards for
+  logins and dates.
+- This is a hosted service without downloadable weights. The text of every row is sent
+  to the provider, and a later change on the provider's side cannot be ruled out, so
+  the numbers describe the service as measured on 2026-12-29.
+- It leaves few annotations untouched but masks about 25% of the characters in rows
+  without annotations, more than the other leading detectors.
+- Its throughput includes the network and is reported in a separate section of
+  `results/speed.md`. It is not compared with local CPU or GPU runs.
+- The snapshot grows from 2,387 to 2,427 quality rows and from 2,750 to 2,790 run
+  records. The catalog grows from 65 to 66 execution records.
+- In `results/secrets.md` the "all models" row now covers 56 models. It is no longer
+  scored on `tab-echr`, because `opami-protect` is marked as overlapping with that
+  source.
+
 ## 1.0.5 - 2026-12-29
 
 One community detector joins the frozen experiment. The corpora, protocol and

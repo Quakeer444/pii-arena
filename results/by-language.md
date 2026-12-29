@@ -12,6 +12,7 @@ A `-ru` suffix changes zero-shot labels to Russian using the same weights. Such 
 
 | Model | Eligible sets | Missed / eligible gold | Missed % |
 |---|---:|---:|---:|
+| opami-protect | 18/18 | 1,935 / 135,838 | 1.42% |
 | piix-560m | 18/18 | 8,865 / 135,838 | 6.53% |
 | gliner2-fastino | 18/18 | 17,533 / 135,838 | 12.91% |
 | gliner2-fastino-ru | 18/18 | 18,016 / 135,838 | 13.26% |
@@ -88,6 +89,7 @@ Datasets: [alexen2](datasets/alexen2.md), [alrosait](datasets/alrosait.md), [cor
 
 | Model | Eligible sets | Missed / eligible gold | Missed % |
 |---|---:|---:|---:|
+| opami-protect | 1/1 | 0 / 581 | 0.00% |
 | pplx | 1/1 | 0 / 581 | 0.00% |
 | opf-ru | 1/1 | 1 / 581 | 0.17% |
 | pii-shield-onnx | 1/1 | 2 / 581 | 0.34% |
@@ -184,6 +186,7 @@ Datasets: [synth-secrets-ru](datasets/synth-secrets-ru.md).
 | rules-ru | 8/8 | 30,078 / 34,073 | 88.28% |
 | natasha | 8/8 | 30,412 / 34,073 | 89.26% |
 | spacy-alrosait | 8/8 | 34,066 / 34,073 | 99.98% |
+| opami-protect | 7/8 | 264 / 30,243 | 0.87% |
 | pii-roundtrip | 7/8 | 1,509 / 24,682 | 6.11% |
 | piix-560m | 7/8 | 2,019 / 31,656 | 6.38% |
 | gliner2-hivetrace-omni | 7/8 | 2,778 / 24,682 | 11.26% |
@@ -252,6 +255,7 @@ Datasets: [ameau01](datasets/ameau01.md), [dialogpii-en](datasets/dialogpii-en.m
 | ner-ru-gherman | 9/9 | 3,542 / 3,547 | 99.86% |
 | davlan-xlmr | 9/9 | 3,546 / 3,547 | 99.97% |
 | spacy-alrosait | 9/9 | 3,547 / 3,547 | 100.00% |
+| opami-protect | 8/9 | 3 / 3,446 | 0.09% |
 | credsweeper-noml *(historical pre-fix)* | 3/9 | 220 / 1,129 | 19.49% |
 | deepsecrets *(historical pre-fix)* | 3/9 | 658 / 1,129 | 58.28% |
 | detect-secrets *(verified unchanged)* | 3/9 | 680 / 1,129 | 60.23% |
@@ -275,6 +279,7 @@ Datasets: [arthur-passwords](datasets/arthur-passwords.md), [corrupt-secrets-iss
 
 | Model | Eligible sets | Missed / eligible gold | Missed % |
 |---|---:|---:|---:|
+| opami-protect | 5/5 | 1,302 / 53,427 | 2.44% |
 | piix-560m | 5/5 | 3,825 / 53,427 | 7.16% |
 | bardsai-eu | 5/5 | 6,751 / 53,427 | 12.64% |
 | pplx | 5/5 | 6,807 / 53,427 | 12.74% |

@@ -1,6 +1,6 @@
 # Every detector configuration
 
-Pooled outcomes for 107 measured configurations at threshold 0.5. Every number below comes from the saved predictions of the frozen experiment. Runs on a known training source are excluded from these pools, so the eligible dataset count is part of the result and configurations with different counts are not directly comparable.
+Pooled outcomes for 108 measured configurations at threshold 0.5. Every number below comes from the saved predictions of the frozen experiment. Runs on a known training source are excluded from these pools, so the eligible dataset count is part of the result and configurations with different counts are not directly comparable.
 
 `Untouched` means no predicted character reaches the normalized annotation. `Fully hidden` means every character of the annotation is masked after word-boundary expansion. `Masked outside annotations` is the share of characters masked in rows that carry no annotation; those rows are not verified clean content. Speed columns come from the two reference machine groups below and are blank when a configuration was never run there.
 
@@ -54,6 +54,7 @@ A `-ru` suffix switches zero-shot labels to Russian with the same weights, so th
 | openmed-nemotron | hf | 40/41 | 64,103 / 218,075 | 29.39% | 48.55% | 12.23% | 0.574 | 3.04 | 0.87 |
 | opf-ru | opf | 40/41 | 74,621 / 222,661 | 33.51% | 49.51% | 9.41% | 0.595 | 3.52 | 1.12 |
 | kalyan-ettin | hf | 40/41 | 74,974 / 218,075 | 34.38% | 43.35% | 7.57% | 0.579 | 1.14 | - |
+| opami-protect | api | 39/41 | 3,504 / 223,535 | 1.57% | 91.72% | 25.12% | 0.644 | - | - |
 | gliner2-hivetrace-omni | gliner2 | 39/41 | 41,214 / 213,591 | 19.30% | 74.82% | 3.12% | 0.760 | 14.79 | 0.29 |
 | gliner2-hivetrace-uni | gliner2 | 39/41 | 95,890 / 213,591 | 44.89% | 49.89% | 1.27% | 0.571 | 2.92 | - |
 | spacy-alrosait | spacy | 39/41 | 180,353 / 216,896 | 83.15% | 14.35% | 0.12% | 0.238 | 0.19 | - |

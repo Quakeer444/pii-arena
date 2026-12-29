@@ -550,6 +550,14 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:nym-small | eligible | Organizations | 1145/1172 | 97.70% | 99.91% | 99.23% |
 | model:nym-small | eligible | Network identifiers | 1079/16675 | 6.47% | 18.84% | 3.72% |
 | model:nym-small | eligible | Customer & employee IDs | 512/796 | 64.32% | 98.49% | 63.44% |
+| model:opami-protect | eligible | Passwords, keys & tokens | 364/364 | 100.00% | 100.00% | 100.00% |
+| model:opami-protect | eligible | Logins & usernames | 7541/7565 | 99.68% | 100.00% | 99.56% |
+| model:opami-protect | eligible | People's names | 1960/1992 | 98.39% | 100.00% | 98.19% |
+| model:opami-protect | eligible | Phone numbers & email | 3149/3149 | 100.00% | 100.00% | 100.00% |
+| model:opami-protect | eligible | Addresses & locations | 0/386 | 0.00% | 100.00% | 0.00% |
+| model:opami-protect | eligible | Organizations | 1087/1172 | 92.75% | 100.00% | 92.75% |
+| model:opami-protect | eligible | Network identifiers | 16675/16675 | 100.00% | 100.00% | 99.97% |
+| model:opami-protect | eligible | Customer & employee IDs | 512/796 | 64.32% | 100.00% | 64.32% |
 | model:openai-base | eligible | Passwords, keys & tokens | 364/364 | 100.00% | 100.00% | 100.00% |
 | model:openai-base | eligible | Logins & usernames | 4873/7565 | 64.42% | 70.48% | 52.04% |
 | model:openai-base | eligible | People's names | 1855/1992 | 93.12% | 96.89% | 91.21% |

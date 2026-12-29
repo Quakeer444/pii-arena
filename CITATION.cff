@@ -4,7 +4,7 @@ type: software
 title: "PII Arena: PII and Secret Detector Benchmark"
 authors:
   - name: Quakeer444
-version: 1.0.5
+version: 1.0.6
 date-released: 2026-12-29
 license: MIT
 abstract: "A frozen comparison of PII and secret detectors across 41 datasets, including coverage, masking quality and CPU/GPU throughput."

@@ -22,11 +22,11 @@ Find the right detector for **PII**, **secrets**, **English**, **Russian** or **
 | Datasets | **41** |
 | Input rows | **41,643** |
 | Normalized gold annotations | **227,466** |
-| Saved prediction runs | **2,750** |
+| Saved prediction runs | **2,790** |
 | Frozen experiment | **2026-09-09** |
 
 <!-- BEGIN SNAPSHOT -->
-The frozen experiment contains **41 datasets**, **41,643 rows**, **227,466 normalized gold spans** and **2,750 saved prediction runs**. The catalog has 65 execution records, including label variants, mirrors, scanners and rules.
+The frozen experiment contains **41 datasets**, **41,643 rows**, **227,466 normalized gold spans** and **2,790 saved prediction runs**. The catalog has 66 execution records, including label variants, mirrors, scanners and rules.
 <!-- END SNAPSHOT -->
 
 **Scope:** This is a descriptive comparison under one declared masking protocol, not a production-safety certification.

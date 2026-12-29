@@ -107,9 +107,9 @@ def check_snapshot():
     assert Counter((d['lang'], d['kind']) for d in ds.values()) == {('ru','pii'):18,('ru','secrets'):1,('en','pii'):8,('en','secrets'):9,('multi','pii'):5}
     assert s['datasets'] == load('datasets/catalog.json')
     cfg = tomllib.loads((ROOT / 'benchmark/models.toml').read_text())['models']
-    assert len(cfg) == 65 and all(c.get('revision') for c in cfg.values())
+    assert len(cfg) == 66 and all(c.get('revision') for c in cfg.values())
     measurements = s['measurements']
-    assert len(measurements) == 2387
+    assert len(measurements) == 2427
     assert len({(r['dataset'], r['model']) for r in measurements}) == len(measurements)
     for r in measurements:
         assert r['dataset'] in ds and r['model'].split('+')[0] in cfg
@@ -169,7 +169,7 @@ def check_snapshot():
     assert len(excluded) == 9 and len(included) == 32 and not excluded & included
     assert excluded | included == set(ds)
     inventory = load('results/run-inventory.json')
-    assert len(inventory)==len({(r['dataset'],r['file']) for r in inventory})==2750
+    assert len(inventory)==len({(r['dataset'],r['file']) for r in inventory})==2790
     assert all(r['dataset'] in ds and not {'host','hostname','text','spans','token','api_key'} & r.keys() for r in inventory)
     check_provenance(s, inventory)
     assert len(s['costs'])==5 and sum(r['mixed_device_estimate'] for r in s['costs'])==1
@@ -206,7 +206,7 @@ def check_breakdowns(snapshot, datasets):
     expected = {(f"model:{r['model']}", r['dataset']): r for r in snapshot['measurements']}
     expected.update({(f"composition:{r['composition']}", r['dataset']): r for r in snapshot['composition_counts']})
     rows = {(r['system'], r['dataset']): r for r in b['results']}
-    assert len(rows) == len(b['results']) == 2673 and rows.keys() == expected.keys()
+    assert len(rows) == len(b['results']) == 2713 and rows.keys() == expected.keys()
     csv_labels, csv_categories, csv_datasets = {}, {}, {}
     for key, r in rows.items():
         assert r['system'] in systems
@@ -454,7 +454,8 @@ def main():
     check_reports()
     for command in ([sys.executable,'benchmark/selftest.py'],[sys.executable,'benchmark/rules_ru.py','--selftest'],[sys.executable,'tests/test_publication.py'],[sys.executable,'tests/test_stratify.py'],[sys.executable,'tests/test_stratify_frozen.py'],[sys.executable,'tests/test_usage_example.py'],[sys.executable,'tests/test_evaluate_strict.py'],[sys.executable,'tests/test_export_swap.py'],[sys.executable,'tests/test_scanner_offsets.py'],[sys.executable,'tests/test_scan_gate.py'],[sys.executable,'tests/test_scoring_contract.py']):
         subprocess.run(command,cwd=ROOT,check=True)
-    subprocess.run([sys.executable, 'tests/test_piix.py'], cwd=ROOT, check=True)
+    for test in ('tests/test_piix.py', 'tests/test_run_opami.py'):
+        subprocess.run([sys.executable, test], cwd=ROOT, check=True)
     print('Publication verification passed.')
 
 

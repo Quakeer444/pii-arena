@@ -616,3 +616,13 @@ venv = "main"
 cpu = false
 train = "Author statement in pull request 3 (2026-12-22): mostly synthetic data and multilingual NER corpora, which are not named, plus annotated enterprise text; 290 records overlap with Tonic PrivacyBench. PII Arena results were used during development to select configurations and find coverage gaps; synthetic examples came from the authors' own templates. The training data is not released."
 contaminated = ["tonicai"]
+
+[models.opami-protect]
+repo = "api-protect.opami.ai"
+revision = "protect-v1"
+family = "api"
+note = "hosted API (opami.ai), no downloadable weights; text is sent to the provider; measured 2026-12-29"
+venv = "main"
+cpu = false
+train = "Author statement in pull request 4: trained mostly on the provider's own text datasets in 52 languages, plus the training splits of the Text Anonymization Benchmark (also machine-translated) and AI4Privacy OpenPII-1.5M. According to the author, no other PII Arena dataset was used for training."
+contaminated = ["tab-echr"]

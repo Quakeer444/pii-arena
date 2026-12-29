@@ -1,6 +1,6 @@
 # Detector catalog
 
-65 execution records: 52 model configurations (42 distinct weights, eight Russian-label variants, two mirrors), ten secret-scanner configurations, one rules layer, one multi-model package and Presidio. A catalog entry does not imply a completed run. The `cpu` catalog flag controls the planned CPU sweep, not a universal capability claim.
+66 execution records: 52 model configurations (42 distinct weights, eight Russian-label variants, two mirrors), ten secret-scanner configurations, one rules layer, one multi-model package, one hosted API and Presidio. A catalog entry does not imply a completed run. The `cpu` catalog flag controls the planned CPU sweep, not a universal capability claim.
 
 | Record | Family | Upstream | Pinned revision/version | Flags |
 |---|---|---|---|---|
@@ -69,6 +69,7 @@
 | deepsecrets | leaks | [github.com/ntoskernel/deepsecrets](https://github.com/ntoskernel/deepsecrets) | `2.0.1` | - |
 | pii-roundtrip | package | [github.com/beskvladimir-create/pii-roundtrip](https://github.com/beskvladimir-create/pii-roundtrip) | `bc8b53b2d82c34fca0035b48a290a5f727a9b43c` | package of three models and rules; source overlap: hivetrace, redmadrobot, nemotron-pii, gretel-multi |
 | piix-560m | piix | [Tracer-ML/PIIX-560m](https://huggingface.co/Tracer-ML/PIIX-560m) | `26d15846b62cb2bd1822871946c884f73879ca47` | token classifier with a rule layer; Arena results used during development; source overlap: tonicai |
+| opami-protect | api | api-protect.opami.ai | `protect-v1` | hosted API (opami.ai), no downloadable weights; text is sent to the provider; measured 2026-12-29; source overlap: tab-echr |
 
 ## Training-source evidence
 
@@ -139,5 +140,6 @@
 - **deepsecrets:** Entropy, variable-name semantics and code parsing; training sources not disclosed.
 - **pii-roundtrip:** Package v1.2.0 bundles redmadrobot-rnd/rubert-base-pii-ner (via pii-guard 24230ab), trained on redmadrobot-rnd data, and hivetrace/gliner-guard-omni 763f8aa, whose training data include Nemotron-PII and Gretel finance (same basis as the gliner2-hivetrace-omni entry). During development the rules were refined while analysing errors on hivetrace/pii-bench, redmadrobot-rnd/pii_benchmark and the UK rows of the Nemotron-PII test split. Gretel finance was never used by the project itself; it is listed only through the bundled GLiNER model. It also runs fastino/gliner2-privacy-filter-PII-multi c153999, trained on synthetic data in seven European languages according to its model card. The benchmark runs the package's broad profile (Engine.broad()): that model on Russian and English with its full label set plus organisation, location, date and time at threshold 0.5, and date and time rules. These labels and thresholds, and the US and technical rules, were chosen on the project's own synthetic development sets, whose genres (chats, tickets, comments, tables, news, forms) and entity groups follow the public descriptions of the PII Arena datasets; no PII Arena text, annotation or error was used to choose them.
 - **piix-560m:** Author statement in pull request 3 (2026-12-22): mostly synthetic data and multilingual NER corpora, which are not named, plus annotated enterprise text; 290 records overlap with Tonic PrivacyBench. PII Arena results were used during development to select configurations and find coverage gaps; synthetic examples came from the authors' own templates. The training data is not released.
+- **opami-protect:** Author statement in pull request 4: trained mostly on the provider's own text datasets in 52 languages, plus the training splits of the Text Anonymization Benchmark (also machine-translated) and AI4Privacy OpenPII-1.5M. According to the author, no other PII Arena dataset was used for training.
 
 Exact execution settings are in [models.toml](../benchmark/models.toml), observed runtimes in [run-inventory.json](../results/run-inventory.json), and measured coverage in [by-language.md](../results/by-language.md). Model and scanner software licenses are controlled by their upstream projects; this project's MIT license does not relicense their weights.

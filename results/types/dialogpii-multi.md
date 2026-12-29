@@ -210,6 +210,12 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:nym-small | eligible | Addresses & locations | 1221/1868 | 65.36% | 72.22% | 62.90% |
 | model:nym-small | eligible | Organizations | 234/1806 | 12.96% | 29.62% | 12.24% |
 | model:nym-small | eligible | Network identifiers | 1/20 | 5.00% | 85.00% | 0.00% |
+| model:opami-protect | eligible | Documents & identifiers | 525/818 | 64.18% | 90.59% | 63.69% |
+| model:opami-protect | eligible | People's names | 4701/5083 | 92.48% | 98.41% | 92.37% |
+| model:opami-protect | eligible | Phone numbers & email | 500/750 | 66.67% | 91.60% | 65.20% |
+| model:opami-protect | eligible | Addresses & locations | 1660/1868 | 88.87% | 94.38% | 88.76% |
+| model:opami-protect | eligible | Organizations | 1256/1806 | 69.55% | 81.67% | 69.27% |
+| model:opami-protect | eligible | Network identifiers | 6/20 | 30.00% | 100.00% | 30.00% |
 | model:openai-base | eligible | Documents & identifiers | 330/818 | 40.34% | 55.50% | 39.61% |
 | model:openai-base | eligible | People's names | 1957/5083 | 38.50% | 40.74% | 36.93% |
 | model:openai-base | eligible | Phone numbers & email | 358/750 | 47.73% | 60.67% | 46.93% |
