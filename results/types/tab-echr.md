@@ -230,6 +230,10 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:nym-small | eligible | People's names | 433/1030 | 42.04% | 96.41% | 55.53% |
 | model:nym-small | eligible | Addresses & locations | 435/516 | 84.30% | 96.71% | 85.27% |
 | model:nym-small | eligible | Organizations | 628/1950 | 32.21% | 62.10% | 43.38% |
+| model:opami-protect | train | Documents & identifiers | 329/334 | 98.50% | 99.10% | 98.50% |
+| model:opami-protect | train | People's names | 904/1030 | 87.77% | 99.51% | 87.38% |
+| model:opami-protect | train | Addresses & locations | 437/516 | 84.69% | 93.22% | 84.50% |
+| model:opami-protect | train | Organizations | 710/1950 | 36.41% | 47.08% | 36.31% |
 | model:openai-base | eligible | Documents & identifiers | 94/334 | 28.14% | 28.44% | 27.84% |
 | model:openai-base | eligible | People's names | 733/1030 | 71.17% | 73.50% | 70.78% |
 | model:openai-base | eligible | Addresses & locations | 12/516 | 2.33% | 2.33% | 1.94% |

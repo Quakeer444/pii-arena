@@ -453,5 +453,12 @@
     "upstream": "https://huggingface.co/Tracer-ML/PIIX-560m",
     "revision": "26d15846b62cb2bd1822871946c884f73879ca47",
     "flags": "token classifier with a rule layer; Arena results used during development; source overlap: tonicai"
+  },
+  {
+    "id": "opami-protect",
+    "family": "api",
+    "upstream": null,
+    "revision": "protect-v1",
+    "flags": "hosted API (opami.ai), no downloadable weights; text is sent to the provider; measured 2026-12-29; source overlap: tab-echr"
   }
 ]

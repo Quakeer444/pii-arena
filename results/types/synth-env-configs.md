@@ -40,6 +40,7 @@ Exact counts from the frozen predictions at threshold 0.5. `train` marks a known
 | model:nuner-zero | eligible | Passwords, keys & tokens | 147/392 | 37.50% | 41.07% | 36.99% |
 | model:nym-base | eligible | Passwords, keys & tokens | 221/392 | 56.38% | 96.94% | 37.24% |
 | model:nym-small | eligible | Passwords, keys & tokens | 202/392 | 51.53% | 97.19% | 29.08% |
+| model:opami-protect | eligible | Passwords, keys & tokens | 390/392 | 99.49% | 100.00% | 98.72% |
 | model:openai-base | eligible | Passwords, keys & tokens | 303/392 | 77.30% | 95.15% | 75.00% |
 | model:openmed-multilingual | eligible | Passwords, keys & tokens | 252/392 | 64.29% | 98.98% | 51.79% |
 | model:openmed-nemotron | eligible | Passwords, keys & tokens | 212/392 | 54.08% | 91.33% | 32.65% |

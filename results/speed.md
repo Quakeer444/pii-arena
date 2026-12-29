@@ -272,3 +272,9 @@ Left out: pii-shield-onnx - onnx runs whose meta says `cuda`. The graph always g
 | gliner25-fastino+nochunk | 14889 | 6.23 | - | 114 | 496 | NVIDIA RTX PRO 6000 Blackwell Workstation Edition | - | 8 | - | nochunk | 3222 | 1 |
 | gliner-pii-edge | 1435 | 2.19 | - | 96 | 1822 | NVIDIA RTX PRO 6000 Blackwell Workstation Edition | - | 8 | - | - | 1920 | 33 |
 
+## remote API (hosted)
+
+| model | chars/s | rows/s | x pplx | amortized ms/row p50 | p95 | gpu / cpu | threads | W | quant | variant | rss MB | sets |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| opami-protect | 4948 | 8.94 | - | 389 | 758 | - | - | 4 | - | - | - | 40 |
+
