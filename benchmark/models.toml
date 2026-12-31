@@ -626,3 +626,13 @@ venv = "main"
 cpu = false
 train = "Author statement in pull request 4: trained mostly on the provider's own text datasets in 52 languages, plus the training splits of the Text Anonymization Benchmark (also machine-translated) and AI4Privacy OpenPII-1.5M. According to the author, no other PII Arena dataset was used for training."
 contaminated = ["tab-echr"]
+
+[models.zubriq-pii]
+repo = "api.zubriq.ai"
+revision = "zubriq-pii-v1"
+family = "api"
+note = "hosted API (zubriq.ai, Core EE hybrid gateway: CIS/BY validators + Tracer-ML/PIIX-560m); text is sent to the provider"
+venv = "main"
+cpu = false
+train = "Hybrid detector combining deterministic CIS/BY/RU/EN checksum validators and secret rules (ZuBrIQ AI Gateway) with Tracer-ML/PIIX-560m (Apache 2.0, revision 1143d24d616be7bd0ed16ae8e6076ca7d935bd77) using server-side overlapping chunking (12k/400) and span coalescing. Per the PIIX-560m disclosure, 290 records of its base training corpus overlap with Tonic PrivacyBench. No PII Arena text or annotation was used by ZuBrIQ to train or tune rules."
+contaminated = ["tonicai"]
